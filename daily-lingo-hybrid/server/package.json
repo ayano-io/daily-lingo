@@ -1,0 +1,17 @@
+{
+  "name": "daily-lingo-ai-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@google/genai": "^3.0.0",
+    "dotenv": "^17.2.3"
+  }
+}

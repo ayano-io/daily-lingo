@@ -1,0 +1,103 @@
+STORY 1: 我的一天
+English title: My day
+
+1. 我叫小明，我是学生。
+   Pinyin: Wǒ jiào Xiǎomíng, wǒ shì xuésheng.
+   English: My name is Xiaoming, and I am a student.
+2. 我家有三个人：爸爸、妈妈和我。
+   Pinyin: Wǒ jiā yǒu sān gè rén: bàba, māma hé wǒ.
+   English: There are three people in my family: Dad, Mom and me.
+3. 今天天气很好，上午我和朋友去商店。
+   Pinyin: Jīntiān tiānqì hěn hǎo, shàngwǔ wǒ hé péngyou qù shāngdiàn.
+   English: The weather is nice today. This morning my friend and I went to the shop.
+4. 我们买了很多水果。
+   Pinyin: Wǒmen mǎi le hěnduō shuǐguǒ.
+   English: We bought a lot of fruit.
+5. 中午我们在饭店吃米饭。
+   Pinyin: Zhōngwǔ wǒmen zài fàndiàn chī mǐfàn.
+   English: At noon we ate rice at a restaurant.
+6. 下午我在家看书。
+   Pinyin: Xiàwǔ wǒ zàijiā kànshū.
+   English: In the afternoon I read at home.
+7. 今天很好，我很高兴。
+   Pinyin: Jīntiān hěn hǎo, wǒ hěn gāoxìng.
+   English: Today was a good day, and I am very happy.
+
+STORY 2: 去医院
+English title: Going to the hospital
+
+1. 昨天我不太好，不想吃饭。
+   Pinyin: Zuótiān wǒ bú tài hǎo, bù xiǎng chīfàn.
+   English: Yesterday I wasn't feeling well and didn't want to eat.
+2. 妈妈说：“你去医院看看。”
+   Pinyin: Māma shuō: "nǐ qù yīyuàn kànkàn."
+   English: Mom said, "Go and see a doctor."
+3. 我和妈妈坐出租车去医院。
+   Pinyin: Wǒ hé māma zuò chūzūchē qù yīyuàn.
+   English: Mom and I took a taxi to the hospital.
+4. 医生说：“没关系，多喝水，在家睡觉。”
+   Pinyin: Yīshēng shuō: "méiguānxi, duōhēshuǐ, zàijiā shuìjiào."
+   English: The doctor said, "It's nothing serious. Drink more water and sleep at home."
+5. 今天我好了。
+   Pinyin: Jīntiān wǒ hǎo le.
+   English: Today I am better.
+6. 谢谢妈妈！
+   Pinyin: Xièxie māma!
+   English: Thank you, Mom!
+
+STORY 3: 小猫找朋友
+English title: The kitten makes a friend
+
+1. 小猫在家里。
+   Pinyin: Xiǎomāo zài jiālǐ.
+   English: The kitten is at home.
+2. 它看见一只小狗。
+   Pinyin: Tā kànjiàn yì zhī xiǎogǒu.
+   English: It sees a little dog.
+3. 小狗说：“你好！”
+   Pinyin: Xiǎogǒu shuō: “Nǐ hǎo!”
+   English: The little dog says, “Hello!”
+4. 它们一起去公园。
+   Pinyin: Tāmen yìqǐ qù gōngyuán.
+   English: They go to the park together.
+5. 今天，小猫有了一个新朋友。
+   Pinyin: Jīntiān, xiǎomāo yǒu le yí ge xīn péngyou.
+   English: Today, the kitten has a new friend.
+
+STORY 4: 早上的面包
+English title: Bread in the morning
+
+1. 早上，妈妈在家做面包。
+   Pinyin: Zǎoshang, māma zài jiā zuò miànbāo.
+   English: In the morning, Mom makes bread at home.
+2. 爸爸喝茶，我喝牛奶。
+   Pinyin: Bàba hē chá, wǒ hē niúnǎi.
+   English: Dad drinks tea, and I drink milk.
+3. 弟弟想吃一个苹果。
+   Pinyin: Dìdi xiǎng chī yí ge píngguǒ.
+   English: My little brother wants to eat an apple.
+4. 我们坐在一起吃早饭。
+   Pinyin: Wǒmen zuò zài yìqǐ chī zǎofàn.
+   English: We sit together and eat breakfast.
+5. 吃完以后，我去学校。
+   Pinyin: Chī wán yǐhòu, wǒ qù xuéxiào.
+   English: After eating, I go to school.
+
+STORY 5: 给老师的花
+English title: Flowers for the teacher
+
+1. 今天是老师的生日。
+   Pinyin: Jīntiān shì lǎoshī de shēngrì.
+   English: Today is the teacher’s birthday.
+2. 我和朋友去商店买花。
+   Pinyin: Wǒ hé péngyou qù shāngdiàn mǎi huā.
+   English: My friend and I go to the shop to buy flowers.
+3. 我们选了红色的花。
+   Pinyin: Wǒmen xuǎn le hóngsè de huā.
+   English: We choose red flowers.
+4. 老师看见花，很高兴。
+   Pinyin: Lǎoshī kànjiàn huā, hěn gāoxìng.
+   English: The teacher sees the flowers and is very happy.
+5. 我说：“老师，生日快乐！”
+   Pinyin: Wǒ shuō: “Lǎoshī, shēngrì kuàilè!”
+   English: I say, “Happy birthday, teacher!”

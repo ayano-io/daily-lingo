@@ -1,0 +1,106 @@
+STORY 1: 妹妹的生日
+English title: My sister's birthday
+
+1. 今天是我妹妹的生日，她十岁了。
+   Pinyin: Jīntiān shì wǒ mèimei de shēngrì, tā shísuì le.
+   English: Today is my younger sister's birthday. She has turned ten.
+2. 早上，我和爸爸去商店买水果。
+   Pinyin: Zǎoshang, wǒ hé bàba qù shāngdiàn mǎi shuǐguǒ.
+   English: In the morning, Dad and I went to the shop to buy fruit.
+3. 水果很大，也很好吃。
+   Pinyin: Shuǐguǒ hěndà, yě hěn hǎochī.
+   English: The fruit was big and tasty.
+4. 回到家，妈妈已经做好了很多菜。
+   Pinyin: Huídào jiā, māma yǐjīng zuòhǎo le hěnduō cài.
+   English: When we got home, Mom had already made lots of dishes.
+5. 朋友们也来了，大家一起唱歌。
+   Pinyin: Péngyou men yě lái le, dàjiā yìqǐ chànggē.
+   English: Her friends came too, and everyone sang together.
+6. 妹妹说：“这是我最高兴的一天！”
+   Pinyin: Mèimei shuō: "zhè shì wǒ zuì gāoxìng de yì tiān!"
+   English: My sister said, "This is my happiest day!"
+7. 我也非常高兴。
+   Pinyin: Wǒ yě fēicháng gāoxìng.
+   English: I was very happy too.
+
+STORY 2: 跑步
+English title: Running
+
+1. 我不太喜欢运动，因为我觉得太累了。
+   Pinyin: Wǒ bú tài xǐhuan yùndòng, yīnwèi wǒ juéde tài lèi le.
+   English: I didn't like exercise much, because I thought it was too tiring.
+2. 去年，医生说我要多运动。
+   Pinyin: Qùnián, yīshēng shuō wǒ yào duō yùndòng.
+   English: Last year the doctor said I needed to exercise more.
+3. 所以我每天早上六点起床，出去跑步。
+   Pinyin: Suǒyǐ wǒ měitiān zǎoshang liùdiǎn qǐchuáng, chūqù pǎobù.
+   English: So every morning I get up at six and go out for a run.
+4. 开始的时候，我跑五分钟就很累了。
+   Pinyin: Kāishǐ de shíhou, wǒ pǎo wǔfēnzhōng jiù hěn lèi le.
+   English: At the start, I was tired after running just five minutes.
+5. 现在我可以跑三十分钟，身体也好多了。
+   Pinyin: Xiànzài wǒ kěyǐ pǎo sān shífēn zhōng, shēntǐ yě hǎoduō le.
+   English: Now I can run for thirty minutes, and my health is much better too.
+6. 我还认识了很多新朋友，他们也常常在那里跑步。
+   Pinyin: Wǒ hái rènshi le hěnduō xīn péngyou, tāmen yě chángcháng zài nàlǐ pǎobù.
+   English: I also met many new friends, who often run there as well.
+7. 运动真是一件好事！
+   Pinyin: Yùndòng zhēnshì yí jiàn hǎoshì!
+   English: Exercise really is a good thing!
+
+STORY 3: 雨天的计划
+English title: A rainy-day plan
+
+1. 星期六早上，外面下雨了。
+   Pinyin: Xīngqīliù zǎoshang, wàimiàn xià yǔ le.
+   English: It is raining outside on Saturday morning.
+2. 我本来想和朋友去公园。
+   Pinyin: Wǒ běnlái xiǎng hé péngyou qù gōngyuán.
+   English: I had planned to go to the park with my friend.
+3. 我们决定在家看电影。
+   Pinyin: Wǒmen juédìng zài jiā kàn diànyǐng.
+   English: We decide to watch a movie at home.
+4. 妈妈给我们做了热面条。
+   Pinyin: Māma gěi wǒmen zuò le rè miàntiáo.
+   English: Mom makes hot noodles for us.
+5. 雨停以后，我们又出去散步。
+   Pinyin: Yǔ tíng yǐhòu, wǒmen yòu chūqù sànbù.
+   English: When the rain stops, we go out for a walk.
+
+STORY 4: 第一次坐地铁
+English title: My first subway ride
+
+1. 今天我第一次自己坐地铁。
+   Pinyin: Jīntiān wǒ dì-yī cì zìjǐ zuò dìtiě.
+   English: Today I ride the subway by myself for the first time.
+2. 我先看地图，再找车站。
+   Pinyin: Wǒ xiān kàn dìtú, zài zhǎo chēzhàn.
+   English: First I look at the map, then find the station.
+3. 车来了，我排队上车。
+   Pinyin: Chē lái le, wǒ páiduì shàng chē.
+   English: The train arrives, and I line up to get on.
+4. 我坐了三站，就下车了。
+   Pinyin: Wǒ zuò le sān zhàn, jiù xià chē le.
+   English: I ride for three stops and then get off.
+5. 虽然有一点儿紧张，我还是准时到了。
+   Pinyin: Suīrán yǒu yìdiǎnr jǐnzhāng, wǒ háishi zhǔnshí dào le.
+   English: Although I feel a little nervous, I arrive on time.
+
+STORY 5: 借来的书
+English title: The borrowed book
+
+1. 昨天我在图书馆借了一本书。
+   Pinyin: Zuótiān wǒ zài túshūguǎn jiè le yì běn shū.
+   English: Yesterday I borrowed a book from the library.
+2. 这本书讲一个女孩和她的狗。
+   Pinyin: Zhè běn shū jiǎng yí ge nǚhái hé tā de gǒu.
+   English: The book is about a girl and her dog.
+3. 我每天晚上读几页。
+   Pinyin: Wǒ měitiān wǎnshang dú jǐ yè.
+   English: I read a few pages every evening.
+4. 读到有意思的地方，我会告诉妹妹。
+   Pinyin: Dú dào yǒuyìsi de dìfang, wǒ huì gàosu mèimei.
+   English: When I reach an interesting part, I tell my little sister.
+5. 下星期我想再借一本。
+   Pinyin: Xià xīngqī wǒ xiǎng zài jiè yì běn.
+   English: Next week I want to borrow another one.

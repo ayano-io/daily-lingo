@@ -1,0 +1,109 @@
+STORY 1: 迷路
+English title: Getting lost
+
+1. 上个月我第一次一个人去北京旅游。
+   Pinyin: Shàng gè yuè wǒ dì yī cì yí gè rén qù Běijīng lǚyóu.
+   English: Last month I travelled to Beijing alone for the first time.
+2. 我下了飞机，想坐地铁去酒店。
+   Pinyin: Wǒ xià le fēijī, xiǎng zuòdìtiě qù jiǔdiàn.
+   English: I got off the plane and wanted to take the subway to the hotel.
+3. 但是我找不到地铁站，手机也没电了。
+   Pinyin: Dànshì wǒ zhǎo búdào dìtiězhàn, shǒujī yě méi diàn le.
+   English: But I couldn't find the subway station, and my phone had run out of battery.
+4. 我有点儿着急，就问了一位年轻的叔叔。
+   Pinyin: Wǒ yǒudiǎn'ér zháojí, jiù wèn le yí wèi niánqīng de shūshu.
+   English: I was a little anxious, so I asked a young man.
+5. 他很热情，告诉我怎么走，还带我走到了地铁站。
+   Pinyin: Tā hěn rèqíng, gàosù wǒ zěnme zǒu, hái dài wǒ zǒu dào le dìtiězhàn.
+   English: He was very kind: he told me the way and even walked me to the station.
+6. 我跟他说：“太谢谢你了！”
+   Pinyin: Wǒ gēn tā shuō: "tài xièxie nǐ le!"
+   English: I said to him, "Thank you so much!"
+7. 他笑着说：“不客气，欢迎来北京！”
+   Pinyin: Tā xiào zhe shuō: "bú kèqì, huānyíng lái Běijīng!"
+   English: He smiled and said, "You're welcome. Welcome to Beijing!"
+8. 我觉得北京的人都很热情。
+   Pinyin: Wǒ juéde Běijīng de rén dōu hěn rèqíng.
+   English: I feel that the people in Beijing are all very warm.
+
+STORY 2: 一只小狗
+English title: A little dog
+
+1. 周末，我在公园门口看见一只小狗。
+   Pinyin: Zhōumò, wǒ zài gōngyuán ménkǒu kànjiàn yì zhī xiǎogǒu.
+   English: At the weekend I saw a little dog at the park gate.
+2. 它很瘦，也很饿，已经好几天没吃东西了。
+   Pinyin: Tā hěnshòu, yě hěn è, yǐjīng hǎo jǐtiān méi chī dōngxī le.
+   English: It was thin and hungry, and hadn't eaten for several days.
+3. 我把面包放在地上，它马上吃完了。
+   Pinyin: Wǒ bǎ miànbāo fàngzài dìshàng, tā mǎshàng chī wán le.
+   English: I put some bread on the ground, and it finished it right away.
+4. 我想带它回家，但是又担心妈妈不同意。
+   Pinyin: Wǒ xiǎng dài tā huíjiā, dànshì yòu dānxīn māma bù tóngyì.
+   English: I wanted to take it home, but I was worried Mom wouldn't agree.
+5. 没想到，妈妈看见小狗以后，笑着说：“我们先给它洗个澡吧。”
+   Pinyin: Méixiǎngdào, māma kànjiàn xiǎogǒu yǐhòu, xiào zhe shuō: "wǒmen xiān gěi tā xǐ gè zǎo ba."
+   English: To my surprise, when Mom saw the dog she smiled and said, "Let's give it a bath first."
+6. 现在小狗住在我们家，我们叫它“小黄”。
+   Pinyin: Xiànzài xiǎogǒu zhù zài wǒmen jiā, wǒmen jiào tā "Xiǎohuáng".
+   English: Now the dog lives with us, and we call it "Xiaohuang".
+7. 每天我回家的时候，它都跑到门口来看我。
+   Pinyin: Měitiān wǒ huíjiā de shíhou, tā dōu pǎo dào ménkǒu láikàn wǒ.
+   English: Every day when I get home, it runs to the door to see me.
+
+STORY 3: 邻居家的晚饭
+English title: Dinner with the neighbors
+
+1. 新邻居邀请我们去他家吃晚饭。
+   Pinyin: Xīn línjū yāoqǐng wǒmen qù tā jiā chī wǎnfàn.
+   English: Our new neighbor invites us to his home for dinner.
+2. 他做了鱼、青菜和米饭。
+   Pinyin: Tā zuò le yú, qīngcài hé mǐfàn.
+   English: He makes fish, greens, and rice.
+3. 我们一边吃，一边聊附近的生活。
+   Pinyin: Wǒmen yìbiān chī, yìbiān liáo fùjìn de shēnghuó.
+   English: We eat and talk about life in the neighborhood.
+4. 饭后，孩子们一起玩游戏。
+   Pinyin: Fànhòu, háizimen yìqǐ wán yóuxì.
+   English: After dinner, the children play games together.
+5. 回家时，我觉得这里越来越像家了。
+   Pinyin: Huí jiā shí, wǒ juéde zhèlǐ yuèláiyuè xiàng jiā le.
+   English: On the way home, I feel that this place is becoming more and more like home.
+
+STORY 4: 忘带的雨伞
+English title: The umbrella I forgot
+
+1. 早上出门时，我看见天很阴。
+   Pinyin: Zǎoshang chūmén shí, wǒ kànjiàn tiān hěn yīn.
+   English: When I leave in the morning, I see that the sky is cloudy.
+2. 可是我觉得不会下雨，就没带伞。
+   Pinyin: Kěshì wǒ juéde bú huì xià yǔ, jiù méi dài sǎn.
+   English: But I think it will not rain, so I leave my umbrella behind.
+3. 下午放学以后，雨突然下大了。
+   Pinyin: Xiàwǔ fàngxué yǐhòu, yǔ tūrán xià dà le.
+   English: After school in the afternoon, the rain suddenly gets heavy.
+4. 同学看见我站在门口，就和我一起走。
+   Pinyin: Tóngxué kànjiàn wǒ zhàn zài ménkǒu, jiù hé wǒ yìqǐ zǒu.
+   English: A classmate sees me waiting by the door and walks with me.
+5. 第二天，我把一把干净的伞放进书包。
+   Pinyin: Dì-èr tiān, wǒ bǎ yì bǎ gānjìng de sǎn fàng jìn shūbāo.
+   English: The next day, I put a clean umbrella in my schoolbag.
+
+STORY 5: 爷爷的收音机
+English title: Grandpa’s radio
+
+1. 爷爷有一台用了很多年的收音机。
+   Pinyin: Yéye yǒu yì tái yòng le hěn duō nián de shōuyīnjī.
+   English: Grandpa has a radio he has used for many years.
+2. 每天早上，他都会听新闻和天气。
+   Pinyin: Měitiān zǎoshang, tā dōu huì tīng xīnwén hé tiānqì.
+   English: Every morning, he listens to the news and weather.
+3. 有一天，收音机突然没有声音了。
+   Pinyin: Yǒu yì tiān, shōuyīnjī tūrán méiyǒu shēngyīn le.
+   English: One day, the radio suddenly stops making sound.
+4. 我和爸爸检查电池，很快找到了问题。
+   Pinyin: Wǒ hé bàba jiǎnchá diànchí, hěn kuài zhǎodào le wèntí.
+   English: Dad and I check the batteries and quickly find the problem.
+5. 爷爷笑着说，这台老朋友又能工作了。
+   Pinyin: Yéye xiàozhe shuō, zhè tái lǎo péngyou yòu néng gōngzuò le.
+   English: Grandpa smiles and says his old friend is working again.

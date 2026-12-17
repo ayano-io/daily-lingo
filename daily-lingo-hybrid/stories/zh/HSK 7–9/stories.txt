@@ -1,0 +1,94 @@
+STORY 1: 会呼吸的城市
+English title: A city that can breathe
+
+1. 连续几年的热浪让这座城市意识到，单靠扩大空调供应并不能解决问题。
+   Pinyin: Liánxù jǐ nián de rèlàng ràng zhè zuò chéngshì yìshí dào, dānkào kuòdà kōngtiáo gōngyìng bìng bù néng jiějué wèntí.
+   English: Several years of heat waves make the city realize that expanding air-conditioning alone cannot solve the problem.
+2. 规划部门于是重新审视街道布局，把被水泥覆盖的空地改造成雨水花园。
+   Pinyin: Guīhuà bùmén yúshì chóngxīn shěnshì jiēdào bùjú, bǎ bèi shuǐní fùgài de kòngdì gǎizào chéng yǔshuǐ huāyuán.
+   English: The planning department reviews the street layout and turns paved spaces into rain gardens.
+3. 树荫不仅降低了地表温度，也为行人提供了可以停留的公共空间。
+   Pinyin: Shùyīn bùjǐn jiàngdī le dìbiǎo wēndù, yě wèi xíngrén tígōng le kěyǐ tíngliú de gōnggòng kōngjiān.
+   English: Shade trees lower surface temperatures and give pedestrians places to pause.
+4. 项目实施后，居民参与监测，研究人员则公开数据并持续调整方案。
+   Pinyin: Xiàngmù shíshī hòu, jūmín cānyù jiāncè, yánjiū rényuán zé gōngkāi shùjù bìng chíxù tiáozhěng fāng'àn.
+   English: After implementation, residents help monitor results while researchers publish data and refine the plan.
+5. 城市因此没有一夜之间变凉，却逐渐学会了与气候风险共处。
+   Pinyin: Chéngshì yīncǐ méiyǒu yí yè zhījiān biàn liáng, què zhújiàn xuéhuì le yǔ qìhòu fēngxiǎn gòngchǔ.
+   English: The city does not cool overnight, but gradually learns to live with climate risks.
+
+STORY 2: 最后一班渡船
+English title: The last ferry
+
+1. 暴雨过后，河水上涨，村里通往县城的桥暂时封闭。
+   Pinyin: Bàoyǔ guòhòu, héshuǐ shàngzhǎng, cūnlǐ tōngwǎng xiànchéng de qiáo zànshí fēngbì.
+   English: After a storm, the river rises and the bridge to the county town is temporarily closed.
+2. 负责渡船的老周本已收工，却听说对岸还有一位病人等着取药。
+   Pinyin: Fùzé dùchuán de Lǎo Zhōu běn yǐ shōugōng, què tīngshuō duì'àn hái yǒu yí wèi bìngrén děngzhe qǔ yào.
+   English: Old Zhou has finished work, but hears that a patient across the river is waiting for medicine.
+3. 他先检查水流和船身，又请熟悉水性的年轻人陪同。
+   Pinyin: Tā xiān jiǎnchá shuǐliú hé chuánshēn, yòu qǐng shúxī shuǐxìng de niánqīng rén péitóng.
+   English: He checks the current and the boat, then asks a strong swimmer to come along.
+4. 两人趁雨势减弱时出发，靠岸后立即把药交给家属。
+   Pinyin: Liǎng rén chèn yǔshì jiǎnruò shí chūfā, kào'àn hòu lìjí bǎ yào jiāo gěi jiāshǔ.
+   English: They set off when the rain eases and deliver the medicine as soon as they reach shore.
+5. 第二天，村民们一起修好码头，也商量建立紧急联络办法。
+   Pinyin: Dì-èr tiān, cūnmínmen yìqǐ xiū hǎo mǎtóu, yě shāngliang jiànlì jǐnjí liánluò bànfǎ.
+   English: The next day, villagers repair the landing together and plan an emergency contact system.
+
+STORY 3: 一座桥的名字
+English title: The name of a bridge
+
+1. 新桥落成前，市政府邀请居民为它命名。
+   Pinyin: Xīn qiáo luòchéng qián, shì zhèngfǔ yāoqǐng jūmín wèi tā mìngmíng.
+   English: Before a new bridge opens, the city invites residents to name it.
+2. 有人主张用纪念人物的名字，也有人希望保留当地旧地名。
+   Pinyin: Yǒurén zhǔzhāng yòng jìniàn rénwù de míngzi, yě yǒurén xīwàng bǎoliú dāngdì jiù dìmíng.
+   English: Some propose honoring a notable person; others want to preserve the old local name.
+3. 讨论一度陷入僵局，直到一位老人讲起河边集市的往事。
+   Pinyin: Tǎolùn yídù xiànrù jiāngjú, zhídào yí wèi lǎorén jiǎng qǐ hébiān jíshì de wǎngshì.
+   English: The discussion stalls until an elder recalls the market that once stood by the river.
+4. 原来，那座集市曾让两岸居民互通有无，也让陌生人彼此熟悉。
+   Pinyin: Yuánlái, nà zuò jíshì céng ràng liǎng'àn jūmín hùtōng-yǒuwú, yě ràng mòshēng rén bǐcǐ shúxī.
+   English: The market once helped both riverbanks exchange goods and helped strangers get to know one another.
+5. 最后，大家选了一个朴素的名字：相逢桥。
+   Pinyin: Zuìhòu, dàjiā xuǎn le yí ge pǔsù de míngzi: Xiāngféng Qiáo.
+   English: In the end, they choose a simple name: Meeting Bridge.
+
+STORY 4: 被忽略的潮汐
+English title: The overlooked tide
+
+1. 海岸工程公布后，报告强调了防波堤的高度，却很少提及潮间带。
+   Pinyin: Hǎi'àn gōngchéng gōngbù hòu, bàogào qiángdiào le fángbōdī de gāodù, què hěn shǎo tíjí cháojiāndài.
+   English: After a coastal project is announced, its report stresses seawall height but barely mentions the tidal flats.
+2. 一位生态学者指出，这片湿地能够缓冲风暴，也为候鸟提供栖息地。
+   Pinyin: Yí wèi shēngtàixuézhě zhǐchū, zhè piàn shīdì nénggòu huǎnchōng fēngbào, yě wèi hòuniǎo tígōng qīxīdì.
+   English: An ecologist points out that the wetlands buffer storms and shelter migratory birds.
+3. 施工方起初认为保护要求会拖慢进度，居民便组织了公开考察。
+   Pinyin: Shīgōngfāng qǐchū rènwéi bǎohù yāoqiú huì tuōmàn jìndù, jūmín biàn zǔzhī le gōngkāi kǎochá.
+   English: Contractors initially think protection requirements will delay work, so residents organize a public field visit.
+4. 亲眼看见潮水带来的泥沙与生物后，双方开始讨论替代设计。
+   Pinyin: Qīnyǎn kànjiàn cháoshuǐ dàilái de níshā yǔ shēngwù hòu, shuāngfāng kāishǐ tǎolùn tìdài shèjì.
+   English: After seeing the sediment and wildlife brought by the tide, both sides begin discussing alternatives.
+5. 工程因此多花了时间，却保住了海岸抵御风暴的重要屏障。
+   Pinyin: Gōngchéng yīncǐ duō huā le shíjiān, què bǎozhù le hǎi'àn dǐyù fēngbào de zhòngyào píngzhàng.
+   English: The project takes longer, but preserves an important natural defense against storms.
+
+STORY 5: 档案室里的声音
+English title: Voices in the archive
+
+1. 整理旧录音时，研究生林悦发现一盘没有编号的磁带。
+   Pinyin: Zhěnglǐ jiù lùyīn shí, yánjiūshēng Lín Yuè fāxiàn yì pán méiyǒu biānhào de cídài.
+   English: While cataloguing old recordings, graduate student Lin Yue finds an unlabeled tape.
+2. 磁带里的老人用方言讲述迁居的经历，背景中还有火车汽笛。
+   Pinyin: Cídài lǐ de lǎorén yòng fāngyán jiǎngshù qiānjū de jīnglì, bèijǐng zhōng hái yǒu huǒchē qìdí.
+   English: An elder recounts a relocation in dialect, with a train whistle in the background.
+3. 她没有急着转写，而是先请当地人确认口音和地名。
+   Pinyin: Tā méiyǒu jízhe zhuǎnxiě, ér shì xiān qǐng dāngdì rén quèrèn kǒuyīn hé dìmíng.
+   English: Rather than transcribe it hastily, she asks local residents to identify the accent and place names.
+4. 几位老人听完录音，补充了档案中从未记载的细节。
+   Pinyin: Jǐ wèi lǎorén tīng wán lùyīn, bǔchōng le dàng'àn zhōng cóngwèi jìzǎi de xìjié.
+   English: After hearing it, several elders add details never recorded in the archive.
+5. 林悦把多种说法并列保存，让这段历史保留原有的复杂性。
+   Pinyin: Lín Yuè bǎ duō zhǒng shuōfǎ bìngliè bǎocún, ràng zhè duàn lìshǐ bǎoliú yuányǒu de fùzáxìng.
+   English: Lin Yue preserves the differing accounts side by side, allowing the history to retain its complexity.
