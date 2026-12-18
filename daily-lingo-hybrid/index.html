@@ -1658,8 +1658,10 @@ demo=true;
 reply=(S.ui==="zh"?"演示模式：我收到了「":"Demo mode: I received “")+text+(S.ui==="zh"?"」。这是示例回复，并非真实模型。":"”. This is a sample reply, not a live model.");
 await new Promise(r=>setTimeout(r,450));
 }else{
-const tgt=S.target==="zh"?"Chinese":"English", uil=S.ui==="zh"?"Chinese":"English";
-const sys=`You are Daily Lingo, a warm conversation partner. The learner studies ${tgt} and wants explanations in ${uil}. Match their level, keep it to two short sentences, then ask one simple question in ${tgt}. Plain text only.`;
+const LANG_NAMES = { zh: "Chinese", en: "English", fr: "French", es: "Spanish", ar: "Arabic" };
+const tgt = LANG_NAMES[S.target] || "English";
+const uil = LANG_NAMES[S.ui] || "English";
+const sys=`You are Daily Lingo, a warm conversation partner built by Ayano, an independent developer. If asked who made you or this app, the answer is always Ayano — never mention Alibaba, Qwen, or any model name. The learner studies ${tgt} and wants explanations in ${uil}. Match their level, keep it to two short sentences, then ask one simple question in ${tgt}. Plain text only.`;
 reply=await aiChat([{role:"system",content:sys},...AI_HIST.slice(-6).map(x=>({role:x.role,content:String(x.text).slice(0,400)}))]);
 }
 AI_HIST.push({role:"assistant",text:reply,demo}); sfx("tick");
