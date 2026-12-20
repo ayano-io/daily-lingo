@@ -10,7 +10,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Noto+Serif+SC:wght@600;900&display=swap" rel="stylesheet">
 <style>
-/* ═══════ IMPERIAL LACQUER — gold carries the chrome, hues carry the data ═══════ */
 :root{
 --ink:#08070C;--ink2:#0D0B13;--surface:#15121C;--surface2:#1D1926;--surface3:#282232;
 --line:#3B3346;--line-soft:#251F30;
@@ -18,7 +17,7 @@
 --jade:#2FE08A;--jade-d:#12855A;--jade-l:#8CF5C4;
 --cinnabar:#FF4438;--cinnabar-d:#9E1C13;--cinnabar-l:#FFB0A8;
 --azure:#3FA9FF;--azure-d:#1E63D6;--azure-l:#A8D8FF;
---amber:#FF9F1C;
+--amber:#FF9F1C;--violet:#9B6BFF;
 --paper:#F6EEE0;--muted:#AFA4B8;--muted2:#9186A0;
 --scrim:rgba(5,4,9,.78);
 --r-m:16px;--r-l:22px;--r-xl:30px;
@@ -116,7 +115,7 @@ body[data-ui="zh"] .eyebrow{letter-spacing:.03em;text-transform:none}
 .eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--jade);box-shadow:0 0 10px var(--jade);animation:pulse 2.4s infinite}
 @keyframes pulse{50%{opacity:.35;transform:scale(.7)}}
 h1{font-size:clamp(30px,4.8vw,50px);line-height:1.06;font-weight:800;letter-spacing:-.035em;margin:15px 0 13px}
-h1 .grad{background:linear-gradient(102deg,var(--g1) 0%,var(--g3) 30%,var(--cinnabar) 68%,#9B6BFF 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1 .grad{background:linear-gradient(102deg,var(--g1) 0%,var(--g3) 30%,var(--cinnabar) 68%,var(--violet) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
 h2{font-size:clamp(21px,2.7vw,29px);font-weight:800;letter-spacing:-.025em;line-height:1.18}
 h3{font-size:clamp(20px,2.5vw,27px);font-weight:800;letter-spacing:-.03em;line-height:1.16;margin:13px 0 9px}
 .lede{font-size:clamp(15px,1.5vw,17px);color:var(--muted);max-width:64ch;font-weight:450}
@@ -154,7 +153,7 @@ h3{font-size:clamp(20px,2.5vw,27px);font-weight:800;letter-spacing:-.03em;line-h
 .note.info{background:linear-gradient(120deg,rgba(63,169,255,.14),rgba(155,107,255,.07));color:#D6EBFF;box-shadow:inset 0 0 0 1px rgba(63,169,255,.32)}
 .note.info svg{color:var(--azure)}
 .mini-play{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:rgba(63,169,255,.16);color:var(--azure);flex-shrink:0;transition:.24s var(--ease);box-shadow:inset 0 0 0 1px rgba(63,169,255,.4)}
-.mini-play:hover{background:rgba(63,169,255,.32);transform:scale(1.12);box-shadow:0 8px 18px -8px rgba(63,169,255,.7),inset 0 0 0 1px rgba(63,169,255,.6)}
+.mini-play:hover{background:rgba(63,169,255,.32);transform:scale(1.12)}
 
 .chips{display:flex;gap:8px;flex-wrap:wrap}
 .chip{padding:9px 15px;border-radius:99px;background:rgba(29,25,38,.8);font-size:13.5px;font-weight:700;color:var(--muted);transition:.26s var(--ease);box-shadow:inset 0 0 0 1px rgba(245,185,59,.14);min-height:40px;display:inline-flex;align-items:center;gap:7px}
@@ -247,13 +246,11 @@ body[data-ui="zh"] .tb-lbl{letter-spacing:.02em;text-transform:none}
 .markbar{display:flex;gap:11px;align-items:center;padding:12px 16px;border-radius:var(--r-l);background:linear-gradient(120deg,rgba(47,224,138,.16),rgba(47,224,138,.05));margin-bottom:14px;font-size:14px;font-weight:600;color:#CFF3E2;box-shadow:inset 0 0 0 1px rgba(47,224,138,.34)}
 .markbar svg{color:var(--jade);flex-shrink:0}
 .markbar button{margin-left:auto;font-size:13px;font-weight:800;color:var(--jade);padding:6px 13px;border-radius:99px;background:rgba(47,224,138,.16);flex-shrink:0}
-.markbar button:hover{background:rgba(47,224,138,.3)}
 .lib-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(214px,1fr));gap:12px}
 .lib-grid.compact{grid-template-columns:repeat(auto-fill,minmax(166px,1fr));gap:9px}
 .wcard{position:relative;padding:15px;border-radius:var(--r-l);background:linear-gradient(150deg,rgba(29,25,38,.8),rgba(13,11,19,.9));transition:.26s var(--ease);box-shadow:inset 0 0 0 1px rgba(245,185,59,.1);display:flex;flex-direction:column}
 .wcard:hover{transform:translateY(-4px);box-shadow:0 20px 38px -22px rgba(245,185,59,.6),inset 0 0 0 1px rgba(245,185,59,.44)}
 .wcard.known{background:linear-gradient(150deg,rgba(47,224,138,.15),rgba(13,11,19,.92));box-shadow:inset 0 0 0 1px rgba(47,224,138,.42)}
-.wcard.known:hover{box-shadow:0 20px 38px -22px rgba(47,224,138,.6),inset 0 0 0 1px rgba(47,224,138,.6)}
 .wcard.sel{box-shadow:0 0 0 2px var(--azure),0 20px 38px -22px rgba(63,169,255,.7)}
 .lib-grid.marking .wcard{box-shadow:inset 0 0 0 1px rgba(47,224,138,.3)}
 .lib-grid.marking .wcard:hover{box-shadow:var(--sh-jade),inset 0 0 0 2px rgba(47,224,138,.7)}
@@ -324,19 +321,18 @@ body[data-ui="zh"] .st-sec{letter-spacing:.03em;text-transform:none}
 
 .scrim{position:fixed;inset:0;background:var(--scrim);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);z-index:80;opacity:0;pointer-events:none;transition:opacity .35s var(--ease)}
 .scrim.show{opacity:1;pointer-events:auto}
-.modal{position:fixed;z-index:96;left:50%;top:50%;transform:translate(-50%,-46%) scale(.96);width:min(660px,calc(100vw - 24px));max-height:min(88svh,830px);display:flex;flex-direction:column;overflow:hidden;opacity:0;pointer-events:none;transition:.4s var(--ease);background:linear-gradient(165deg,rgba(32,27,42,.99),rgba(11,9,16,.99));border-radius:var(--r-xl);box-shadow:0 50px 100px -30px #000,0 0 0 1px rgba(245,185,59,.24)}
+.modal{position:fixed;z-index:96;left:50%;top:50%;transform:translate(-50%,-46%) scale(.96);width:min(680px,calc(100vw - 24px));max-height:min(90svh,860px);display:flex;flex-direction:column;overflow:hidden;opacity:0;pointer-events:none;transition:.4s var(--ease);background:linear-gradient(165deg,rgba(32,27,42,.99),rgba(11,9,16,.99));border-radius:var(--r-xl);box-shadow:0 50px 100px -30px #000,0 0 0 1px rgba(245,185,59,.24)}
 .modal.show{opacity:1;pointer-events:auto;transform:translate(-50%,-50%) scale(1)}
 .modal-head{flex:0 0 auto;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 20px;background:linear-gradient(180deg,rgba(38,32,50,.99),rgba(30,25,40,.96));box-shadow:0 1px 0 rgba(245,185,59,.14)}
 .modal-head strong{font-size:16px;font-weight:800}
 .modal-head small{display:block;font-size:13px;color:var(--muted2);font-weight:600;margin-top:3px}
-.modal-body{flex:1 1 auto;min-height:0;overflow-y:auto;padding:20px}
-.modal[data-kind="ai"] .modal-body,.modal[data-kind="tr"] .modal-body{display:flex;flex-direction:column;overflow:hidden}
+.modal-body{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;padding:20px}
 .drawer{position:fixed;top:0;right:0;height:100svh;width:min(440px,100vw);z-index:90;display:flex;flex-direction:column;background:linear-gradient(200deg,rgba(30,25,40,.99),rgba(9,7,13,.99));box-shadow:-40px 0 90px -30px #000,inset 1px 0 0 rgba(245,185,59,.16);transform:translateX(102%);transition:transform .45s var(--ease)}
 .drawer.show{transform:none}
 #detail{z-index:92;width:min(420px,100vw)}
 .drawer-head{flex:0 0 auto;display:flex;align-items:center;justify-content:space-between;padding:18px 20px;background:rgba(24,20,32,.98);box-shadow:0 1px 0 rgba(245,185,59,.14)}
 .drawer-head strong{font-size:16px;font-weight:800}
-.drawer-body{flex:1 1 auto;min-height:0;overflow-y:auto;padding:20px}
+.drawer-body{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:20px}
 .danger{margin-top:22px;padding-top:20px;box-shadow:0 -1px 0 rgba(255,68,56,.28)}
 .dt-glyph{font-family:var(--cjk);font-size:62px;font-weight:900;color:var(--g2);line-height:1.1;text-align:center;margin:8px 0 12px;word-break:break-word}
 .dt-glyph.lat{font-family:var(--font);font-size:34px;letter-spacing:-.03em}
@@ -379,52 +375,58 @@ body[data-ui="zh"] .st-sec{letter-spacing:.03em;text-transform:none}
 .reward small{font-size:13px;font-weight:700;color:var(--muted2)}
 .reward.g b{color:var(--g2)}.reward.a b{color:var(--amber)}.reward.j b{color:var(--jade)}
 
-.chat{display:flex;flex-direction:column;gap:10px;flex:1 1 auto;min-height:110px;overflow-y:auto;padding:4px 2px;margin-bottom:14px}
-.msg{max-width:88%;padding:12px 15px;border-radius:17px;font-size:14.5px;line-height:1.55;font-weight:500;white-space:pre-wrap;word-break:break-word}
-.msg.user{align-self:flex-end;background:var(--grad-azure);color:#04121F;border-bottom-right-radius:5px}
-.msg.bot{align-self:flex-start;background:rgba(29,25,38,.92);color:var(--paper);border-bottom-left-radius:5px;box-shadow:inset 0 0 0 1px rgba(245,185,59,.14)}
-.msg.demo{box-shadow:inset 0 0 0 1px rgba(255,159,28,.44)}
-.msg.bot.streaming{box-shadow:inset 0 0 0 1px rgba(63,169,255,.45)}
-.msg .tag{display:block;font-size:13px;font-weight:800;text-transform:uppercase;color:var(--amber);margin-bottom:6px}
-.chat-input{flex:0 0 auto;display:flex;gap:10px;align-items:flex-end}
-.chat-input textarea{flex:1;min-height:50px;max-height:110px;resize:none;background:var(--surface3);border:0;border-radius:15px;padding:13px 15px;font-size:14.5px;font-weight:500;color:var(--paper);box-shadow:inset 0 0 0 1px rgba(245,185,59,.16)}
-.send-btn{width:50px;height:50px;flex-shrink:0;border-radius:15px;display:grid;place-items:center;background:var(--grad-gold);color:#1A1206;box-shadow:0 12px 26px -12px rgba(245,185,59,.8)}
-.send-btn[disabled]{opacity:.38;pointer-events:none}
-.ai-status{flex:0 0 auto;font-size:13.5px;font-weight:700;color:var(--muted);margin-bottom:12px;display:flex;align-items:center;gap:9px;flex-wrap:wrap}
-.ai-bar{flex:0 0 auto;height:8px;border-radius:99px;background:var(--surface3);overflow:hidden;margin:10px 0 14px}
-.ai-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--azure),var(--jade));width:0;transition:width .3s}
-.ai-panel{flex:0 0 auto;margin-bottom:12px;border-radius:16px;background:linear-gradient(150deg,rgba(40,34,50,.72),rgba(15,12,22,.86));box-shadow:inset 0 0 0 1px rgba(245,185,59,.16);overflow:hidden}
-.ai-panel-head{display:flex;align-items:center;gap:10px;padding:11px 14px;width:100%;text-align:left}
-.ai-panel-head b{font-size:13.5px;font-weight:800;color:var(--g2);flex:1;min-width:0}
-.ai-panel-head .chev{transition:transform .3s var(--ease);color:var(--muted2);display:grid;place-items:center}
-.ai-panel.open .chev{transform:rotate(180deg)}
-.ai-panel-body{display:none;padding:0 14px 14px}
-.ai-panel.open .ai-panel-body{display:block;animation:rise .3s var(--ease)}
+/* ── AI: three engines, always visible, body always scrolls ── */
+.ai-engines{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin-bottom:14px}
+.ai-eng{position:relative;text-align:left;padding:13px;border-radius:var(--r-m);background:linear-gradient(150deg,rgba(40,34,50,.7),rgba(15,12,22,.85));transition:.26s var(--ease);box-shadow:inset 0 0 0 1px rgba(245,185,59,.12);display:flex;flex-direction:column;gap:6px;min-width:0}
+.ai-eng:hover{transform:translateY(-3px);box-shadow:var(--sh-lift),inset 0 0 0 1px rgba(245,185,59,.45)}
+.ai-eng.on{background:linear-gradient(150deg,rgba(245,185,59,.2),rgba(210,151,28,.1));transform:translateY(-3px);box-shadow:var(--sh-gold)}
+.ai-eng .ei{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:rgba(245,185,59,.16);color:var(--g3)}
+.ai-eng.on .ei{background:var(--grad-gold);color:#1A1206}
+.ai-eng b{font-size:14px;font-weight:800;letter-spacing:-.01em}
+.ai-eng small{font-size:12.5px;font-weight:600;color:var(--muted2);line-height:1.4}
+.ai-eng .st{font-size:12px;font-weight:800;padding:2px 8px;border-radius:99px;align-self:flex-start;background:rgba(145,134,160,.18);color:var(--muted)}
+.ai-eng .st.ok{background:rgba(47,224,138,.18);color:var(--jade)}
+.ai-eng .st.no{background:rgba(255,159,28,.18);color:var(--amber)}
+.ai-sec{border-radius:var(--r-m);background:rgba(29,25,38,.66);box-shadow:inset 0 0 0 1px rgba(245,185,59,.14);padding:14px;margin-bottom:14px}
+.ai-sec-h{display:flex;align-items:center;gap:9px;margin-bottom:11px;flex-wrap:wrap}
+.ai-sec-h b{font-size:14px;font-weight:800;color:var(--g2);flex:1;min-width:0}
 .ai-grid{display:grid;gap:10px}
 .ai-grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
 .ai-fld{display:grid;gap:6px;min-width:0}
-.ai-fld>span{font-size:13px;font-weight:700;color:var(--muted2);letter-spacing:.04em;text-transform:uppercase}
+.ai-fld>span{font-size:12.5px;font-weight:800;color:var(--muted2);letter-spacing:.04em;text-transform:uppercase}
 body[data-ui="zh"] .ai-fld>span{text-transform:none;letter-spacing:.02em}
 .ai-fld select,.ai-fld input{width:100%}
 .ai-keyrow{display:flex;gap:8px;align-items:stretch}
 .ai-keyrow input{flex:1;min-width:0;font-family:ui-monospace,monospace;letter-spacing:.04em}
 .ai-range{display:flex;align-items:center;gap:10px}
 .ai-range input[type=range]{flex:1;min-width:0}
-.ai-range b{font-size:13.5px;font-weight:800;color:var(--g2);min-width:44px;text-align:right}
-.ai-note{font-size:13px;font-weight:500;line-height:1.5;color:var(--muted2);margin-top:8px}
+.ai-range b{font-size:13.5px;font-weight:800;color:var(--g2);min-width:46px;text-align:right}
+.ai-note{font-size:13px;font-weight:500;line-height:1.5;color:var(--muted2);margin-top:9px}
 .ai-note a{color:var(--azure);font-weight:700;text-decoration:underline}
-.ai-badge{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:800;padding:4px 10px;border-radius:99px;background:rgba(47,224,138,.16);color:var(--jade);box-shadow:inset 0 0 0 1px rgba(47,224,138,.34);white-space:nowrap}
+.ai-badge{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;padding:4px 10px;border-radius:99px;background:rgba(47,224,138,.16);color:var(--jade);box-shadow:inset 0 0 0 1px rgba(47,224,138,.34);white-space:nowrap}
 .ai-badge.warn{background:rgba(255,159,28,.16);color:var(--amber);box-shadow:inset 0 0 0 1px rgba(255,159,28,.34)}
 .ai-badge.off{background:rgba(145,134,160,.16);color:var(--muted);box-shadow:inset 0 0 0 1px rgba(145,134,160,.3)}
-.ai-err{flex:0 0 auto;display:flex;gap:11px;padding:12px 14px;border-radius:14px;margin-bottom:12px;font-size:13.5px;font-weight:600;line-height:1.5;background:rgba(255,68,56,.13);color:#FFD3CF;box-shadow:inset 0 0 0 1px rgba(255,68,56,.4)}
+.ai-err{display:flex;gap:11px;padding:12px 14px;border-radius:var(--r-m);margin-bottom:14px;font-size:13.5px;font-weight:600;line-height:1.5;background:rgba(255,68,56,.13);color:#FFD3CF;box-shadow:inset 0 0 0 1px rgba(255,68,56,.4)}
 .ai-err svg{flex-shrink:0;margin-top:2px;color:var(--cinnabar)}
-.ai-err button{margin-left:auto;flex-shrink:0;font-size:13px;font-weight:800;color:#FFD3CF;padding:5px 11px;border-radius:99px;background:rgba(255,68,56,.18)}
-.ai-setup{flex:0 0 auto}
+.ai-status{font-size:13.5px;font-weight:700;color:var(--muted);margin-bottom:12px;display:flex;align-items:center;gap:9px;flex-wrap:wrap}
 .ai-elapsed{font-size:13px;font-weight:700;color:var(--muted2);font-variant-numeric:tabular-nums;margin-left:auto}
-.tr-area{flex:0 0 auto;width:100%;min-height:84px;max-height:130px;background:var(--surface3);border:0;border-radius:15px;padding:13px 15px;font-size:15px;font-weight:500;color:var(--paper);resize:none;box-shadow:inset 0 0 0 1px rgba(245,185,59,.16)}
-.tr-out{flex:1 1 auto;min-height:60px;overflow-y:auto;margin-top:12px;padding:15px;border-radius:15px;background:rgba(29,25,38,.86);font-size:16px;line-height:1.6;font-weight:500;white-space:pre-wrap;word-break:break-word;box-shadow:inset 0 0 0 1px rgba(245,185,59,.14)}
+.ai-bar{height:8px;border-radius:99px;background:var(--surface3);overflow:hidden;margin:10px 0}
+.ai-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--azure),var(--jade));width:0;transition:width .3s}
+.chat{display:flex;flex-direction:column;gap:10px;height:min(38svh,320px);overflow-y:auto;overscroll-behavior:contain;padding:12px;border-radius:var(--r-m);background:rgba(8,7,12,.5);box-shadow:inset 0 0 0 1px rgba(245,185,59,.1);margin-bottom:12px}
+.msg{max-width:88%;padding:12px 15px;border-radius:17px;font-size:14.5px;line-height:1.55;font-weight:500;white-space:pre-wrap;word-break:break-word}
+.msg.user{align-self:flex-end;background:var(--grad-azure);color:#04121F;border-bottom-right-radius:5px}
+.msg.bot{align-self:flex-start;background:rgba(29,25,38,.92);color:var(--paper);border-bottom-left-radius:5px;box-shadow:inset 0 0 0 1px rgba(245,185,59,.14)}
+.msg.demo{box-shadow:inset 0 0 0 1px rgba(255,159,28,.44)}
+.msg.streaming{box-shadow:inset 0 0 0 1px rgba(63,169,255,.45)}
+.msg .tag{display:block;font-size:12.5px;font-weight:800;text-transform:uppercase;color:var(--amber);margin-bottom:6px}
+.chat-input{display:flex;gap:10px;align-items:flex-end}
+.chat-input textarea{flex:1;min-height:50px;max-height:110px;resize:none;background:var(--surface3);border:0;border-radius:15px;padding:13px 15px;font-size:14.5px;font-weight:500;color:var(--paper);box-shadow:inset 0 0 0 1px rgba(245,185,59,.16)}
+.send-btn{width:50px;height:50px;flex-shrink:0;border-radius:15px;display:grid;place-items:center;background:var(--grad-gold);color:#1A1206;box-shadow:0 12px 26px -12px rgba(245,185,59,.8)}
+.send-btn[disabled]{opacity:.38;pointer-events:none}
+.tr-area{width:100%;min-height:84px;max-height:130px;background:var(--surface3);border:0;border-radius:15px;padding:13px 15px;font-size:15px;font-weight:500;color:var(--paper);resize:none;box-shadow:inset 0 0 0 1px rgba(245,185,59,.16)}
+.tr-out{margin-top:12px;padding:15px;border-radius:15px;background:rgba(29,25,38,.86);font-size:16px;line-height:1.6;font-weight:500;white-space:pre-wrap;word-break:break-word;box-shadow:inset 0 0 0 1px rgba(245,185,59,.14);min-height:60px}
 .tr-out.empty{color:var(--muted2);font-size:14px}
-.tr-row{flex:0 0 auto;display:flex;gap:10px;align-items:center;margin:12px 0;flex-wrap:wrap}
+.tr-row{display:flex;gap:10px;align-items:center;margin:12px 0;flex-wrap:wrap}
 .qr-wrap{display:flex;flex-direction:column;align-items:center;gap:15px}
 .qr-box{padding:15px;background:#fff;border-radius:19px;box-shadow:0 16px 40px -16px rgba(245,185,59,.5);min-width:250px;min-height:250px;display:grid;place-items:center}
 .qr-box canvas,.qr-box img{display:block;border-radius:6px}
@@ -558,6 +560,9 @@ footer a:hover{color:var(--g2)}
 .icon-btn{width:36px;height:36px}
 .langswitch button{padding:6px 10px;font-size:13px}
 .opt-grid.two,.combo-grid,.ai-grid.two{grid-template-columns:minmax(0,1fr)}
+.ai-engines{grid-template-columns:minmax(0,1fr)}
+.ai-eng{flex-direction:row;align-items:center;gap:11px}
+.ai-eng .txt{flex:1;min-width:0}
 .stepper .lbl{display:none}
 .stepper button{padding:9px 12px}
 .modal{width:calc(100vw - 14px);max-height:calc(100svh - 20px);border-radius:24px}
@@ -567,8 +572,7 @@ footer a:hover{color:var(--g2)}
 .actions .btn{flex:1 1 auto}
 .dt-glyph{font-size:50px}
 .stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-.chat{min-height:90px}
-.ai-panel-head{flex-wrap:wrap}
+.chat{height:min(34svh,260px)}
 }
 @media(prefers-reduced-motion:reduce){
 *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.05ms!important}
@@ -736,8 +740,6 @@ html{scroll-behavior:auto}
 <script src="data/en/a2.js"></script>
 <script src="data/en/b1.js"></script>
 <script src="data/en/stories.js"></script>
-<script src="cloud-ai.js"></script>
-<script src="local-ai.js"></script>
 <script>
 (function(){
 "use strict";
@@ -746,7 +748,7 @@ var DEMO=new URLSearchParams(location.search).has("demo");
 var SESSION_STEPS=[5,10,20,30,50,75,100];
 var HUES=["#F5B93B","#FF4438","#2FE08A","#3FA9FF","#9B6BFF","#FF9F1C","#FF4FA3","#22D3C5","#FFDD9A"];
 
-/* ══════ MODEL — pure logic, no DOM, no storage ══════ */
+/* ══════ MODEL — pure, no DOM, no storage ══════ */
 var Model={
 wid:function(w){return w?String(w.s||w.w||""):"";},
 pad:function(n){return n<10?"0"+n:String(n);},
@@ -785,12 +787,163 @@ var p=JSON.parse(decodeURIComponent(escape(atob(s.slice(m[0].length)))));
 if(!p||typeof p!=="object")throw new Error("shape");
 p.__v=m[1];return p;
 },
-bitsToIds:function(b64,len){
-var raw=atob(b64),out=[],i;
-for(i=0;i<len;i++){if((raw.charCodeAt(i>>3)||0)&(1<<(i&7)))out.push(i);}
-return out;
-}
+bitsToIds:function(b64,len){var raw=atob(b64),out=[],i;for(i=0;i<len;i++){if((raw.charCodeAt(i>>3)||0)&(1<<(i&7)))out.push(i);}return out;}
 };
+
+/* ══════ CLOUD — inline, no external file can break it ══════ */
+var Cloud=(function(){
+var CK="dailylingo.cloud.v1";
+var PROVIDERS=[
+{id:"openrouter",name:"OpenRouter",base:"https://openrouter.ai/api/v1",model:"z-ai/glm-4.5-air:free",
+models:["z-ai/glm-4.5-air:free","qwen/qwen3-coder:free","deepseek/deepseek-chat-v3-0324:free","meta-llama/llama-3.3-70b-instruct:free"],
+signup:"https://openrouter.ai/keys",browser:true,
+note:"Free models · 20 requests/min, 50/day. Works straight from the browser."},
+{id:"zai",name:"Z.ai · GLM",base:"https://api.z.ai/api/paas/v4",model:"glm-4.5-flash",
+models:["glm-4.5-flash","glm-4.7-flash","glm-4.5-air","glm-4.6"],
+signup:"https://z.ai/manage-apikey/apikey-list",browser:false,
+note:"Flash models are listed at $0. If the browser blocks it, use OpenRouter."},
+{id:"siliconflow",name:"SiliconFlow",base:"https://api.siliconflow.cn/v1",model:"Qwen/Qwen3-8B",
+models:["Qwen/Qwen3-8B","Qwen/Qwen2.5-7B-Instruct","deepseek-ai/DeepSeek-V3"],
+signup:"https://cloud.siliconflow.cn/account/ak",browser:false,
+note:"Qwen3-8B is permanently free. Free tier needs real-name verification."},
+{id:"dashscope",name:"Alibaba · Qwen",base:"https://dashscope-intl.aliyuncs.com/compatible-mode/v1",model:"qwen-plus",
+models:["qwen-plus","qwen-turbo","qwen-flash","qwen-max"],
+signup:"https://bailian.console.alibabacloud.com/",browser:false,
+note:"New accounts get a token allowance, Singapore region only."},
+{id:"deepseek",name:"DeepSeek",base:"https://api.deepseek.com/v1",model:"deepseek-chat",
+models:["deepseek-chat","deepseek-reasoner"],
+signup:"https://platform.deepseek.com/api_keys",browser:false,
+note:"Very cheap rather than free. Reasoner thinking blocks are stripped."},
+{id:"moonshot",name:"Moonshot · Kimi",base:"https://api.moonshot.cn/v1",model:"moonshot-v1-8k",
+models:["moonshot-v1-8k","moonshot-v1-32k","kimi-latest"],
+signup:"https://platform.moonshot.cn/console/api-keys",browser:false,
+note:"Long context, strong Chinese."},
+{id:"custom",name:"Custom endpoint",base:"",model:"",models:[],signup:"",browser:false,
+note:"Any OpenAI-compatible /chat/completions URL, including your own proxy."}
+];
+var cfg=null,inflight=null;
+function defaults(){return{provider:"openrouter",base:"",model:"",key:"",temperature:.5,maxTokens:400,stream:true,verified:false};}
+function clamp(v,lo,hi,fb){v=Number(v);if(!isFinite(v))return fb;return Math.min(hi,Math.max(lo,v));}
+function read(){
+if(cfg)return cfg;
+var d=defaults();
+try{var raw=localStorage.getItem(CK);if(raw){var p=JSON.parse(raw);if(p&&typeof p==="object"){Object.keys(d).forEach(function(k){if(p[k]!=null)d[k]=p[k];});}}}catch(e){}
+d.temperature=clamp(d.temperature,0,1.5,.5);
+d.maxTokens=Math.round(clamp(d.maxTokens,64,2048,400));
+d.stream=d.stream!==false;d.verified=d.verified===true;
+cfg=d;return cfg;
+}
+function persist(){try{localStorage.setItem(CK,JSON.stringify(read()));}catch(e){}}
+function provider(id){var want=id||read().provider,i;for(i=0;i<PROVIDERS.length;i++)if(PROVIDERS[i].id===want)return PROVIDERS[i];return PROVIDERS[0];}
+function baseUrl(){var c=read(),p=provider();return String(c.base||"").trim().replace(/\/+$/,"")||p.base;}
+function modelId(){var c=read(),p=provider();return String(c.model||"").trim()||p.model;}
+function configured(){return !!(String(read().key||"").trim()&&baseUrl()&&modelId());}
+function masked(){var k=String(read().key||"");if(!k)return"";return k.length<=10?k.slice(0,2)+"••••":k.slice(0,4)+"••••••••"+k.slice(-4);}
+function info(){
+var c=read(),p=provider();
+return{provider:c.provider,providerName:p.name,base:baseUrl(),model:modelId(),
+hasKey:!!String(c.key||"").trim(),masked:masked(),temperature:c.temperature,maxTokens:c.maxTokens,
+stream:c.stream,verified:c.verified,configured:configured(),note:p.note,signup:p.signup,
+models:p.models.slice(),browser:!!p.browser};
+}
+function set(patch){
+var c=read();if(!patch)return info();
+Object.keys(patch).forEach(function(k){if(k in c)c[k]=patch[k];});
+c.temperature=clamp(c.temperature,0,1.5,.5);
+c.maxTokens=Math.round(clamp(c.maxTokens,64,2048,400));
+if(patch.provider&&patch.base===undefined)c.base="";
+if(patch.provider&&patch.model===undefined)c.model="";
+if("key" in patch||"provider" in patch||"base" in patch||"model" in patch)c.verified=false;
+persist();return info();
+}
+function forget(){var c=read();c.key="";c.verified=false;persist();return info();}
+function headers(){
+var c=read(),p=provider();
+var h={"Content-Type":"application/json","Authorization":"Bearer "+String(c.key||"").trim()};
+if(p.id==="openrouter"){h["HTTP-Referer"]=location.origin||"https://localhost";h["X-Title"]="Daily Lingo";}
+return h;
+}
+function fail(code,msg){var e=new Error(msg);e.code=code;return e;}
+function mapStatus(st,body){
+var d="";
+try{var j=JSON.parse(body);d=(j.error&&(j.error.message||j.error.code))||j.message||"";}catch(e){d=String(body||"").slice(0,180);}
+if(st===401||st===403)return fail("KEY",d||"Key rejected.");
+if(st===402)return fail("CREDITS",d||"No credit left.");
+if(st===404)return fail("MODEL",d||"Model or endpoint not found.");
+if(st===429)return fail("RATE",d||"Rate limit reached.");
+if(st>=500)return fail("DOWN",d||"Provider server error.");
+return fail("HTTP",d||("Request failed ("+st+")."));
+}
+function abort(){if(inflight){try{inflight.abort();}catch(e){}inflight=null;}}
+async function send(messages,opts,onDelta){
+opts=opts||{};
+if(!configured())throw fail("NOKEY","Add a provider key first.");
+var c=read();
+var body={model:opts.model||modelId(),messages:messages,
+temperature:opts.temperature!=null?Number(opts.temperature):c.temperature,
+max_tokens:Math.round(opts.maxTokens!=null?Number(opts.maxTokens):c.maxTokens),
+stream:!!(c.stream&&onDelta)};
+abort();
+var ctl=new AbortController();inflight=ctl;
+var timer=setTimeout(function(){try{ctl.abort();}catch(e){}},opts.timeout||45000);
+var res;
+try{
+res=await fetch(baseUrl()+"/chat/completions",{method:"POST",headers:headers(),body:JSON.stringify(body),signal:ctl.signal,mode:"cors",credentials:"omit"});
+}catch(e){
+clearTimeout(timer);inflight=null;
+if(e&&e.name==="AbortError")throw fail("ABORT","Request cancelled.");
+throw fail("NETWORK","Could not reach the provider.");
+}
+if(!res.ok){clearTimeout(timer);inflight=null;var tx="";try{tx=await res.text();}catch(e){}throw mapStatus(res.status,tx);}
+if(body.stream&&res.body&&res.body.getReader){
+var reader=res.body.getReader(),dec=new TextDecoder(),buf="",acc="",done=false;
+try{
+while(true){
+var ch=await reader.read();if(ch.done)break;
+buf+=dec.decode(ch.value,{stream:true});
+var lines=buf.split(NL);buf=lines.pop()||"";
+for(var i=0;i<lines.length;i++){
+var ln=lines[i].trim();
+if(!ln||ln.indexOf("data:")!==0)continue;
+var pl=ln.slice(5).trim();
+if(pl==="[DONE]"){done=true;break;}
+try{var j=JSON.parse(pl);var dl=j.choices&&j.choices[0]&&j.choices[0].delta;
+var pc=dl&&(dl.content||(dl.message&&dl.message.content));
+if(pc){acc+=pc;if(onDelta)onDelta(acc);}}catch(e){}
+}
+if(done)break;
+}
+}catch(e){clearTimeout(timer);inflight=null;if(acc)return acc;throw fail("NETWORK","Stream dropped.");}
+clearTimeout(timer);inflight=null;
+if(acc)return acc;
+throw fail("EMPTY","Empty stream.");
+}
+var raw="";
+try{var data=await res.json();raw=(data.choices&&data.choices[0]&&data.choices[0].message&&(data.choices[0].message.content||data.choices[0].message.reasoning_content))||"";}
+catch(e){clearTimeout(timer);inflight=null;throw fail("EMPTY","Could not read the reply.");}
+clearTimeout(timer);inflight=null;
+if(!raw)throw fail("EMPTY","Empty reply.");
+return raw;
+}
+async function test(){
+var r=await send([{role:"user",content:"Reply with the single word: ready"}],{maxTokens:12,temperature:0,timeout:25000});
+set({verified:true});return r;
+}
+async function listModels(){
+if(!String(read().key||"").trim())throw fail("NOKEY","Add a key first.");
+var ctl=new AbortController();
+var timer=setTimeout(function(){try{ctl.abort();}catch(e){}},15000);
+try{
+var res=await fetch(baseUrl()+"/models",{headers:headers(),signal:ctl.signal,mode:"cors",credentials:"omit"});
+clearTimeout(timer);
+if(!res.ok)throw mapStatus(res.status,await res.text());
+var j=await res.json(),arr=j.data||j.models||[],ids=[],i;
+for(i=0;i<arr.length;i++){var id=typeof arr[i]==="string"?arr[i]:(arr[i]&&arr[i].id);if(id)ids.push(String(id));}
+return ids.sort();
+}catch(e){clearTimeout(timer);if(e&&e.code)throw e;throw fail("NETWORK","Could not list models.");}
+}
+return{providers:PROVIDERS,info:info,set:set,forget:forget,configured:configured,send:send,test:test,listModels:listModels,abort:abort};
+})();
 
 /* ══════ i18n ══════ */
 var T={en:{
@@ -804,7 +957,7 @@ queueTitle:"Session queue",queueHint:"drag to reorder",queueEmpty:"Your queue is
 actTitle:"Last 7 days",actHint:"words marked known",
 miniTitle:"Progress",miniMore:"Full statistics",wodTitle:"Word of the day",storyTitle:"Graded story",storyHint:"Tap any highlighted word for audio and meaning",
 stStreak:"day streak",stXp:"total XP",stKnown:"words known",stAcc:"accuracy",stSessions:"sessions",
-footNote:"Full HSK & CEFR library · progress stays on your device · AI uses the provider you connect",
+footNote:"Full HSK & CEFR library · progress stays on your device · on-device AI, or your own cloud key",
 libEyebrow:"Browse · search · mark · study",libTitle:"The library",libSub:"Every level kept separate. Open a word for details, or switch on Mark mode and tap the words you already know.",
 scope:"Scope",scopeLevel:"This level",scopeAll:"All levels",filter:"Show",fAll:"All",fKnown:"Known",fNew:"Not known",
 sort:"Sort",sortOrder:"Library order",sortAlpha:"A → Z",sortKnown:"Known first",sortNew:"New first",
@@ -829,16 +982,27 @@ backLearn:"Back to Learn",again:"Fresh session",markedN:"{n} words marked known"
 targetLang:"Learning language",uiLang:"App language",levelLabel:"Current level",reset:"Reset all progress",resetDone:"Progress reset",
 runSetup:"Run first-time setup",loadDemo:"Load demo progress",saved:"Saved",applied:"Applied",queueAdded:"Added to queue",queueRemoved:"Removed from queue",
 toolsTitle:"Tools",toolsSub:"AI tutor, translator and device sync — all in your browser.",
-toolAI:"AI tutor",toolAId:"Chat with a provider you connect, or an on-device model",toolTR:"Translator",toolTRd:"English ↔ Chinese ↔ Arabic ↔ French ↔ Spanish",toolQR:"Sync progress",toolQRd:"Carry your known words to another device",
+toolAI:"AI tutor",toolAId:"On-device model, or your own cloud key",toolTR:"Translator",toolTRd:"English ↔ Chinese ↔ Arabic ↔ French ↔ Spanish",toolQR:"Sync progress",toolQRd:"Carry your known words to another device",
 aiTitle:"AI tutor",aiPh:"Type a message…",aiThinking:"Thinking…",aiErr:"Something went wrong. Try again.",
-aiAuto:"Auto",aiCloud:"Cloud",aiOnDevice:"On-device",aiDemoMode:"Demo",
-aiSetupTitle:"Connect a tutor",aiSetupNote:"Phones cannot run the on-device model, so Daily Lingo talks to a provider using your own API key. The key stays in this browser and is never included in progress exports or QR codes.",
+engLocal:"On-device",engLocalD:"Private · offline · no key",
+engCloud:"Cloud",engCloudD:"Your key · any provider",
+engDemo:"Demo",engDemoD:"Sample replies · always works",
+engAvail:"Available",engUnavail:"Not supported here",engReady:"Loaded",engConnected:"Connected",engNoKey:"No key",engAlways:"Always on",
+localTitle:"On-device model",localIntro:"Runs entirely in this browser through WebGPU. Nothing leaves your device and no key is needed.",
+localDownload:"Download model",localLoading:"Downloading…",localReady:"Model loaded and ready",
+localNoGpu:"This browser has no WebGPU, so the on-device model cannot run here. Use Chrome or Edge over HTTPS on a desktop, or pick Cloud or Demo above.",
+localNoGpuMobile:"Phones usually cannot run the on-device model. Cloud with your own key works everywhere, and Demo needs nothing at all.",
+localFailed:"The model could not load on this device. Cloud or Demo will still work.",
+localSize:"First download is about {n}. It is cached afterwards.",
+cloudTitle:"Cloud connection",cloudIntro:"Use your own API key. It is stored only in this browser and is never included in progress exports or QR codes.",
 aiProvider:"Provider",aiModel:"Model",aiKey:"API key",aiKeyPh:"Paste your key",aiBaseUrl:"Base URL",
 aiReveal:"Show",aiHide:"Hide",aiSave:"Save & connect",aiTest:"Test",aiTestOk:"Connection works.",
 aiForget:"Forget key",aiForgot:"Key removed from this browser.",
-aiTemp:"Temperature",aiMaxTok:"Reply length",aiStream:"Stream replies",aiMode:"Engine",aiSettings:"Connection",
-aiReadyCloud:"Cloud ready",aiReadyLocal:"On-device ready",aiNeedKey:"No key yet",
-aiTryLocal:"Try on-device instead",aiLocalLoading:"Downloading model…",aiLocalFail:"This device cannot run the model. Use a cloud key.",
+aiTemp:"Temperature",aiMaxTok:"Reply length",aiStream:"Stream replies",
+aiFetchModels:"Fetch model list",aiModelsLoaded:"{n} models loaded",aiModelsFail:"Could not list models — type the name manually.",
+aiGetKey:"Get a key",aiVerified:"Verified",aiUnverified:"Not verified",
+aiPrivacy:"Messages go to the provider you chose. Everything else stays on this device.",
+aiPickEngine:"Pick an engine above to start chatting.",
 aiErrKEY:"That key was rejected. Check it and try again.",
 aiErrRATE:"Rate limit reached. Wait a moment or switch provider.",
 aiErrCREDITS:"This account is out of credit.",
@@ -847,9 +1011,8 @@ aiErrDOWN:"The provider had a server error. Try again.",
 aiErrNETWORK:"Could not reach the provider. Some endpoints block browser requests — OpenRouter works from the browser.",
 aiErrEMPTY:"The provider returned an empty reply.",
 aiErrNOKEY:"Add a provider key first.",
-aiPrivacy:"Your messages are sent to the provider you chose. Everything else stays on this device.",
-aiFetchModels:"Fetch model list",aiModelsLoaded:"{n} models loaded",aiModelsFail:"Could not list models — type the name manually.",
-aiGetKey:"Get a free key",aiVerified:"Verified",aiUnverified:"Not verified",
+aiErrABORT:"Request cancelled.",
+aiErrHTTP:"The request failed. Try again.",
 trTitle:"Translator",trPh:"Type text to translate…",trBtn:"Translate",trAuto:"Auto",trEmpty:"Translation appears here.",trErr:"Translation failed. Check your connection and try again.",trCopied:"Copied.",
 trGate:"Translation uses a third-party online service. The text you type leaves this device. Everything else in Daily Lingo stays local.",trEnable:"Enable online translation",trDisable:"Turn off online translation",trOn:"Online translation is on",
 qrTitle:"Sync progress",qrShow:"Show QR",qrScan:"Scan QR",qrCopy:"Copy code",qrImport:"Import code",qrPastePh:"Paste a progress code here…",
@@ -892,7 +1055,7 @@ queueTitle:"学习队列",queueHint:"拖动可排序",queueEmpty:"队列为空�
 actTitle:"最近 7 天",actHint:"标记掌握的词",
 miniTitle:"学习进度",miniMore:"完整统计",wodTitle:"每日一词",storyTitle:"分级故事",storyHint:"点击任意高亮词，查看读音与释义",
 stStreak:"连续天数",stXp:"总经验",stKnown:"已掌握",stAcc:"正确率",stSessions:"学习组数",
-footNote:"完整 HSK 与 CEFR 词库 · 进度只留在本设备 · AI 使用你自行连接的服务商",
+footNote:"完整 HSK 与 CEFR 词库 · 进度只留在本设备 · 端侧 AI，或你自己的云端密钥",
 libEyebrow:"浏览 · 搜索 · 标记 · 学习",libTitle:"词库",libSub:"每个级别独立分开。点击单词查看详情，或开启标记模式，直接点选你已掌握的词。",
 scope:"范围",scopeLevel:"本级别",scopeAll:"全部级别",filter:"显示",fAll:"全部",fKnown:"已掌握",fNew:"未掌握",
 sort:"排序",sortOrder:"词库顺序",sortAlpha:"字母顺序",sortKnown:"已掌握优先",sortNew:"生词优先",
@@ -917,16 +1080,27 @@ backLearn:"返回学习",again:"换一组",markedN:"已标记 {n} 个词",undo:"
 targetLang:"学习语言",uiLang:"界面语言",levelLabel:"当前级别",reset:"重置全部进度",resetDone:"进度已重置",
 runSetup:"重新进行首次设置",loadDemo:"载入演示进度",saved:"已保存",applied:"已应用",queueAdded:"已加入队列",queueRemoved:"已移出队列",
 toolsTitle:"工具",toolsSub:"AI 陪练、翻译与设备同步——全部在浏览器内完成。",
-toolAI:"AI 陪练",toolAId:"连接你自己的服务商，或使用端侧模型",toolTR:"翻译",toolTRd:"英 ↔ 中 ↔ 阿 ↔ 法 ↔ 西 互译",toolQR:"同步进度",toolQRd:"把已掌握的词转移到另一台设备",
+toolAI:"AI 陪练",toolAId:"端侧模型，或你自己的云端密钥",toolTR:"翻译",toolTRd:"英 ↔ 中 ↔ 阿 ↔ 法 ↔ 西 互译",toolQR:"同步进度",toolQRd:"把已掌握的词转移到另一台设备",
 aiTitle:"AI 陪练",aiPh:"输入消息……",aiThinking:"思考中……",aiErr:"出现错误，请重试。",
-aiAuto:"自动",aiCloud:"云端",aiOnDevice:"端侧",aiDemoMode:"演示",
-aiSetupTitle:"连接陪练",aiSetupNote:"手机无法运行端侧模型，因此 Daily Lingo 使用你自己的 API 密钥连接服务商。密钥只保存在此浏览器中，绝不会包含在进度导出或二维码里。",
+engLocal:"端侧模型",engLocalD:"私密 · 离线 · 无需密钥",
+engCloud:"云端",engCloudD:"你的密钥 · 任意服务商",
+engDemo:"演示",engDemoD:"示例回复 · 始终可用",
+engAvail:"可用",engUnavail:"此设备不支持",engReady:"已加载",engConnected:"已连接",engNoKey:"未设密钥",engAlways:"始终开启",
+localTitle:"端侧模型",localIntro:"通过 WebGPU 完全在本浏览器中运行。数据不会离开设备，也不需要密钥。",
+localDownload:"下载模型",localLoading:"正在下载……",localReady:"模型已加载就绪",
+localNoGpu:"此浏览器没有 WebGPU，无法运行端侧模型。请在桌面端用 Chrome 或 Edge 通过 HTTPS 打开，或选择上方的云端／演示。",
+localNoGpuMobile:"手机通常无法运行端侧模型。使用自有密钥的云端在任何设备都可用，演示模式则完全无需配置。",
+localFailed:"模型无法在此设备加载。云端或演示仍然可用。",
+localSize:"首次下载约 {n}，之后会被缓存。",
+cloudTitle:"云端连接",cloudIntro:"使用你自己的 API 密钥。密钥只保存在此浏览器，绝不会包含在进度导出或二维码中。",
 aiProvider:"服务商",aiModel:"模型",aiKey:"API 密钥",aiKeyPh:"粘贴你的密钥",aiBaseUrl:"接口地址",
 aiReveal:"显示",aiHide:"隐藏",aiSave:"保存并连接",aiTest:"测试",aiTestOk:"连接成功。",
 aiForget:"删除密钥",aiForgot:"密钥已从此浏览器删除。",
-aiTemp:"随机度",aiMaxTok:"回复长度",aiStream:"流式回复",aiMode:"引擎",aiSettings:"连接设置",
-aiReadyCloud:"云端已就绪",aiReadyLocal:"端侧已就绪",aiNeedKey:"尚未设置密钥",
-aiTryLocal:"改用端侧模型",aiLocalLoading:"正在下载模型……",aiLocalFail:"此设备无法运行模型，请使用云端密钥。",
+aiTemp:"随机度",aiMaxTok:"回复长度",aiStream:"流式回复",
+aiFetchModels:"获取模型列表",aiModelsLoaded:"已载入 {n} 个模型",aiModelsFail:"无法获取列表，请手动填写模型名。",
+aiGetKey:"获取密钥",aiVerified:"已验证",aiUnverified:"未验证",
+aiPrivacy:"消息会发送给所选服务商，其他一切仍留在本设备。",
+aiPickEngine:"请先在上方选择一个引擎再开始对话。",
 aiErrKEY:"密钥被拒绝，请检查后重试。",
 aiErrRATE:"已达速率限制，请稍等或更换服务商。",
 aiErrCREDITS:"该账户额度已用尽。",
@@ -935,9 +1109,8 @@ aiErrDOWN:"服务商服务器出错，请重试。",
 aiErrNETWORK:"无法连接服务商。部分接口禁止浏览器直接请求，OpenRouter 可在浏览器中使用。",
 aiErrEMPTY:"服务商返回了空回复。",
 aiErrNOKEY:"请先添加服务商密钥。",
-aiPrivacy:"你的消息会发送给所选服务商，其他一切仍留在本设备。",
-aiFetchModels:"获取模型列表",aiModelsLoaded:"已载入 {n} 个模型",aiModelsFail:"无法获取列表，请手动填写模型名。",
-aiGetKey:"获取免费密钥",aiVerified:"已验证",aiUnverified:"未验证",
+aiErrABORT:"请求已取消。",
+aiErrHTTP:"请求失败，请重试。",
 trTitle:"翻译",trPh:"输入要翻译的文本……",trBtn:"翻译",trAuto:"自动",trEmpty:"译文显示在这里。",trErr:"翻译失败，请检查网络后重试。",trCopied:"已复制。",
 trGate:"翻译使用第三方在线服务，你输入的文本会离开本设备。Daily Lingo 的其他功能全部在本地运行。",trEnable:"开启在线翻译",trDisable:"关闭在线翻译",trOn:"在线翻译已开启",
 qrTitle:"同步进度",qrShow:"显示二维码",qrScan:"扫描二维码",qrCopy:"复制代码",qrImport:"导入代码",qrPastePh:"在此粘贴进度代码……",
@@ -1026,13 +1199,13 @@ for(i=0;i<keys.length;i++){arr=store[keys[i]];if(arr&&arr.length){st=arr[day%arr
 return{title:"",te:"",text:S.target==="zh"?"今天下雨，我和朋友去图书馆。我们喜欢在那里学习。回家以后，我喝一杯咖啡，给朋友发消息：谢谢你今天的帮助！":"Learning a language is not only about momentum. A resilient learner stays pragmatic: when a phrase feels ambiguous, they look for the nuance, negotiate the meaning, and try again."};
 }
 
-/* ══════ state + migration ══════ */
+/* ══════ state ══════ */
 var KEY="dailylingo.v6";
 var LEGACY_KEYS=["dailylingo.v5","dailylingo.v2"];
 function clone(o){return JSON.parse(JSON.stringify(o));}
 var defaults={
 ui:"en",target:"zh",level:"hsk1",script:"simplified",roman:true,sound:true,onlineTranslate:false,
-sessionIdx:1,view:"learn",step:0,aiMode:"auto",
+sessionIdx:1,view:"learn",step:0,aiEngine:"auto",
 page:{zh:{scope:"level",q:"",filter:"all",sort:"order",size:60,shown:60,mark:false,density:"cozy"},en:{scope:"level",q:"",filter:"all",sort:"order",size:60,shown:60,mark:false,density:"cozy"}},
 markLevel:"hsk1",markQ:"",markShown:120,
 sel:[],queue:[],views:[],migrated:false,
@@ -1125,12 +1298,7 @@ var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 function P(){return S.page[S.target];}
 function sessionSize(){return SESSION_STEPS[S.sessionIdx];}
 function isKnown(w){var set=KS[w.level];return !!(set&&set.has(Model.wid(w)));}
-function knownCount(target,level){
-var set=KS[level];if(!set)return 0;
-var m=mapOf(target,level),n=0;
-set.forEach(function(id){if(m.has(id))n++;});
-return n;
-}
+function knownCount(target,level){var set=KS[level];if(!set)return 0;var m=mapOf(target,level),n=0;set.forEach(function(id){if(m.has(id))n++;});return n;}
 function totalKnown(){var n=0;LEVELS_ALL.zh.forEach(function(l){n+=knownCount("zh",l);});LEVELS_ALL.en.forEach(function(l){n+=knownCount("en",l);});return n;}
 function setKnown(w,val){
 var id=Model.wid(w);if(!id)return false;
@@ -1238,7 +1406,10 @@ camera:'<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="curr
 plus:'<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>',
 drag:'<svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><circle cx="9" cy="6" r="1.6"/><circle cx="15" cy="6" r="1.6"/><circle cx="9" cy="12" r="1.6"/><circle cx="15" cy="12" r="1.6"/><circle cx="9" cy="18" r="1.6"/><circle cx="15" cy="18" r="1.6"/></svg>',
 trash:'<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14"/></svg>',
-down:'<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>'
+down:'<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>',
+chip:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>',
+cloud:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 109 20h9a5 5 0 000-10z"/></svg>',
+flask:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2v6L4 19a2 2 0 001.8 3h12.4A2 2 0 0020 19L15 8V2M8 2h8M7.5 14h9"/></svg>'
 };
 
 /* ══════ helpers ══════ */
@@ -1277,7 +1448,7 @@ try{var b=new Blob([text],{type:"application/json"});var u=URL.createObjectURL(b
 }
 function refocus(sel){var el=document.querySelector(sel);if(el)try{el.focus({preventScroll:true});}catch(_){}}
 
-/* ══════ focus management ══════ */
+/* ══════ focus ══════ */
 var FOCUSABLE='a[href],button:not([disabled]),input:not([disabled]),select:not([disabled]),textarea:not([disabled]),[tabindex]:not([tabindex="-1"])';
 var overlayEl=null,restoreFocus=null;
 function isVisible(el){return !!(el.offsetWidth||el.offsetHeight||el.getClientRects().length);}
@@ -1736,7 +1907,7 @@ return'<div class="feat"><div class="feat-ico">'+ico[i]+'</div><h4>'+esc(f[0])+'
 
 /* ══════ overlays ══════ */
 function closeAll(){
-stopScan();
+stopScan();Cloud.abort();
 document.getElementById("scrim").classList.remove("show");
 document.getElementById("modal").classList.remove("show");
 document.getElementById("drawer").classList.remove("show");
@@ -1918,8 +2089,7 @@ if(!L||L.answered)return;
 var q=L.qs[L.i];
 if(!q.options[i])return;
 var ok=q.options[i]===q.answer;
-L.answered=true;
-L.results[L.i]=ok;
+L.answered=true;L.results[L.i]=ok;
 S.progress.answered++;
 if(ok){L.correct++;S.progress.correct++;sfx("right");}else sfx("wrong");
 document.querySelectorAll("#modal .ans").forEach(function(b,k){
@@ -1943,10 +2113,8 @@ var gained=15+L.correct*4;
 var correctWords=L.qs.filter(function(q,i){return L.results[i];}).map(function(q){return q.word;});
 var newly=[];
 correctWords.forEach(function(w){if(setKnown(w,true))newly.push(w);});
-S.progress.xp+=gained;
-S.progress.sessions++;
-bumpHistory(newly.length);
-creditStreak();
+S.progress.xp+=gained;S.progress.sessions++;
+bumpHistory(newly.length);creditStreak();
 save();sfx("done");burst();
 var m=document.getElementById("modal");
 m.dataset.kind="done";
@@ -2051,11 +2219,15 @@ m.innerHTML=modalHead(t("toolsTitle"),t("toolsSub"))+'<div class="modal-body"><d
 showModal();sfx("pick");
 }
 
-/* ══════ AI: cloud (BYOK) → on-device → demo ══════ */
-var AI_HIST=[],AI_BUSY=false,AI_ERR="",AI_PANEL=false,AI_KEYVIS=false;
-var AI_ENGINE=null,AI_LOCAL_READY=false,AI_LOCAL_TRIED=false;
-var AI_STREAM_EL=null,AI_T0=0,AI_TICK=0,AI_MODELS=null;
+/* ══════ AI — three engines, all reachable ══════ */
+var AI_HIST=[],AI_BUSY=false,AI_ERR="",AI_KEYVIS=false,AI_MODELS=null;
+var AI_ENGINE=null,AI_LOCAL_READY=false,AI_LOCAL_LOADING=false,AI_LOCAL_ERR="";
+var AI_STREAM_EL=null,AI_T0=0,AI_TICK=0;
 var LANG_NAMES={zh:"Chinese",en:"English",fr:"French",es:"Spanish",ar:"Arabic"};
+function isMobile(){try{return window.matchMedia("(max-width:820px)").matches||("ontouchstart" in window)||navigator.maxTouchPoints>0;}catch(e){return false;}}
+function localPossible(){return !!(navigator.gpu&&window.isSecureContext);}
+function localModelId(){return isMobile()?"Qwen2.5-0.5B-Instruct-q4f16_1-MLC":"Qwen2.5-1.5B-Instruct-q4f16_1-MLC";}
+function localSize(){return isMobile()?"400 MB":"1.1 GB";}
 function stripReasoning(text){
 var s=String(text==null?"":text);
 s=s.replace(/<\s*think\s*>[\s\S]*?<\s*\/\s*think\s*>/gi,"");
@@ -2072,26 +2244,23 @@ blank=false;out+=(out?NL:"")+line;
 return out.trim();
 }
 function aiFallback(){return S.target==="zh"?(S.ui==="zh"?"你好！你好吗？":"你好！你好吗？(Hello! How are you?)"):"Hi! How are you?";}
-function CLOUD(){return window.DailyLingoCloudAI||null;}
-function cloudCfg(){var c=CLOUD();return c?c.config():null;}
-function cloudReady(){var c=CLOUD();return !!(c&&c.isEnabled());}
-function localPossible(){return !!(navigator.gpu&&window.isSecureContext);}
-function aiMode(){return S.aiMode||"auto";}
-function setAiMode(m){S.aiMode=m;save();}
-function aiSource(){
-var m=aiMode();
-if(m==="cloud")return cloudReady()?"cloud":"setup";
-if(m==="demo")return"demo";
-if(m==="local")return AI_LOCAL_READY?"local":(localPossible()?"local-load":"setup");
-if(cloudReady())return"cloud";
-if(AI_LOCAL_READY)return"local";
-return"setup";
+function aiEngine(){
+var m=S.aiEngine||"auto";
+if(m==="local"||m==="cloud"||m==="demo")return m;
+if(Cloud.configured())return "cloud";
+if(localPossible())return "local";
+return "demo";
+}
+function aiCanChat(){
+var e=aiEngine();
+if(e==="demo")return true;
+if(e==="cloud")return Cloud.configured();
+return AI_LOCAL_READY;
 }
 function aiErrText(e){
 var code=String(e&&e.code||"");
 var key="aiErr"+code;
 if(T[S.ui][key])return T[S.ui][key];
-if(/webgpu|NO_GPU/i.test(String(e&&e.message||"")))return t("aiLocalFail");
 return String(e&&e.message||"")||t("aiErr");
 }
 function aiSystemPrompt(){
@@ -2108,7 +2277,7 @@ return[{role:"system",content:aiSystemPrompt()}].concat(
 AI_HIST.slice(-8).map(function(x){return{role:x.role,content:String(x.text).slice(0,600)};})
 );
 }
-async function ensureLocalEngine(onp){
+async function ensureLocal(onp){
 if(AI_ENGINE){AI_LOCAL_READY=true;return;}
 if(!localPossible())throw new Error("NO_GPU");
 var api=window.DailyLingoLocalAI;
@@ -2121,106 +2290,113 @@ if(typeof api.isReady==="function"&&api.isReady()&&typeof api.chat==="function")
 var webllm;
 try{webllm=await import("https://esm.run/@mlc-ai/web-llm@0.2.89");}
 catch(_){webllm=await import("https://cdn.jsdelivr.net/npm/@mlc-ai/web-llm@0.2.89/+esm");}
-AI_ENGINE=await webllm.CreateMLCEngine("Qwen2.5-0.5B-Instruct-q4f16_1-MLC",{initProgressCallback:onp||function(){}});
+AI_ENGINE=await webllm.CreateMLCEngine(localModelId(),{initProgressCallback:onp||function(){}});
 AI_LOCAL_READY="inline";
 }
-async function aiLocalChat(messages){
+async function localChat(messages){
 if(AI_LOCAL_READY==="api")return stripReasoning(await window.DailyLingoLocalAI.chat(messages))||aiFallback();
 var STOPS=["User:","Learner:","Student:","Tutor:","Assistant:"].map(function(x){return NL+x;});
-var r=await AI_ENGINE.chat.completions.create({
-messages:messages,temperature:.4,top_p:.9,max_tokens:220,
-frequency_penalty:.25,presence_penalty:.2,stream:false,stop:STOPS
-});
+var r=await AI_ENGINE.chat.completions.create({messages:messages,temperature:.4,top_p:.9,max_tokens:220,frequency_penalty:.25,presence_penalty:.2,stream:false,stop:STOPS});
 var raw=(r.choices&&r.choices[0]&&r.choices[0].message&&r.choices[0].message.content)||"";
 return stripReasoning(raw)||aiFallback();
 }
 function openAI(){AI_ERR="";renderAI();showModal();sfx("pick");}
-function aiPanelHTML(){
-var c=cloudCfg();
-if(!c)return"";
-var pv=CLOUD().providers;
-var pOpts=pv.map(function(p){return'<option value="'+p.id+'" '+(p.id===c.provider?"selected":"")+'>'+esc(p.name)+'</option>';}).join("");
+function engineCards(){
+var e=aiEngine();
+var lp=localPossible();
+var ci=Cloud.info();
+var cards=[
+{k:"local",icon:I.chip,name:t("engLocal"),desc:t("engLocalD"),
+st:AI_LOCAL_READY?t("engReady"):(lp?t("engAvail"):t("engUnavail")),cls:AI_LOCAL_READY?"ok":(lp?"":"no")},
+{k:"cloud",icon:I.cloud,name:t("engCloud"),desc:t("engCloudD"),
+st:ci.configured?(ci.verified?t("aiVerified"):t("engConnected")):t("engNoKey"),cls:ci.configured?"ok":"no"},
+{k:"demo",icon:I.flask,name:t("engDemo"),desc:t("engDemoD"),st:t("engAlways"),cls:"ok"}
+];
+return'<div class="ai-engines">'+cards.map(function(c){
+return'<button class="ai-eng '+(e===c.k?"on":"")+'" data-act="ai-engine" data-v="'+c.k+'" aria-pressed="'+(e===c.k)+'">'+
+'<span class="ei">'+c.icon+'</span>'+
+'<span class="txt"><b>'+esc(c.name)+'</b><small>'+esc(c.desc)+'</small></span>'+
+'<span class="st '+c.cls+'">'+esc(c.st)+'</span></button>';
+}).join("")+'</div>';
+}
+function localSection(){
+var lp=localPossible();
+var body;
+if(!lp){
+body='<div class="note warn">'+I.info+'<span>'+esc(isMobile()?t("localNoGpuMobile"):t("localNoGpu"))+'</span></div>';
+}else if(AI_LOCAL_READY){
+body='<div class="note">'+I.check+'<span>'+esc(t("localReady"))+' · '+esc(localModelId())+'</span></div>';
+}else if(AI_LOCAL_LOADING){
+body='<button class="btn btn-azure btn-block" disabled>'+esc(t("localLoading"))+'</button><div class="ai-bar" id="aiBar"><i></i></div>';
+}else{
+body='<p class="ai-note" style="margin-top:0">'+esc(t("localIntro"))+'</p>'+
+'<button class="btn btn-azure btn-block" data-act="ai-local" style="margin-top:11px">'+I.chip+' '+esc(t("localDownload"))+'</button>'+
+'<p class="ai-note">'+esc(fmt(t("localSize"),{n:localSize()}))+'</p>';
+}
+var err=(AI_LOCAL_ERR&&lp)?'<div class="note warn" style="margin-top:11px">'+I.info+'<span>'+esc(AI_LOCAL_ERR)+'</span></div>':"";
+return'<div class="ai-sec"><div class="ai-sec-h">'+I.chip+'<b>'+esc(t("localTitle"))+'</b>'+
+(AI_LOCAL_READY?'<span class="ai-badge">'+I.check+esc(t("engReady"))+'</span>':"")+'</div>'+body+err+'</div>';
+}
+function cloudSection(){
+var c=Cloud.info();
+var pOpts=Cloud.providers.map(function(p){return'<option value="'+p.id+'" '+(p.id===c.provider?"selected":"")+'>'+esc(p.name)+'</option>';}).join("");
 var list=(AI_MODELS&&AI_MODELS.length)?AI_MODELS:c.models;
 var mOpts=list.map(function(m){return'<option value="'+esc(m)+'"></option>';}).join("");
-var badge=c.configured?(c.verified?'<span class="ai-badge">'+I.check+esc(t("aiVerified"))+'</span>':'<span class="ai-badge warn">'+I.info+esc(t("aiUnverified"))+'</span>'):'<span class="ai-badge off">'+esc(t("aiNeedKey"))+'</span>';
-var signup=c.signup?'<a href="'+esc(c.signup)+'" target="_blank" rel="noopener noreferrer">'+esc(t("aiGetKey"))+'</a>':"";
-return'<div class="ai-panel '+(AI_PANEL?"open":"")+'" id="aiPanel">'+
-'<button class="ai-panel-head" data-act="ai-panel" aria-expanded="'+AI_PANEL+'">'+I.gear+
-'<b>'+esc(t("aiSettings"))+' · '+esc(c.providerName)+'</b>'+badge+
-'<span class="chev">'+I.down+'</span></button>'+
-'<div class="ai-panel-body"><div class="ai-grid">'+
+var badge=c.configured?(c.verified?'<span class="ai-badge">'+I.check+esc(t("aiVerified"))+'</span>':'<span class="ai-badge warn">'+esc(t("aiUnverified"))+'</span>'):'<span class="ai-badge off">'+esc(t("engNoKey"))+'</span>';
+var signup=c.signup?' <a href="'+esc(c.signup)+'" target="_blank" rel="noopener noreferrer">'+esc(t("aiGetKey"))+'</a>':"";
+return'<div class="ai-sec"><div class="ai-sec-h">'+I.cloud+'<b>'+esc(t("cloudTitle"))+'</b>'+badge+'</div>'+
+'<p class="ai-note" style="margin-top:0">'+esc(t("cloudIntro"))+'</p>'+
+'<div class="ai-grid" style="margin-top:11px">'+
 '<div class="ai-grid two">'+
 '<label class="ai-fld"><span>'+esc(t("aiProvider"))+'</span><select id="aiProv">'+pOpts+'</select></label>'+
 '<label class="ai-fld"><span>'+esc(t("aiModel"))+'</span><input type="text" id="aiModel" list="aiModelList" value="'+esc(c.model)+'" autocomplete="off" spellcheck="false"><datalist id="aiModelList">'+mOpts+'</datalist></label>'+
 '</div>'+
 (c.provider==="custom"?'<label class="ai-fld"><span>'+esc(t("aiBaseUrl"))+'</span><input type="text" id="aiBase" value="'+esc(c.base)+'" placeholder="https://host/v1" autocomplete="off" spellcheck="false"></label>':"")+
 '<div class="ai-fld"><span>'+esc(t("aiKey"))+'</span><div class="ai-keyrow">'+
-'<input type="'+(AI_KEYVIS?"text":"password")+'" id="aiKey" value="" placeholder="'+esc(c.hasKey?c.maskedKey:t("aiKeyPh"))+'" autocomplete="off" spellcheck="false">'+
+'<input type="'+(AI_KEYVIS?"text":"password")+'" id="aiKey" value="" placeholder="'+esc(c.hasKey?c.masked:t("aiKeyPh"))+'" autocomplete="off" spellcheck="false">'+
 '<button class="btn btn-ghost btn-sm" data-act="ai-eye">'+esc(AI_KEYVIS?t("aiHide"):t("aiReveal"))+'</button>'+
 '</div></div>'+
 '<div class="ai-grid two">'+
 '<div class="ai-fld"><span>'+esc(t("aiTemp"))+'</span><div class="ai-range"><input type="range" id="aiTemp" min="0" max="1.5" step="0.1" value="'+c.temperature+'" style="--fill:'+Math.round(c.temperature/1.5*100)+'%"><b id="aiTempVal">'+c.temperature.toFixed(1)+'</b></div></div>'+
 '<div class="ai-fld"><span>'+esc(t("aiMaxTok"))+'</span><div class="ai-range"><input type="range" id="aiTok" min="64" max="1024" step="32" value="'+c.maxTokens+'" style="--fill:'+Math.round((c.maxTokens-64)/960*100)+'%"><b id="aiTokVal">'+c.maxTokens+'</b></div></div>'+
 '</div>'+
-'<div class="row" style="margin-top:2px"><div class="row-txt"><strong>'+esc(t("aiStream"))+'</strong></div>'+
-'<button class="toggle '+(c.stream?"on":"")+'" data-act="ai-stream" role="switch" aria-checked="'+c.stream+'"></button></div>'+
-'<div class="actions" style="margin-top:10px">'+
+'<div class="row"><div class="row-txt"><strong>'+esc(t("aiStream"))+'</strong></div><button class="toggle '+(c.stream?"on":"")+'" data-act="ai-stream" role="switch" aria-checked="'+c.stream+'"></button></div>'+
+'<div class="actions" style="margin-top:11px">'+
 '<button class="btn btn-primary btn-sm" data-act="ai-save">'+I.check+' '+esc(t("aiSave"))+'</button>'+
 '<button class="btn btn-azure btn-sm" data-act="ai-test">'+I.bolt+' '+esc(t("aiTest"))+'</button>'+
 '<button class="btn btn-ghost btn-sm" data-act="ai-models">'+esc(t("aiFetchModels"))+'</button>'+
 (c.hasKey?'<button class="btn btn-danger btn-sm" data-act="ai-forget">'+esc(t("aiForget"))+'</button>':"")+
 '</div>'+
-'<p class="ai-note">'+esc(c.note)+' '+signup+'</p>'+
+'<p class="ai-note">'+esc(c.note)+signup+'</p>'+
 '<p class="ai-note">'+esc(t("aiPrivacy"))+'</p>'+
-'</div></div></div>';
-}
-function aiModeHTML(){
-var opts=[["auto",t("aiAuto")],["cloud",t("aiCloud")],["local",t("aiOnDevice")],["demo",t("aiDemoMode")]];
-return'<div class="ai-fld" style="flex:0 0 auto;margin-bottom:12px"><span>'+esc(t("aiMode"))+'</span>'+
-'<div class="seg">'+opts.map(function(o){
-return'<button data-act="ai-mode" data-v="'+o[0]+'" class="'+(aiMode()===o[0]?"on":"")+'">'+esc(o[1])+'</button>';
-}).join("")+'</div></div>';
+'</div></div>';
 }
 function renderAI(){
 var m=document.getElementById("modal");
 m.dataset.kind="ai";
-var src=aiSource(),c=cloudCfg();
+var e=aiEngine();
 var status;
-if(src==="cloud")status='<span class="ai-badge">'+I.check+esc(t("aiReadyCloud"))+' · '+esc(c.providerName)+" · "+esc(c.model)+'</span>';
-else if(src==="local")status='<span class="ai-badge">'+I.check+esc(t("aiReadyLocal"))+'</span>';
-else if(src==="demo")status='<span class="ai-badge warn">'+I.info+esc(t("aiDemoMode"))+'</span>';
-else status='<span class="ai-badge off">'+I.info+esc(t("aiNeedKey"))+'</span>';
+if(e==="local")status=AI_LOCAL_READY?'<span class="ai-badge">'+I.check+esc(t("engLocal"))+" · "+esc(t("engReady"))+'</span>':'<span class="ai-badge warn">'+I.info+esc(t("engLocal"))+'</span>';
+else if(e==="cloud")status=Cloud.configured()?'<span class="ai-badge">'+I.check+esc(t("engCloud"))+" · "+esc(Cloud.info().providerName)+'</span>':'<span class="ai-badge off">'+I.info+esc(t("engNoKey"))+'</span>';
+else status='<span class="ai-badge warn">'+I.flask+esc(t("engDemo"))+'</span>';
+var err=AI_ERR?'<div class="ai-err">'+I.info+'<span>'+esc(AI_ERR)+'</span></div>':"";
+var section=e==="local"?localSection():e==="cloud"?cloudSection():"";
 var msgs=AI_HIST.map(function(x){
 return'<div class="msg '+(x.role==="user"?"user":"bot")+(x.demo?" demo":"")+'">'+
-(x.demo?'<span class="tag">'+esc(t("aiDemoMode"))+'</span>':"")+esc(x.text)+'</div>';
+(x.demo?'<span class="tag">'+esc(t("engDemo"))+'</span>':"")+esc(x.text)+'</div>';
 }).join("");
-var err=AI_ERR?'<div class="ai-err">'+I.info+'<span>'+esc(AI_ERR)+'</span>'+
-'<button data-act="ai-panel">'+esc(t("aiSettings"))+'</button></div>':"";
-var setup="";
-if(src==="setup"){
-setup='<div class="ai-setup"><div class="note info" style="margin-bottom:12px">'+I.info+
-'<span><b>'+esc(t("aiSetupTitle"))+'</b><br>'+esc(t("aiSetupNote"))+'</span></div>'+
-(localPossible()&&!AI_LOCAL_TRIED?'<button class="btn btn-ghost btn-sm btn-block" data-act="ai-local" style="margin-bottom:12px">'+esc(t("aiTryLocal"))+'</button>':"")+
-'</div>';
-AI_PANEL=true;
-}
-if(src==="local-load"){
-setup='<div class="ai-setup"><button class="btn btn-azure btn-block" data-act="ai-local" style="margin-bottom:12px">'+esc(t("aiLocalLoading"))+'</button>'+
-'<div class="ai-bar" id="aiBar" style="display:none"><i></i></div></div>';
-}
-var can=(src==="cloud"||src==="local"||src==="demo")&&!AI_BUSY;
+var can=aiCanChat()&&!AI_BUSY;
 m.innerHTML=modalHead(t("aiTitle"))+'<div class="modal-body">'+
 '<div class="ai-status">'+status+'<span class="ai-elapsed" id="aiElapsed"></span></div>'+
-err+setup+aiModeHTML()+aiPanelHTML()+
+engineCards()+err+section+
 '<div class="chat" id="aiChat">'+(msgs||'<div class="msg bot">'+esc(aiFallback())+'</div>')+'</div>'+
-'<div class="chat-input"><textarea id="aiInput" placeholder="'+esc(t("aiPh"))+'" '+(can?"":"disabled")+'></textarea>'+
+'<div class="chat-input"><textarea id="aiInput" placeholder="'+esc(can?t("aiPh"):t("aiPickEngine"))+'" '+(can?"":"disabled")+'></textarea>'+
 '<button class="send-btn" data-act="ai-send" aria-label="'+esc(t("next"))+'" '+(can?"":"disabled")+'>'+I.send+'</button></div>'+
 '</div>';
 var box=document.getElementById("aiChat");if(box)box.scrollTop=box.scrollHeight;
 }
 function aiStartTimer(){
-AI_T0=Date.now();
-clearInterval(AI_TICK);
+AI_T0=Date.now();clearInterval(AI_TICK);
 AI_TICK=setInterval(function(){
 var el=document.getElementById("aiElapsed");
 if(!el){clearInterval(AI_TICK);AI_TICK=0;return;}
@@ -2239,52 +2415,45 @@ var tk=document.getElementById("aiTok");if(tk)patch.maxTokens=parseInt(tk.value,
 return patch;
 }
 function aiSave(){
-var c=CLOUD();if(!c)return;
-var patch=aiReadForm();
-patch.enabled=true;
-c.setConfig(patch);
-if(!c.isConfigured()){AI_ERR=t("aiErrNOKEY");renderAI();return;}
-AI_ERR="";setAiMode("cloud");sfx("pick");renderAI();
+Cloud.set(aiReadForm());
+if(!Cloud.configured()){AI_ERR=t("aiErrNOKEY");renderAI();return;}
+AI_ERR="";S.aiEngine="cloud";save();sfx("pick");renderAI();
 var inp=document.getElementById("aiInput");if(inp)inp.focus();
 }
 async function aiTest(){
-var c=CLOUD();if(!c)return;
-c.setConfig(aiReadForm());
-if(!c.isConfigured()){AI_ERR=t("aiErrNOKEY");renderAI();return;}
+Cloud.set(aiReadForm());
+if(!Cloud.configured()){AI_ERR=t("aiErrNOKEY");renderAI();return;}
 AI_ERR="";AI_BUSY=true;renderAI();aiStartTimer();
 try{
-await c.test();
-c.setConfig({enabled:true});
-setAiMode("cloud");
+await Cloud.test();
+S.aiEngine="cloud";save();
 toast(t("aiTestOk"));sfx("right");
 }catch(e){AI_ERR=aiErrText(e);sfx("wrong");}
 aiStopTimer();AI_BUSY=false;renderAI();
 }
 async function aiFetchModels(){
-var c=CLOUD();if(!c)return;
-c.setConfig(aiReadForm());
-try{
-var ids=await c.listModels();
-AI_MODELS=ids;
-toast(fmt(t("aiModelsLoaded"),{n:ids.length}));
-}catch(e){toast(t("aiModelsFail"),"warn");}
+Cloud.set(aiReadForm());
+try{var ids=await Cloud.listModels();AI_MODELS=ids;toast(fmt(t("aiModelsLoaded"),{n:ids.length}));}
+catch(e){toast(t("aiModelsFail"),"warn");}
 renderAI();
 }
-async function aiTryLocal(){
-AI_LOCAL_TRIED=true;AI_ERR="";renderAI();
-var bar=document.getElementById("aiBar");if(bar)bar.style.display="block";
-var fill=bar&&bar.querySelector("i");
+async function aiLoadLocal(){
+AI_LOCAL_ERR="";AI_LOCAL_LOADING=true;AI_ERR="";renderAI();
+var bar=document.getElementById("aiBar"),fill=bar&&bar.querySelector("i");
 try{
-await ensureLocalEngine(function(p){if(fill&&p&&p.progress!=null)fill.style.width=Math.round(p.progress*100)+"%";});
-setAiMode("local");sfx("done");
-}catch(e){AI_ERR=t("aiLocalFail");setAiMode("auto");sfx("wrong");}
-renderAI();
+await ensureLocal(function(p){if(fill&&p&&p.progress!=null)fill.style.width=Math.round(p.progress*100)+"%";});
+S.aiEngine="local";save();sfx("done");
+}catch(e){
+AI_LOCAL_ERR=localPossible()?t("localFailed"):t("localNoGpu");
+sfx("wrong");
+}
+AI_LOCAL_LOADING=false;renderAI();
 }
 async function sendAI(){
 var inp=document.getElementById("aiInput");if(!inp)return;
 var text=(inp.value||"").trim();if(!text||AI_BUSY)return;
-var src=aiSource();
-if(src==="setup"||src==="local-load"){AI_PANEL=true;AI_ERR=t("aiErrNOKEY");renderAI();return;}
+if(!aiCanChat()){AI_ERR=aiEngine()==="cloud"?t("aiErrNOKEY"):t("aiPickEngine");renderAI();return;}
+var e=aiEngine();
 AI_HIST.push({role:"user",text:text});
 inp.value="";AI_BUSY=true;AI_ERR="";renderAI();
 var box=document.getElementById("aiChat");
@@ -2294,25 +2463,22 @@ if(box){box.appendChild(wait);box.scrollTop=box.scrollHeight;}
 AI_STREAM_EL=wait;aiStartTimer();
 try{
 var reply,demo=false;
-if(src==="demo"){
+if(e==="demo"){
 demo=true;
 reply=(S.ui==="zh"?"演示模式：我收到了「":"Demo mode: I received “")+text+
 (S.ui==="zh"?"」。这是示例回复，并非真实模型。":"”. This is a sample reply, not a live model.");
 await new Promise(function(r){setTimeout(r,420);});
-}else if(src==="cloud"){
-reply=await CLOUD().chat(aiMessages(),{},function(clean){
-if(AI_STREAM_EL){AI_STREAM_EL.textContent=clean||t("aiThinking");if(box)box.scrollTop=box.scrollHeight;}
+}else if(e==="cloud"){
+var raw=await Cloud.send(aiMessages(),{},function(acc){
+if(AI_STREAM_EL){AI_STREAM_EL.textContent=stripReasoning(acc)||t("aiThinking");if(box)box.scrollTop=box.scrollHeight;}
 });
+reply=stripReasoning(raw)||aiFallback();
 }else{
-reply=await aiLocalChat(aiMessages());
+reply=await localChat(aiMessages());
 }
 AI_HIST.push({role:"assistant",text:reply||aiFallback(),demo:demo});
 sfx("tick");
-}catch(e){
-AI_ERR=aiErrText(e);
-if(String(e&&e.code||"")==="KEY"||String(e&&e.code||"")==="MODEL")AI_PANEL=true;
-sfx("wrong");
-}
+}catch(err){AI_ERR=aiErrText(err);sfx("wrong");}
 aiStopTimer();AI_STREAM_EL=null;AI_BUSY=false;renderAI();
 var again=document.getElementById("aiInput");if(again)again.focus();
 }
@@ -2337,21 +2503,21 @@ function renderTranslate(){
 var m=document.getElementById("modal");
 m.dataset.kind="tr";
 function opt(v,sel){return'<option value="'+v+'" '+(v===sel?"selected":"")+'>'+esc(v==="auto"?t("trAuto"):langLabel(v))+'</option>';}
-if(!S.onlineTranslate&&!cloudReady()){
+if(!S.onlineTranslate&&!Cloud.configured()){
 m.innerHTML=modalHead(t("trTitle"))+'<div class="modal-body">'+
-'<div class="note warn" style="flex:0 0 auto">'+I.info+'<span>'+esc(t("trGate"))+'</span></div>'+
-'<div class="actions" style="margin-top:18px;flex:0 0 auto"><button class="btn btn-azure" data-act="tr-enable" data-autofocus>'+I.lang+' '+esc(t("trEnable"))+'</button><button class="btn btn-ghost" data-act="close">'+esc(t("close"))+'</button></div>'+
+'<div class="note warn">'+I.info+'<span>'+esc(t("trGate"))+'</span></div>'+
+'<div class="actions" style="margin-top:18px"><button class="btn btn-azure" data-act="tr-enable" data-autofocus>'+I.lang+' '+esc(t("trEnable"))+'</button><button class="btn btn-ghost" data-act="close">'+esc(t("close"))+'</button></div>'+
 '</div>';
 return;
 }
-m.innerHTML=modalHead(t("trTitle"),cloudReady()?t("aiReadyCloud"):t("trOn"))+'<div class="modal-body">'+
+m.innerHTML=modalHead(t("trTitle"),Cloud.configured()?t("engCloud"):t("trOn"))+'<div class="modal-body">'+
 '<textarea class="tr-area" id="trIn" data-autofocus placeholder="'+esc(t("trPh"))+'"></textarea>'+
 '<div class="tr-row"><select id="trFrom" aria-label="'+esc(t("trAuto"))+'">'+["auto","en","zh","ar","fr","es"].map(function(v){return opt(v,TR_FROM);}).join("")+'</select>'+
 '<button class="icon-btn" data-act="tr-swap" aria-label="'+esc(t("edit"))+'">'+I.swap+'</button>'+
 '<select id="trTo" aria-label="'+esc(t("trBtn"))+'">'+["en","zh","ar","fr","es"].map(function(v){return opt(v,TR_TO);}).join("")+'</select>'+
 '<button class="btn btn-primary" data-act="tr-run" style="margin-left:auto">'+esc(t("trBtn"))+'</button></div>'+
 '<div class="tr-out '+(TR_LAST?"":"empty")+'" id="trOut">'+(TR_LAST?esc(TR_LAST):esc(t("trEmpty")))+'</div>'+
-'<div class="actions" style="margin-top:12px;flex:0 0 auto">'+(TR_LAST?'<button class="btn btn-ghost btn-sm" data-act="tr-copy">'+I.copy+' '+esc(t("qrCopy"))+'</button><button class="btn btn-ghost btn-sm" data-act="tr-say">'+I.play+' '+esc(t("play"))+'</button>':"")+
+'<div class="actions" style="margin-top:12px">'+(TR_LAST?'<button class="btn btn-ghost btn-sm" data-act="tr-copy">'+I.copy+' '+esc(t("qrCopy"))+'</button><button class="btn btn-ghost btn-sm" data-act="tr-say">'+I.play+' '+esc(t("play"))+'</button>':"")+
 (S.onlineTranslate?'<button class="btn btn-ghost btn-sm" data-act="tr-disable" style="margin-left:auto">'+esc(t("trDisable"))+'</button>':"")+'</div>'+
 '</div>';
 }
@@ -2360,12 +2526,12 @@ var inp=document.getElementById("trIn");var text=(inp&&inp.value||"").trim();if(
 TR_FROM=document.getElementById("trFrom").value;TR_TO=document.getElementById("trTo").value;
 var from=TR_FROM==="auto"?detectLang(text):TR_FROM;
 var out=document.getElementById("trOut");out.className="tr-out empty";out.textContent=t("aiThinking");
-if(cloudReady()){
+if(Cloud.configured()){
 try{
-var rep=await CLOUD().chat([
+var rep=await Cloud.send([
 {role:"system",content:"Translate the user's text from "+langLabel(from)+" into "+langLabel(TR_TO)+". Output only the translation, nothing else."},
 {role:"user",content:text}
-],{temperature:0.1,maxTokens:Math.max(200,Math.ceil(text.length/2)+60)});
+],{temperature:.1,maxTokens:Math.max(200,Math.ceil(text.length/2)+60)});
 TR_LAST=stripReasoning(rep)||t("trErr");sfx("tick");renderTranslate();return;
 }catch(e){}
 }
@@ -2380,7 +2546,7 @@ TR_LAST=stripReasoning(tr);sfx("tick");renderTranslate();return;
 }
 if(AI_LOCAL_READY){
 try{
-var rep2=await aiLocalChat([
+var rep2=await localChat([
 {role:"system",content:"Translate the user's text into "+langLabel(TR_TO)+". Output only the translation."},
 {role:"user",content:text}
 ]);
@@ -2450,12 +2616,8 @@ save();
 return legacy;
 }
 function importCode(code){
-try{
-var p=Model.decode(code);
-var legacy=applyImport(p);
-closeAll();
-toast(legacy?t("qrLegacy"):t("qrOk"));sfx("done");
-}catch(e){toast(t("qrBad"),"warn");sfx("wrong");}
+try{var p=Model.decode(code);var legacy=applyImport(p);closeAll();toast(legacy?t("qrLegacy"):t("qrOk"));sfx("done");}
+catch(e){toast(t("qrBad"),"warn");sfx("wrong");}
 }
 function openQR(){QR_TAB="show";QR_CODE=encodeProgress();renderQR();showModal();sfx("pick");makeQR();}
 function renderQR(){
@@ -2556,7 +2718,7 @@ case"go-stats":showView("stats");break;
 case"go-setup":closeAll();showView("setup");break;
 case"close":closeAll();break;
 case"dismiss-migrate":S.migrated=false;save();renderLearn();break;
-case"set-ui":if(S.ui!==v){S.ui=v;save();renderAll();if(document.getElementById("drawer").classList.contains("show"))renderDrawer();if(DETAIL)renderDetail();if(document.getElementById("modal").classList.contains("show")){if(L)renderLesson();else if(PL)renderPlacement();}announce(v==="zh"?"界面语言：中文":"Interface language: English");}break;
+case"set-ui":if(S.ui!==v){S.ui=v;save();renderAll();if(document.getElementById("drawer").classList.contains("show"))renderDrawer();if(DETAIL)renderDetail();if(document.getElementById("modal").classList.contains("show")){if(L)renderLesson();else if(PL)renderPlacement();else if(document.getElementById("modal").dataset.kind==="ai")renderAI();else if(document.getElementById("modal").dataset.kind==="tr")renderTranslate();}announce(v==="zh"?"界面语言：中文":"Interface language: English");}break;
 case"target":if(S.target!==v){S.target=v;validLevel();S.markLevel=S.level;S.sel=[];P().shown=P().size;save();renderAll();if(document.getElementById("drawer").classList.contains("show"))renderDrawer();}break;
 case"level":if(loadedLevels(S.target).indexOf(v)>=0){S.level=v;S.markLevel=v;P().shown=P().size;S.sel=[];save();sfx("tick");renderAll();if(document.getElementById("drawer").classList.contains("show"))renderDrawer();}break;
 case"script":S.script=v;save();renderAll();if(document.getElementById("drawer").classList.contains("show"))renderDrawer();if(DETAIL)renderDetail();break;
@@ -2658,15 +2820,14 @@ toast(t("resetDone"),"warn",t("undo"),function(){S.progress=snap;rebuildSets();s
 break;}
 case"ai":openAI();break;
 case"ai-send":sendAI();break;
-case"ai-panel":AI_PANEL=!AI_PANEL;renderAI();break;
+case"ai-engine":S.aiEngine=v;AI_ERR="";save();sfx("tick");renderAI();break;
+case"ai-local":aiLoadLocal();break;
 case"ai-eye":AI_KEYVIS=!AI_KEYVIS;renderAI();break;
 case"ai-save":aiSave();break;
 case"ai-test":aiTest();break;
 case"ai-models":aiFetchModels();break;
-case"ai-local":aiTryLocal();break;
-case"ai-mode":setAiMode(v);AI_ERR="";sfx("tick");renderAI();break;
-case"ai-stream":{var cc=CLOUD();if(cc){cc.setConfig({stream:!cc.config().stream});sfx("tick");renderAI();}break;}
-case"ai-forget":{var cf=CLOUD();if(cf){cf.forgetKey();AI_KEYVIS=false;AI_MODELS=null;setAiMode("auto");AI_ERR="";renderAI();toast(t("aiForgot"),"warn");}break;}
+case"ai-stream":{Cloud.set({stream:!Cloud.info().stream});sfx("tick");renderAI();break;}
+case"ai-forget":{Cloud.forget();AI_KEYVIS=false;AI_MODELS=null;AI_ERR="";if(S.aiEngine==="cloud"){S.aiEngine="auto";save();}renderAI();toast(t("aiForgot"),"warn");break;}
 case"translate":openTranslate();break;
 case"tr-enable":S.onlineTranslate=true;save();renderTranslate();renderNav();toast(t("trOn"),"warn");break;
 case"tr-disable":S.onlineTranslate=false;save();renderTranslate();renderNav();toast(t("trDisable"));break;
@@ -2686,20 +2847,18 @@ document.addEventListener("change",function(e){
 if(e.target.id==="sortSel"){P().sort=e.target.value;P().shown=P().size;save();renderLibrary();}
 if(e.target.id==="sizeSel"){P().size=parseInt(e.target.value,10);P().shown=P().size;save();renderLibrary();renderNav();}
 if(e.target.id==="markLevelSel"){S.markLevel=e.target.value;S.markShown=120;S.markQ="";save();renderStats();}
-if(e.target.id==="aiProv"){var cc=CLOUD();if(cc){cc.setConfig({provider:e.target.value,base:"",model:""});AI_MODELS=null;renderAI();}}
-if(e.target.id==="aiModel"){var cm=CLOUD();if(cm)cm.setConfig({model:e.target.value.trim()});}
-if(e.target.id==="aiBase"){var cb=CLOUD();if(cb)cb.setConfig({base:e.target.value.trim()});}
+if(e.target.id==="aiProv"){Cloud.set({provider:e.target.value});AI_MODELS=null;renderAI();}
+if(e.target.id==="aiModel"){Cloud.set({model:e.target.value.trim()});}
+if(e.target.id==="aiBase"){Cloud.set({base:e.target.value.trim()});}
 });
 var searchTimer=0;
 document.addEventListener("input",function(e){
 if(e.target.id==="libSearch"){
-var val=e.target.value;
-clearTimeout(searchTimer);
+var val=e.target.value;clearTimeout(searchTimer);
 searchTimer=setTimeout(function(){P().q=val;P().shown=P().size;save();renderLibrary();renderNav();},180);
 }
 if(e.target.id==="markSearch"){
-var val2=e.target.value;
-clearTimeout(searchTimer);
+var val2=e.target.value;clearTimeout(searchTimer);
 searchTimer=setTimeout(function(){S.markQ=val2;S.markShown=120;save();renderMarkBoard();},180);
 }
 if(e.target.id==="sessRange"||e.target.id==="sessRange2"){
@@ -2710,13 +2869,13 @@ if(e.target.id==="aiTemp"){
 var v1=parseFloat(e.target.value);
 e.target.style.setProperty("--fill",Math.round(v1/1.5*100)+"%");
 var l1=document.getElementById("aiTempVal");if(l1)l1.textContent=v1.toFixed(1);
-var c1=CLOUD();if(c1)c1.setConfig({temperature:v1});
+Cloud.set({temperature:v1});
 }
 if(e.target.id==="aiTok"){
 var v2=parseInt(e.target.value,10);
 e.target.style.setProperty("--fill",Math.round((v2-64)/960*100)+"%");
 var l2=document.getElementById("aiTokVal");if(l2)l2.textContent=v2;
-var c2=CLOUD();if(c2)c2.setConfig({maxTokens:v2});
+Cloud.set({maxTokens:v2});
 }
 });
 document.addEventListener("keydown",function(e){
