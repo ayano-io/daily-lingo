@@ -42,7 +42,8 @@
       hsk1: "hsk1", hsk2: "hsk1", hsk3: "hsk3", hsk4: "hsk3",
       hsk5: "hsk5", hsk6: "hsk5", hsk7: "hsk5", hsk8: "hsk5", hsk9: "hsk5"
     },
-    en: { a1: "a1", a2: "a1", b1: "b1", b2: "b1", c1: "c1", c2: "c1" }
+    en: { a1: "a1", a2: "a1", b1: "b1", b2: "b1", c1: "c1", c2: "c1" },
+    fr: { fra1: "fra1", fra2: "fra2", frb1: "frb1", frb2: "frb2", frc1: "frc1", frc2: "frc2" }
   };
 
   var LEVELS = {
@@ -55,6 +56,14 @@
       a1: { label: "CEFR A1", cefr: "A1", tier: "beginner", vocab: 500, sentences: 2, words: 20 },
       b1: { label: "CEFR B1", cefr: "B1", tier: "elementary", vocab: 2500, sentences: 3, words: 38 },
       c1: { label: "CEFR C1", cefr: "C1", tier: "intermediate", vocab: 8000, sentences: 4, words: 62 }
+    },
+    fr: {
+      fra1: { label: "CEFR A1", cefr: "A1", tier: "beginner", vocab: 1196, sentences: 2, words: 20 },
+      fra2: { label: "CEFR A2", cefr: "A2", tier: "elementary", vocab: 674, sentences: 3, words: 30 },
+      frb1: { label: "CEFR B1", cefr: "B1", tier: "elementary", vocab: 1718, sentences: 3, words: 38 },
+      frb2: { label: "CEFR B2", cefr: "B2", tier: "intermediate", vocab: 4971, sentences: 4, words: 50 },
+      frc1: { label: "CEFR C1", cefr: "C1", tier: "intermediate", vocab: 3133, sentences: 4, words: 62 },
+      frc2: { label: "CEFR C2", cefr: "C2", tier: "intermediate", vocab: 2290, sentences: 4, words: 62 }
     }
   };
 
@@ -191,7 +200,7 @@
     if (map[key]) return map[key];
     var table = LEVELS[target] || {};
     if (table[key]) return key;
-    return target === "zh" ? "hsk1" : "a1";
+    return target === "zh" ? "hsk1" : target === "fr" ? "fra1" : "a1";
   }
 
   function countWords(p, target) {
@@ -201,7 +210,8 @@
         if (!Object.prototype.hasOwnProperty.call(k, id)) continue;
         var isZh = /^hsk/i.test(id);
         var isEn = /^[abc][12]$/i.test(id);
-        if ((target === "zh" && isZh) || (target === "en" && isEn)) {
+        var isFr = /^fr[abc][12]$/i.test(id);
+        if ((target === "zh" && isZh) || (target === "en" && isEn) || (target === "fr" && isFr)) {
           n += (k[id] || []).length;
         }
       }
@@ -228,13 +238,14 @@
       }
     }
 
-    var target = String(s.target || "zh").trim() === "en" ? "en" : "zh";
+    var targetValue = String(s.target || "zh").trim();
+    var target = targetValue === "en" || targetValue === "fr" ? targetValue : "zh";
     var uiRaw = String(s.ui || "en").trim();
     var ui = (uiRaw === "zh" || uiRaw === "ar" || uiRaw === "fr" || uiRaw === "es") ? uiRaw : "en";
 
     var table = LEVELS[target];
     var id = levelAlias(target, s.level);
-    var lv = table[id] || table[target === "zh" ? "hsk1" : "a1"];
+    var lv = table[id] || table[target === "zh" ? "hsk1" : target === "fr" ? "fra1" : "a1"];
 
     var p = s.progress || {};
     var done = sessionsDone(p);
@@ -359,6 +370,11 @@
       return c.tier === "beginner"
         ? "你好！你好吗？(Hello! How are you?)"
         : "你好！今天你想聊什么？";
+    }
+    if (c.target === "fr") {
+      return c.tier === "beginner"
+        ? "Bonjour ! Comment allez-vous ?"
+        : "Bonjour ! De quoi aimeriez-vous parler aujourd'hui ?";
     }
     return c.tier === "beginner"
       ? "Hi! How are you?"

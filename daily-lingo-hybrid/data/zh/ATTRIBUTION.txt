@@ -1,0 +1,31 @@
+Chinese HSK vocabulary data
+
+The Chinese headwords and pinyin in hsk1.js through hsk7.js are organized
+from the official HSK 3.0 examination syllabus. Levels 7-9 form one combined
+band and are stored in hsk7.js with hsk: 7.
+
+Official source:
+Chinese Tests Service Website, HSK 3.0 Test Syllabus
+https://www.chinesetest.cn/HSK
+https://hsk.cn-bj.ufileos.com/3.0/%E6%96%B0%E7%89%88HSK%E8%80%83%E8%AF%95%E5%A4%A7%E7%BA%B21219.pdf
+
+Existing project glosses were retained where they matched an official
+headword and level. Other English glosses are adapted from CC-CEDICT,
+downloaded from MDBG on 2026-12-23. Glosses are selected and abbreviated for
+the app. Where a usable dictionary headword was unavailable, glosses were
+composed from CC-CEDICT subentries.
+
+CC-CEDICT source:
+https://www.mdbg.net/chinese/dictionary?page=cc-cedict
+CC-CEDICT is licensed under the Creative Commons Attribution-ShareAlike 4.0
+International License (CC BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/
+
+The CC-CEDICT-derived English gloss data in these files is provided under
+CC BY-SA 4.0.
+
+French glosses are matched from CC-CPLUSDICT_fr.u8, version 1.0.0, using the
+simplified headword and pinyin. For headwords not covered by that dictionary,
+French translations were generated with the MyMemory Translation API. These
+machine translations may be inaccurate. CC-CPLUSDICT attribution and license
+details are in ../fr/CC-CPLUSDICT-NOTICE.txt.

@@ -438,6 +438,7 @@ body[data-ui="zh"] .ai-fld>span{text-transform:none;letter-spacing:.02em}
 .dlx-note{font-size:13.5px;font-weight:500;color:var(--muted2);line-height:1.55;margin-top:10px}
 .opt-grid{display:grid;gap:12px}
 .opt-grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.opt-grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
 .opt{position:relative;text-align:left;padding:18px;border-radius:var(--r-l);background:linear-gradient(155deg,rgba(40,34,50,.6),rgba(15,12,22,.8));transition:.3s var(--ease);overflow:hidden;box-shadow:inset 0 0 0 1px rgba(245,185,59,.12)}
 .opt:hover{transform:translateY(-4px);box-shadow:0 20px 38px -22px rgba(245,185,59,.6),inset 0 0 0 1px rgba(245,185,59,.44)}
 .opt.on{background:linear-gradient(155deg,rgba(245,185,59,.2),rgba(210,151,28,.12));transform:translateY(-4px);box-shadow:var(--sh-gold)}
@@ -559,7 +560,7 @@ footer a:hover{color:var(--g2)}
 .nav-right{gap:5px}
 .icon-btn{width:36px;height:36px}
 .langswitch button{padding:6px 10px;font-size:13px}
-.opt-grid.two,.combo-grid,.ai-grid.two{grid-template-columns:minmax(0,1fr)}
+.opt-grid.two,.opt-grid.three,.combo-grid,.ai-grid.two{grid-template-columns:minmax(0,1fr)}
 .ai-engines{grid-template-columns:minmax(0,1fr)}
 .ai-eng{flex-direction:row;align-items:center;gap:11px}
 .ai-eng .txt{flex:1;min-width:0}
@@ -682,6 +683,7 @@ html{scroll-behavior:auto}
 <div class="card" style="margin-top:16px"><div class="panel">
 <div class="st-sec" id="secZh"></div><div id="barsZh"></div>
 <div class="st-sec" id="secEn"></div><div id="barsEn"></div>
+<div class="st-sec" id="secFr"></div><div id="barsFr"></div>
 </div></div>
 <div class="card" style="margin-top:16px"><div class="panel">
 <div class="blk-title"><h4 id="markTitle"></h4><span id="markHint"></span></div>
@@ -739,7 +741,16 @@ html{scroll-behavior:auto}
 <script src="data/en/a1.js"></script>
 <script src="data/en/a2.js"></script>
 <script src="data/en/b1.js"></script>
+<script src="data/en/b2.js"></script>
+<script src="data/en/c1.js"></script>
+<script src="data/en/c2.js"></script>
 <script src="data/en/stories.js"></script>
+<script src="data/fr/a1.js"></script>
+<script src="data/fr/a2.js"></script>
+<script src="data/fr/b1.js"></script>
+<script src="data/fr/b2.js"></script>
+<script src="data/fr/c1.js"></script>
+<script src="data/fr/c2.js"></script>
 <script>
 (function(){
 "use strict";
@@ -967,10 +978,16 @@ selN:"{n} selected",markKnown:"Mark known",markUnknown:"Mark unknown",addQueue:"
 loadMore:"Load {n} more",showing:"Showing {a} of {b}",noResults:"Nothing matches these filters. Clear the search or widen the scope to all levels.",clearFilters:"Clear filters",
 markBarOn:"Mark mode is on — tapping a card toggles known instead of opening it.",markBarOff:"Turn off",
 bandNote:"HSK 3.0 publishes levels 7–9 as one combined band, so those words live under HSK 7. Levels 1–6 each keep their own list.",
-enNote:"This English library covers A1, A2 and B1. Higher bands are not loaded yet, and nothing is mixed in from other levels.",
+enNote:"English vocabulary is organized into separate CEFR levels.",
+frNote:"French lemmas use FLELex / Beacco CEFR classifications. A Chinese gloss is shown when a dictionary source provides one; otherwise the card says that a gloss is unavailable.",
+frNoZhGloss:"Chinese gloss unavailable",
+frGlossError:"Could not translate a word meaning. Showing the available gloss instead.",
+frGlossLoading:"Translating…",
+frGlossPrompt:"French word meanings are translated online on demand. Enable this to see them in French?",
+frGlossEnable:"Enable French meanings",
 words:"words",levels:"levels",known:"Known",notKnown:"Not known",detailTitle:"Word",prev:"Previous",nextWord:"Next",
 stEyebrow:"Your data · your control",stTitle:"Statistics",stSub:"Per-level progress across both libraries, plus a board where you decide what you already know.",
-secZh:"Chinese · HSK",secEn:"English · CEFR",markWords:"Mark words",notLoaded:"not loaded",
+secZh:"Chinese · HSK",secEn:"English · CEFR",secFr:"French · CEFR",markWords:"Mark words",notLoaded:"not loaded",
 markTitle:"Mark the words you know",markHint:"one tap toggles a word",markLvl:"Level",markAll:"Mark all in level",clearLvl:"Clear this level",
 sync:"Sync devices",exportJson:"Export JSON",
 placeTitle:"Find your level",placeSub:"Twelve questions rising through the loaded levels. Skip any time — nothing is locked either way.",
@@ -981,6 +998,7 @@ doneTitle:"Session complete",doneSub:"Every word you answered correctly is now m
 backLearn:"Back to Learn",again:"Fresh session",markedN:"{n} words marked known",undo:"Undo",restored:"Restored",unmarkedN:"{n} words unmarked",
 targetLang:"Learning language",uiLang:"App language",levelLabel:"Current level",reset:"Reset all progress",resetDone:"Progress reset",
 runSetup:"Run first-time setup",loadDemo:"Load demo progress",saved:"Saved",applied:"Applied",queueAdded:"Added to queue",queueRemoved:"Removed from queue",
+nameLabel:"Your name",nameHint:"Used for your greeting and AI tutor. Saved locally; included in prompts only when you use a cloud AI tutor.",namePlaceholder:"What should we call you?",nameRequired:"Please enter a name.",nameSaved:"Name updated.",saveName:"Save name",nameFallback:"learner",sumName:"Your name",
 toolsTitle:"Tools",toolsSub:"AI tutor, translator and device sync — all in your browser.",
 toolAI:"AI tutor",toolAId:"On-device model, or your own cloud key",toolTR:"Translator",toolTRd:"English ↔ Chinese ↔ Arabic ↔ French ↔ Spanish",toolQR:"Sync progress",toolQRd:"Carry your known words to another device",
 aiTitle:"AI tutor",aiPh:"Type a message…",aiThinking:"Thinking…",aiErr:"Something went wrong. Try again.",
@@ -1023,25 +1041,26 @@ qrShareHint:"Scan this on your other device to carry over every word you have ma
 play:"Play audio",noSpeech:"Speech isn't available in this browser",close:"Close",back:"Back",next:"Continue",enter:"Enter Daily Lingo",edit:"Change",
 eyebrow:"Two choices · zero assumptions",heroA:"Learn one language.",heroB:"Read the app in another.",
 lede:"Pick <b>what you study</b> and <b>what language the interface uses</b> — separately. Then browse the whole library at whatever volume you like.",
-steps:["Learn","Interface","Plan","Ready"],s1k:"Step 1 · Target",s1t:"What do you want to learn?",s1s:"This is the language you study. It never changes the language of the buttons around it.",
-s2k:"Step 2 · Interface",s2t:"Which language should the app speak?",s2s:"Menus, explanations and feedback use this language — independent of what you are learning.",
+steps:["Your name","Learn","Interface","Plan","Ready"],nameStepK:"Welcome · Your profile",nameStepT:"What should we call you?",nameStepS:"Your name personalizes the app and AI tutor. It is stored on this device; it is sent only if you use a cloud AI tutor. Change it any time in Settings.",
+s1k:"Step 2 · Target",s1t:"What do you want to learn?",s1s:"This is the language you study. It never changes the language of the buttons around it.",
+s2k:"Step 3 · Interface",s2t:"Which language should the app speak?",s2s:"Menus, explanations and feedback use this language — independent of what you are learning.",
 s2note:"Nothing is locked in. Switch any time from the top bar or settings; your progress stays exactly where it was.",
-s3k:"Step 3 · Your plan",s3t:"Set your starting point.",s3s:"Choose a level and a session size. Both stay editable, and neither limits how much you can study.",
-s4k:"Step 4 · Ready",s4t:"That's your setup.",s4s:"Two independent choices, saved on this device.",
-zhName:"Chinese",zhNative:"中文",zhDesc:"Mandarin · HSK levels, each kept separate",enName:"English",enNative:"English",enDesc:"CEFR-graded vocabulary with definitions and examples",
-uiEnHint:"Every menu, hint and explanation in English",uiZhHint:"所有菜单、提示与讲解均使用中文",
+s3k:"Step 4 · Your plan",s3t:"Set your starting point.",s3s:"Choose a level and a session size. Both stay editable, and neither limits how much you can study.",
+s4k:"Step 5 · Ready",s4t:"That's your setup.",s4s:"Your profile and learning choices are saved on this device.",
+zhName:"Chinese",zhNative:"中文",zhDesc:"Mandarin · HSK levels, each kept separate",enName:"English",enNative:"English",enDesc:"CEFR-graded vocabulary with definitions and examples",frName:"French",frNative:"Français",frDesc:"French vocabulary grouped by CEFR level",
+uiEnHint:"Every menu, hint and explanation in English",uiZhHint:"所有菜单、提示与讲解均使用中文",uiFrHint:"Every menu, hint and explanation in French",
 preview:"Live preview",pvCaption:"This is how your app will read. Change either choice and it updates.",
 learning:"Learning",interface:"Interface",greet:"Welcome back",pvContinue:"Continue",pvNav:["Learn","Library","Stats","You"],
 sessionLbl:"Words per session",scriptLabel:"Chinese characters",scriptHint:"Switch any time — both are stored",simp:"Simplified",trad:"Traditional",
-romanLabel:"Show reading",romanZh:"Pinyin with every word",romanEn:"Definitions beside every word",audioLabel:"Interface sounds",audioHint:"Ticks, chimes and word pronunciation",
-onlineLabel:"Online translation",onlineHint:"Off by default — sends text to a third party",
+romanLabel:"Show reading",romanZh:"Pinyin with every word",romanEn:"Pronunciation beside every word",audioLabel:"Interface sounds",audioHint:"Ticks, chimes and word pronunciation",
+onlineLabel:"Online translation",onlineHint:"Off by default. With French selected, this machine-translates visible word meanings on demand; text is sent to a third-party service.",
 sumLearn:"You're learning",sumUi:"App language",sumLevel:"Starting level",sumSession:"Words per session",
-comboEyebrow:"All four combinations",comboTitle:"Any target. Any interface. No forced default.",
-comboLede:"Most apps fuse these two settings into one. Daily Lingo keeps them apart, so a beginner in Beijing and a beginner in Berlin both land somewhere they can read. Tap a card to apply it live.",
+comboEyebrow:"All nine combinations",comboTitle:"Any target. Any interface. No forced default.",
+comboLede:"Most apps fuse these two settings into one. Daily Lingo keeps them apart, so beginners in Beijing, Berlin, and Paris can all use a language they read. Tap a card to apply it live.",
 active:"Active",comboNote:"Tap to apply this combination",
 whyEyebrow:"Free means free",whyTitle:"No paywall, no quota, no account.",
 feats:[["The real graded library","Thousands of HSK and CEFR words, each level separate, searchable and sortable."],["You own your progress","Everything lives on your device. Export it, sync it by code, or wipe it — your call."],["Hear every word","Browser speech synthesis reads any word or story aloud in the right accent."],["Study at your volume","One word or a hundred per session. Mark what you know yourself, whenever you like."]],
-appHi:["Good morning","Good afternoon","Good evening"],
+appHi:["Good morning, {name}","Good afternoon, {name}","Good evening, {name}"],
 migrated:"Your progress was carried over from an earlier version. Known words are now stored by the word itself, so editing a data file can no longer shift your marks.",dismiss:"Dismiss"
 },
 zh:{
@@ -1065,10 +1084,16 @@ selN:"已选 {n} 个",markKnown:"标记掌握",markUnknown:"取消掌握",addQue
 loadMore:"再加载 {n} 个",showing:"显示 {a} / {b}",noResults:"当前筛选没有结果。清空搜索或把范围扩大到全部级别。",clearFilters:"清空筛选",
 markBarOn:"标记模式已开启——点击卡片将切换掌握状态，而不是打开详情。",markBarOff:"关闭",
 bandNote:"HSK 3.0 将 7–9 级合并为一个等级段，因此这些词放在 HSK 7 下。1–6 级各自独立。",
-enNote:"英语词库目前包含 A1、A2 与 B1。更高等级尚未加载，也不会混入其他级别的词。",
+enNote:"英语词汇按 CEFR 级别分别整理。",
+frNote:"法语词条按 FLELex / Beacco 的 CEFR 分类整理；有来源支持的词条会显示中文释义，其他词条会注明暂无释义。",
+frNoZhGloss:"暂无中文释义",
+frGlossError:"词义翻译失败，暂时显示现有释义。",
+frGlossLoading:"正在翻译……",
+frGlossPrompt:"法语词义会通过在线服务按需翻译。是否启用以显示法语释义？",
+frGlossEnable:"启用法语释义",
 words:"词",levels:"级别",known:"已掌握",notKnown:"未掌握",detailTitle:"单词",prev:"上一个",nextWord:"下一个",
 stEyebrow:"你的数据 · 你做主",stTitle:"统计",stSub:"两个词库的逐级进度，以及一块由你决定掌握情况的标记板。",
-secZh:"中文 · HSK",secEn:"英语 · CEFR",markWords:"标记单词",notLoaded:"暂无词汇",
+secZh:"中文 · HSK",secEn:"英语 · CEFR",secFr:"法语 · CEFR",markWords:"标记单词",notLoaded:"暂无词汇",
 markTitle:"标记你已掌握的词",markHint:"点一下即可切换",markLvl:"级别",markAll:"全部标记掌握",clearLvl:"清空本级别",
 sync:"设备同步",exportJson:"导出 JSON",
 placeTitle:"测测你的水平",placeSub:"十二道逐级递增的题目。随时可跳过，任何选择都不会锁定内容。",
@@ -1079,6 +1104,7 @@ doneTitle:"本组完成",doneSub:"答对的词已自动标记为掌握。",xpEar
 backLearn:"返回学习",again:"换一组",markedN:"已标记 {n} 个词",undo:"撤销",restored:"已恢复",unmarkedN:"已取消 {n} 个词",
 targetLang:"学习语言",uiLang:"界面语言",levelLabel:"当前级别",reset:"重置全部进度",resetDone:"进度已重置",
 runSetup:"重新进行首次设置",loadDemo:"载入演示进度",saved:"已保存",applied:"已应用",queueAdded:"已加入队列",queueRemoved:"已移出队列",
+nameLabel:"你的名字",nameHint:"用于应用问候和 AI 陪练，仅保存在本地；只有使用云端 AI 陪练时才会随提示发送。",namePlaceholder:"希望我们怎么称呼你？",nameRequired:"请输入名字。",nameSaved:"名字已更新。",saveName:"保存名字",nameFallback:"学习者",sumName:"你的名字",
 toolsTitle:"工具",toolsSub:"AI 陪练、翻译与设备同步——全部在浏览器内完成。",
 toolAI:"AI 陪练",toolAId:"端侧模型，或你自己的云端密钥",toolTR:"翻译",toolTRd:"英 ↔ 中 ↔ 阿 ↔ 法 ↔ 西 互译",toolQR:"同步进度",toolQRd:"把已掌握的词转移到另一台设备",
 aiTitle:"AI 陪练",aiPh:"输入消息……",aiThinking:"思考中……",aiErr:"出现错误，请重试。",
@@ -1121,42 +1147,154 @@ qrShareHint:"在另一台设备上扫描此码，即可带走全部已标记的�
 play:"播放发音",noSpeech:"当前浏览器不支持语音朗读",close:"关闭",back:"返回",next:"继续",enter:"进入 Daily Lingo",edit:"修改",
 eyebrow:"两个选择 · 不做假设",heroA:"学一门语言。",heroB:"用另一门语言看界面。",
 lede:"分别选择<b>你要学的语言</b>和<b>界面使用的语言</b>，然后按自己的份量浏览整个词库。",
-steps:["学什么","界面语言","计划","完成"],s1k:"第 1 步 · 目标语言",s1t:"你想学哪门语言？",s1s:"这是你要学习的语言，它不会改变周围按钮的语言。",
-s2k:"第 2 步 · 界面语言",s2t:"应用应该用哪种语言？",s2s:"菜单、讲解与反馈都使用这种语言，与你正在学的内容完全独立。",
+steps:["你的名字","学习语言","界面语言","计划","完成"],nameStepK:"欢迎 · 你的资料",nameStepT:"希望我们怎么称呼你？",nameStepS:"你的名字会用于应用问候和 AI 陪练。它保存在这台设备上；只有使用云端 AI 陪练时才会发送。你可以随时在设置中修改。",
+s1k:"第 2 步 · 目标语言",s1t:"你想学哪门语言？",s1s:"这是你要学习的语言，它不会改变周围按钮的语言。",
+s2k:"第 3 步 · 界面语言",s2t:"应用应该用哪种语言？",s2s:"菜单、讲解与反馈都使用这种语言，与你正在学的内容完全独立。",
 s2note:"任何设置都不会被锁死。随时可在顶部栏或设置中切换，学习进度分毫不差地保留。",
-s3k:"第 3 步 · 你的计划",s3t:"设定你的起点。",s3s:"选择级别与每组词数。两者随时可改，也不限制你的学习总量。",
-s4k:"第 4 步 · 完成",s4t:"设置好了。",s4s:"两个独立的选择，保存在这台设备上。",
-zhName:"中文",zhNative:"Chinese",zhDesc:"普通话 · HSK 各级独立",enName:"英语",enNative:"English",enDesc:"按 CEFR 分级的词汇，附释义与例句",
-uiEnHint:"Every menu, hint and explanation in English",uiZhHint:"所有菜单、提示与讲解均使用中文",
+s3k:"第 4 步 · 你的计划",s3t:"设定你的起点。",s3s:"选择级别与每组词数。两者随时可改，也不限制你的学习总量。",
+s4k:"第 5 步 · 完成",s4t:"设置好了。",s4s:"你的个人资料和学习选择都保存在这台设备上。",
+zhName:"中文",zhNative:"Chinese",zhDesc:"普通话 · HSK 各级独立",enName:"英语",enNative:"English",enDesc:"按 CEFR 分级的词汇，附释义与例句",frName:"法语",frNative:"Français",frDesc:"按 CEFR 级别整理的法语词汇",
+uiEnHint:"Every menu, hint and explanation in English",uiZhHint:"所有菜单、提示与讲解均使用中文",uiFrHint:"所有菜单、提示和说明均使用法语",
 preview:"实时预览",pvCaption:"这就是你的应用将呈现的样子，改动任一选择立即更新。",
 learning:"正在学",interface:"界面",greet:"欢迎回来",pvContinue:"继续",pvNav:["学习","词库","统计","我的"],
 sessionLbl:"每组词数",scriptLabel:"汉字字形",scriptHint:"随时切换，两套都会保存",simp:"简体",trad:"繁体",
-romanLabel:"显示注音",romanZh:"每个词标注拼音",romanEn:"单词旁显示释义",audioLabel:"界面音效",audioHint:"按键音、提示音与单词发音",
-onlineLabel:"在线翻译",onlineHint:"默认关闭，会把文本发送给第三方",
+romanLabel:"显示注音",romanZh:"每个词标注拼音",romanEn:"单词旁显示发音",audioLabel:"界面音效",audioHint:"按键音、提示音与单词发音",
+onlineLabel:"在线翻译",onlineHint:"默认关闭。选择法语界面后，此功能会按需机器翻译当前显示的词义；文本会发送给第三方服务。",
 sumLearn:"你正在学",sumUi:"界面语言",sumLevel:"起始级别",sumSession:"每组词数",
-comboEyebrow:"四种组合全部支持",comboTitle:"任意目标语言，任意界面语言，没有强制默认。",
-comboLede:"多数应用把这两个设置捆成一个。Daily Lingo 把它们分开，让北京的初学者和柏林的初学者都能落在自己读得懂的界面上。点击卡片即可实时应用。",
+comboEyebrow:"九种组合全部支持",comboTitle:"任意目标语言，任意界面语言，没有强制默认。",
+comboLede:"多数应用把这两个设置捆成一个。Daily Lingo 把它们分开，让北京、柏林和巴黎的初学者都能使用自己读得懂的界面。点击卡片即可实时应用。",
 active:"当前",comboNote:"点击应用此组合",
 whyEyebrow:"免费就是免费",whyTitle:"没有付费墙，没有配额，没有账号。",
 feats:[["真实分级词库","数千 HSK 与 CEFR 词汇，各级独立，可搜索可排序。"],["进度归你所有","一切保存在你的设备上。导出、代码同步或清空，都由你决定。"],["每个词都能听","浏览器语音合成，用正确的口音朗读任意单词或故事。"],["份量自定","每组一个词或一百个词。已掌握的词由你自己随时标记。"]],
-appHi:["早上好","下午好","晚上好"],
+appHi:["早上好，{name}","下午好，{name}","晚上好，{name}"],
 migrated:"你的进度已从旧版本迁移过来。已掌握的词现在按词本身保存，修改词库文件不会再让标记错位。",dismiss:"知道了"
 }};
+T.fr=Object.assign({},T.en,{
+uiEnHint:"Menus, indications et explications en anglais",uiZhHint:"Menus, indications et explications en chinois",
+brandSub:"Les langues au quotidien",navLearn:"Apprendre",navLibrary:"Bibliothèque",navStats:"Statistiques",navSetup:"Configuration et infos",
+soundOn:"Son activé",soundOff:"Son coupé",tools:"Outils",settings:"Paramètres",
+learnEyebrow:"Tout est accessible · à votre rythme",learnSub:"Pas de verrou, pas d'attente, pas de quota quotidien. Étudiez un mot ou mille : toute la bibliothèque est à vous.",
+findLevel:"Évaluer mon niveau",studyLevel:"Étudier ce niveau",studyUnknown:"Étudier les mots inconnus",browse:"Parcourir la bibliothèque",
+heroTitle:"Votre niveau, votre rythme",heroSub:"Choisissez le nombre de mots par session. Chaque session propose un nouveau mélange, en privilégiant les mots que vous n'avez pas encore maîtrisés.",
+wordsN:"{n} mots",knownOf:"{a} mots maîtrisés sur {b}",
+queueTitle:"File d'étude",queueHint:"glisser pour réorganiser",queueEmpty:"Votre file est vide. Ajoutez des mots depuis la bibliothèque pour créer votre session sur mesure.",queueStudy:"Étudier la file",queueClear:"Vider la file",
+actTitle:"7 derniers jours",actHint:"mots marqués comme maîtrisés",
+miniTitle:"Progression",miniMore:"Statistiques complètes",wodTitle:"Mot du jour",storyTitle:"Texte gradué",storyHint:"Touchez un mot en surbrillance pour écouter sa prononciation et voir son sens",
+stStreak:"jours consécutifs",stXp:"XP au total",stKnown:"mots maîtrisés",stAcc:"précision",stSessions:"sessions",
+footNote:"Bibliothèque HSK et CECR complète · progression conservée sur votre appareil · IA locale ou votre propre clé cloud",
+libEyebrow:"Parcourir · rechercher · marquer · étudier",libTitle:"La bibliothèque",libSub:"Chaque niveau est séparé. Ouvrez un mot pour voir ses détails ou activez le mode de marquage pour sélectionner les mots que vous connaissez déjà.",
+scope:"Portée",scopeLevel:"Ce niveau",scopeAll:"Tous les niveaux",filter:"Afficher",fAll:"Tout",fKnown:"Maîtrisés",fNew:"À apprendre",
+sort:"Trier",sortOrder:"Ordre de la liste",sortAlpha:"A → Z",sortKnown:"Maîtrisés d'abord",sortNew:"À apprendre d'abord",
+size:"Par page",density:"Densité",cozy:"Aérée",compact:"Compacte",markMode:"Mode marquage",roman:"Prononciation",
+selectPage:"Sélectionner la page",saveView:"Enregistrer la vue",savedViews:"Vues enregistrées",noViews:"Aucune vue enregistrée. Choisissez une portée, un filtre et un tri, puis enregistrez-la.",
+selN:"{n} sélectionnés",markKnown:"Marquer comme maîtrisé",markUnknown:"Marquer comme inconnu",addQueue:"Ajouter à la file",studySel:"Étudier la sélection",clearSel:"Effacer",selOne:"Sélectionner",
+loadMore:"Afficher {n} de plus",showing:"Affichage de {a} sur {b}",noResults:"Aucun résultat ne correspond à ces filtres. Effacez la recherche ou élargissez la portée à tous les niveaux.",clearFilters:"Effacer les filtres",
+markBarOn:"Le mode marquage est activé : touchez une carte pour changer son état de maîtrise.",markBarOff:"Désactiver",
+bandNote:"Le HSK 3.0 regroupe les niveaux 7 à 9 dans un seul palier ; ces mots sont donc classés sous HSK 7. Les niveaux 1 à 6 ont chacun leur liste.",
+enNote:"Le vocabulaire anglais est organisé par niveaux du CECR.",
+frNote:"Les mots français suivent les niveaux CECR de FLELex / Beacco. Une traduction chinoise est affichée lorsqu'une source en fournit une ; sinon, elle est indiquée comme indisponible.",
+frNoZhGloss:"Traduction chinoise indisponible",
+frGlossError:"Impossible de traduire ce sens. La définition disponible est affichée.",
+frGlossLoading:"Traduction…",
+frGlossPrompt:"Les sens des mots sont traduits en français en ligne à la demande. Voulez-vous activer cette option ?",
+frGlossEnable:"Activer les sens en français",
+words:"mots",levels:"niveaux",known:"Maîtrisé",notKnown:"À apprendre",detailTitle:"Mot",prev:"Précédent",nextWord:"Suivant",
+stEyebrow:"Vos données · vos choix",stTitle:"Statistiques",stSub:"Progression par niveau dans les bibliothèques, et un tableau pour marquer les mots que vous connaissez.",
+secZh:"Chinois · HSK",secEn:"Anglais · CECR",secFr:"Français · CECR",markWords:"Marquer les mots",notLoaded:"non chargé",
+markTitle:"Marquez les mots que vous connaissez",markHint:"un toucher pour changer l'état",markLvl:"Niveau",markAll:"Tout marquer comme maîtrisé",clearLvl:"Effacer ce niveau",
+sync:"Synchroniser les appareils",exportJson:"Exporter en JSON",
+placeTitle:"Évaluer votre niveau",placeSub:"Douze questions de difficulté croissante. Vous pouvez passer à tout moment : rien n'est verrouillé.",
+placeSkip:"Passer",placeQ:"Question {a} sur {b}",placeResult:"Niveau suggéré",placeAccept:"Choisir ce niveau",
+correct:"Correct",incorrect:"Pas tout à fait",answerWas:"Réponse :",continue:"Continuer",finish:"Terminer",
+lessonTitle:"Session",qOf:"Question {a} sur {b}",qMeaning:"Que signifie ce mot ?",qListen:"Quel mot avez-vous entendu ?",qPinyin:"Quelle prononciation correspond ?",
+doneTitle:"Session terminée",doneSub:"Chaque bonne réponse a été marquée comme maîtrisée.",xpEarned:"XP gagnés",acc:"précision",wordsLbl:"nouveaux mots",
+backLearn:"Retour à l'étude",again:"Nouvelle session",markedN:"{n} mots marqués comme maîtrisés",undo:"Annuler",restored:"Rétabli",unmarkedN:"{n} mots marqués comme inconnus",
+targetLang:"Langue étudiée",uiLang:"Langue de l'application",levelLabel:"Niveau actuel",reset:"Réinitialiser toute la progression",resetDone:"Progression réinitialisée",
+runSetup:"Relancer la configuration",loadDemo:"Charger la progression de démonstration",saved:"Enregistré",applied:"Appliqué",queueAdded:"Ajouté à la file",queueRemoved:"Retiré de la file",
+nameLabel:"Votre nom",nameHint:"Utilisé dans les salutations et par le tuteur IA. Enregistré localement ; transmis uniquement si vous utilisez un tuteur IA cloud.",namePlaceholder:"Comment souhaitez-vous être appelé·e ?",nameRequired:"Veuillez saisir un nom.",nameSaved:"Nom mis à jour.",saveName:"Enregistrer le nom",nameFallback:"apprenant·e",sumName:"Votre nom",
+toolsTitle:"Outils",toolsSub:"Tuteur IA, traduction et synchronisation entre appareils — directement dans votre navigateur.",
+toolAI:"Tuteur IA",toolAId:"Modèle local ou votre propre clé cloud",toolTR:"Traducteur",toolTRd:"Anglais ↔ chinois ↔ arabe ↔ français ↔ espagnol",toolQR:"Synchroniser la progression",toolQRd:"Retrouvez vos mots maîtrisés sur un autre appareil",
+aiTitle:"Tuteur IA",aiPh:"Écrivez un message…",aiThinking:"Réflexion…",aiErr:"Une erreur est survenue. Réessayez.",
+engLocal:"Sur l'appareil",engLocalD:"Privé · hors ligne · sans clé",
+engCloud:"Cloud",engCloudD:"Votre clé · tous fournisseurs",
+engDemo:"Démo",engDemoD:"Réponses d'exemple · toujours disponible",
+engAvail:"Disponible",engUnavail:"Non pris en charge ici",engReady:"Chargé",engConnected:"Connecté",engNoKey:"Aucune clé",engAlways:"Toujours disponible",
+localTitle:"Modèle local",localIntro:"Fonctionne entièrement dans ce navigateur grâce à WebGPU. Rien ne quitte votre appareil et aucune clé n'est nécessaire.",
+localDownload:"Télécharger le modèle",localLoading:"Téléchargement…",localReady:"Modèle chargé et prêt",
+localNoGpu:"Ce navigateur ne prend pas en charge WebGPU. Utilisez Chrome ou Edge sur ordinateur via HTTPS, ou choisissez Cloud ou Démo ci-dessus.",
+localNoGpuMobile:"Les téléphones ne peuvent généralement pas exécuter le modèle local. Le cloud avec votre propre clé fonctionne partout ; la démo ne nécessite aucune configuration.",
+localFailed:"Le modèle n'a pas pu être chargé sur cet appareil. Cloud et Démo restent disponibles.",
+localSize:"Le premier téléchargement fait environ {n}. Le modèle sera ensuite mis en cache.",
+cloudTitle:"Connexion cloud",cloudIntro:"Utilisez votre propre clé API. Elle est stockée uniquement dans ce navigateur et n'est jamais incluse dans les exports ou les QR codes.",
+aiProvider:"Fournisseur",aiModel:"Modèle",aiKey:"Clé API",aiKeyPh:"Collez votre clé",aiBaseUrl:"URL de base",
+aiReveal:"Afficher",aiHide:"Masquer",aiSave:"Enregistrer et connecter",aiTest:"Tester",aiTestOk:"La connexion fonctionne.",
+aiForget:"Oublier la clé",aiForgot:"Clé supprimée de ce navigateur.",
+aiTemp:"Température",aiMaxTok:"Longueur de réponse",aiStream:"Réponses en flux continu",
+aiFetchModels:"Récupérer les modèles",aiModelsLoaded:"{n} modèles chargés",aiModelsFail:"Liste indisponible — saisissez le nom du modèle manuellement.",
+aiGetKey:"Obtenir une clé",aiVerified:"Vérifié",aiUnverified:"Non vérifié",
+aiPrivacy:"Vos messages sont transmis au fournisseur choisi. Le reste demeure sur cet appareil.",
+aiPickEngine:"Choisissez un moteur ci-dessus pour commencer la conversation.",
+aiErrKEY:"Clé refusée. Vérifiez-la et réessayez.",
+aiErrRATE:"Limite de requêtes atteinte. Patientez ou changez de fournisseur.",
+aiErrCREDITS:"Le crédit de ce compte est épuisé.",
+aiErrMODEL:"Modèle ou endpoint introuvable. Vérifiez son nom.",
+aiErrDOWN:"Le serveur du fournisseur a rencontré une erreur. Réessayez.",
+aiErrNETWORK:"Impossible de joindre le fournisseur. Certains endpoints bloquent les requêtes du navigateur ; OpenRouter fonctionne dans le navigateur.",
+aiErrEMPTY:"Le fournisseur a renvoyé une réponse vide.",
+aiErrNOKEY:"Ajoutez d'abord une clé de fournisseur.",
+aiErrABORT:"Requête annulée.",
+aiErrHTTP:"La requête a échoué. Réessayez.",
+trTitle:"Traducteur",trPh:"Saisissez le texte à traduire…",trBtn:"Traduire",trAuto:"Détection auto",trEmpty:"La traduction apparaîtra ici.",trErr:"Échec de la traduction. Vérifiez votre connexion et réessayez.",trCopied:"Copié.",
+trGate:"La traduction utilise un service tiers en ligne. Le texte saisi quittera cet appareil. Le reste de Daily Lingo fonctionne localement.",trEnable:"Activer la traduction en ligne",trDisable:"Désactiver la traduction en ligne",trOn:"La traduction en ligne est activée",
+qrTitle:"Synchroniser la progression",qrShow:"Afficher le QR code",qrScan:"Scanner le QR code",qrCopy:"Copier le code",qrImport:"Importer le code",qrPastePh:"Collez ici un code de progression…",
+qrScanStart:"Démarrer la caméra",qrScanStop:"Arrêter",qrScanHint:"Pointez la caméra vers un QR code Daily Lingo affiché sur un autre appareil. Les anciens codes DL5 et DL2 sont également acceptés.",
+qrOk:"Progression importée.",qrBad:"Ce code n'est pas valide.",qrLegacy:"Ancien code importé et converti au nouveau format.",
+qrNoCam:"Caméra indisponible. Utilisez plutôt Copier / Importer le code.",qrLibErr:"Impossible de créer le QR code. Utilisez Copier le code.",
+qrShareHint:"Scannez ce code sur un autre appareil pour transférer tous les mots marqués comme maîtrisés.",qrBig:"Ce code est trop long pour un QR fiable — utilisez Copier le code.",
+play:"Écouter",noSpeech:"La synthèse vocale n'est pas disponible dans ce navigateur",close:"Fermer",back:"Retour",next:"Continuer",enter:"Entrer dans Daily Lingo",edit:"Modifier",
+eyebrow:"Deux choix · sans présupposé",heroA:"Apprenez une langue.",heroB:"Utilisez l'application dans une autre.",
+lede:"Choisissez séparément <b>ce que vous apprenez</b> et <b>la langue de l'interface</b>. Parcourez ensuite toute la bibliothèque à votre rythme.",
+steps:["Votre nom","Langue étudiée","Interface","Programme","Prêt"],nameStepK:"Bienvenue · Votre profil",nameStepT:"Comment souhaitez-vous être appelé·e ?",nameStepS:"Votre nom personnalise l'application et le tuteur IA. Il est enregistré sur cet appareil et transmis uniquement si vous utilisez un tuteur IA cloud. Modifiez-le à tout moment dans les paramètres.",
+s1k:"Étape 2 · Langue",s1t:"Quelle langue souhaitez-vous apprendre ?",s1s:"C'est la langue que vous étudiez. Elle ne modifie pas la langue des boutons de l'application.",
+s2k:"Étape 3 · Interface",s2t:"Dans quelle langue afficher l'application ?",s2s:"Les menus, explications et retours utilisent cette langue, indépendamment de votre langue d'étude.",
+s2note:"Aucun choix n'est définitif. Changez-le à tout moment depuis la barre supérieure ou les paramètres ; votre progression est conservée.",
+s3k:"Étape 4 · Votre programme",s3t:"Choisissez votre point de départ.",s3s:"Choisissez un niveau et le nombre de mots par session. Vous pourrez les modifier à tout moment.",
+s4k:"Étape 5 · Terminé",s4t:"Votre configuration est prête.",s4s:"Votre profil et vos choix d'apprentissage sont enregistrés sur cet appareil.",
+zhName:"Chinois",zhNative:"中文",zhDesc:"Mandarin · niveaux HSK séparés",enName:"Anglais",enNative:"English",enDesc:"Vocabulaire classé par niveaux CECR, avec définitions et exemples",frName:"Français",frNative:"Français",frDesc:"Vocabulaire français classé par niveaux CECR",
+uiEnHint:"Menus, indications et explications en anglais",uiZhHint:"Menus, indications et explications en chinois",uiFrHint:"Menus, indications et explications en français",
+preview:"Aperçu en direct",pvCaption:"Voici à quoi ressemblera l'application. Modifiez vos choix pour voir l'aperçu changer.",
+learning:"Langue étudiée",interface:"Interface",greet:"Bienvenue",pvContinue:"Continuer",pvNav:["Étude","Bibliothèque","Stats","Profil"],
+sessionLbl:"Mots par session",scriptLabel:"Caractères chinois",scriptHint:"Changez à tout moment — les deux écritures sont conservées",simp:"Simplifié",trad:"Traditionnel",
+romanLabel:"Afficher la prononciation",romanZh:"Pinyin pour chaque mot",romanEn:"Prononciation à côté de chaque mot",audioLabel:"Sons de l'interface",audioHint:"Sons des boutons et prononciation des mots",
+onlineLabel:"Traduction en ligne",onlineHint:"Désactivée par défaut. Avec l'interface française, cette option traduit automatiquement les sens affichés à la demande ; le texte est envoyé à un service tiers.",
+sumLearn:"Vous apprenez",sumUi:"Langue de l'application",sumLevel:"Niveau de départ",sumSession:"Mots par session",
+comboEyebrow:"Neuf combinaisons possibles",comboTitle:"Toute langue cible, toute langue d'interface, sans choix imposé.",
+comboLede:"La plupart des applications confondent ces deux réglages. Daily Lingo les sépare pour que chacun puisse apprendre dans la langue d'interface qu'il comprend. Touchez une carte pour appliquer la combinaison.",
+active:"Active",comboNote:"Touchez pour appliquer cette combinaison",
+whyEyebrow:"Gratuit, vraiment",whyTitle:"Pas d'abonnement, pas de quota, pas de compte.",
+feats:[["Une vraie bibliothèque graduée","Des milliers de mots HSK et CECR, classés par niveau, consultables et triables."],["Votre progression vous appartient","Tout reste sur votre appareil. Exportez-la, synchronisez-la par code ou effacez-la : à vous de choisir."],["Écoutez chaque mot","La synthèse vocale du navigateur prononce les mots et les textes avec l'accent adapté."],["Étudiez à votre rythme","Un mot ou cent par session. Marquez vous-même les mots que vous connaissez, quand vous le souhaitez."]],
+appHi:["Bonjour, {name}","Bon après-midi, {name}","Bonsoir, {name}"],
+migrated:"Votre progression a été transférée depuis une ancienne version. Les mots maîtrisés sont désormais enregistrés par mot ; les modifications de la bibliothèque ne décalent plus vos marques.",dismiss:"Ignorer",
+tierBeginner:"Débutant",tierElementary:"Élémentaire",tierIntermediate:"Intermédiaire",tierAdvanced:"Avancé"
+});
+T.en.tierBeginner="Beginner";T.en.tierElementary="Elementary";T.en.tierIntermediate="Intermediate";T.en.tierAdvanced="Advanced";
+T.zh.tierBeginner="入门";T.zh.tierElementary="初级";T.zh.tierIntermediate="中级";T.zh.tierAdvanced="高级";
 
 /* ══════ data ══════ */
 var SEED_ZH=[{s:"你好",p:"nǐ hǎo",en:"hello",hsk:1},{s:"谢谢",p:"xiè xie",en:"thank you",hsk:1},{s:"朋友",p:"péng you",en:"friend",hsk:1},{s:"学习",p:"xué xí",en:"to study",hsk:1},{s:"今天",p:"jīn tiān",en:"today",hsk:1},{s:"喜欢",p:"xǐ huan",en:"to like",hsk:1}];
 var SEED_EN=[{w:"greeting",en:"a polite word of welcome",cefr:"A1"},{w:"schedule",en:"a plan of times for events",cefr:"A2"},{w:"commute",en:"to travel regularly to work",cefr:"B1"}];
-var ZH=((window.ZH_WORDS&&window.ZH_WORDS.length)?window.ZH_WORDS:SEED_ZH).map(function(w){return{s:String(w.s||""),t:String(w.t||w.s||""),p:String(w.p||""),en:String(w.en||""),zh:String(w.zh||""),hsk:Number(w.hsk)||1};}).filter(function(w){return w.s;});
-var EN=((window.EN_WORDS&&window.EN_WORDS.length)?window.EN_WORDS:SEED_EN).map(function(w){return{w:String(w.w||""),ipa:String(w.ipa||""),pos:String(w.pos||""),en:String(w.en||w.w||""),zh:String(w.zh||""),cefr:String(w.cefr||"A1").toUpperCase(),example:String(w.example||"")};}).filter(function(w){return w.w;});
-var ALL={zh:ZH,en:EN};
-var LEVELS_ALL={zh:["hsk1","hsk2","hsk3","hsk4","hsk5","hsk6","hsk7","hsk8","hsk9"],en:["a1","a2","b1","b2","c1","c2"]};
+var ZH=((window.ZH_WORDS&&window.ZH_WORDS.length)?window.ZH_WORDS:SEED_ZH).map(function(w){return{s:String(w.s||""),t:String(w.t||w.s||""),p:String(w.p||""),en:String(w.en||""),zh:String(w.zh||""),fr:String(w.fr||""),hsk:Number(w.hsk)||1};}).filter(function(w){return w.s;});
+var EN=((window.EN_WORDS&&window.EN_WORDS.length)?window.EN_WORDS:SEED_EN).map(function(w){return{w:String(w.w||""),ipa:String(w.ipa||""),pos:String(w.pos||""),en:String(w.en||w.w||""),zh:String(w.zh||""),fr:String(w.fr||""),cefr:String(w.cefr||"A1").toUpperCase(),example:String(w.example||"")};}).filter(function(w){return w.w;});
+var FR=((window.FR_WORDS&&window.FR_WORDS.length)?window.FR_WORDS:[]).map(function(w){return{w:String(w.w||""),ipa:String(w.ipa||""),pos:String(w.pos||""),en:String(w.en||""),zh:String(w.zh||""),fr:String(w.fr||""),cefr:String(w.cefr||"A1").toUpperCase()};}).filter(function(w){return w.w;});
+var ALL={zh:ZH,en:EN,fr:FR};
+var LEVELS_ALL={zh:["hsk1","hsk2","hsk3","hsk4","hsk5","hsk6","hsk7","hsk8","hsk9"],en:["a1","a2","b1","b2","c1","c2"],fr:["fra1","fra2","frb1","frb2","frc1","frc2"]};
 var CACHE={};
 function wordsOf(target,level){
 var k=target+"|"+level;
 if(CACHE[k])return CACHE[k].list;
 var out;
 if(target==="zh"){var n=parseInt(String(level).replace(/\D/g,""),10)||1;out=ZH.filter(function(w){return w.hsk===n;});}
-else{var c=String(level).toUpperCase();out=EN.filter(function(w){return w.cefr===c;});}
+else{var c=String(level).slice(target==="fr"?2:0).toUpperCase();out=ALL[target].filter(function(w){return w.cefr===c;});}
 var list=out.map(function(w,i){return Object.assign({},w,{idx:i,level:level,target:target});});
 var byWid=new Map();
 list.forEach(function(w){var id=Model.wid(w);if(!byWid.has(id))byWid.set(id,w);});
@@ -1169,19 +1307,22 @@ function keyOf(w){return w.target+"|"+w.level+"|"+Model.wid(w);}
 function parseKey(k){var p=String(k).split("|");return p.length===3?{target:p[0],level:p[1],wid:p[2]}:null;}
 function resolveKey(k){var p=parseKey(k);return p?resolve(p.target,p.level,p.wid):null;}
 function loadedLevels(target){return LEVELS_ALL[target].filter(function(l){return wordsOf(target,l).length>0;});}
-var FORM=new Map(),ENFORM=new Map();
+var FORM=new Map(),ENFORM=new Map(),FRFORM=new Map();
 ZH.forEach(function(w){if(!FORM.has(w.s))FORM.set(w.s,w);if(w.t&&!FORM.has(w.t))FORM.set(w.t,w);});
 EN.forEach(function(w){var k=w.w.toLowerCase();if(!ENFORM.has(k))ENFORM.set(k,w);});
+FR.forEach(function(w){var k=w.w.toLocaleLowerCase("fr");if(!FRFORM.has(k))FRFORM.set(k,w);});
 function levelHue(target,level){var i=LEVELS_ALL[target].indexOf(level);return HUES[(i<0?0:i)%HUES.length];}
 function levelLabel(target,level){
 if(target==="zh")return"HSK "+(parseInt(String(level).replace(/\D/g,""),10)||1);
-return"CEFR "+String(level).toUpperCase();
+return"CEFR "+String(level).slice(target==="fr"?2:0).toUpperCase();
 }
 function levelName(target,level){
 var base=levelLabel(target,level),tier,c;
-if(target==="zh"){var n=parseInt(String(level).replace(/\D/g,""),10)||1;tier=S.ui==="zh"?(n<=2?"入门":n<=4?"初级":n<=6?"中级":"高级"):(n<=2?"Beginner":n<=4?"Elementary":n<=6?"Intermediate":"Advanced");return base+" · "+tier;}
-c=String(level).toUpperCase();tier=S.ui==="zh"?(c[0]==="A"?"入门":c[0]==="B"?"中级":"高级"):(c[0]==="A"?"Beginner":c[0]==="B"?"Intermediate":"Advanced");return base+" · "+tier;
+if(target==="zh"){var n=parseInt(String(level).replace(/\D/g,""),10)||1;tier=t(n<=2?"tierBeginner":n<=4?"tierElementary":n<=6?"tierIntermediate":"tierAdvanced");return base+" · "+tier;}
+c=String(level).slice(target==="fr"?2:0).toUpperCase();tier=t(c[0]==="A"?"tierBeginner":c[0]==="B"?"tierIntermediate":"tierAdvanced");return base+" · "+tier;
 }
+function isLatinTarget(target){return target==="en"||target==="fr";}
+function targetNameKey(target){return target+"Name";}
 function storyOf(){
 var day=new Date().getDate(),store,arr,st,txt,rows,i,keys;
 try{
@@ -1190,13 +1331,17 @@ var n=String(parseInt(S.level.replace(/\D/g,""),10)||1);
 store=window.ZH_STORIES||{};
 arr=store[n]||store[String(Math.min(5,parseInt(n,10)))];
 if(arr&&arr.length){st=arr[day%arr.length];txt=(st.s||[]).map(function(r){return Array.isArray(r)?r[0]:String(r);}).join("");if(txt)return{title:st.t||"",te:st.te||"",text:txt};}
+}else if(S.target==="fr"){
+store=window.FR_STORIES||{};
+keys=[S.level.toUpperCase(),S.level,"A1","1"];
+for(i=0;i<keys.length;i++){arr=store[keys[i]];if(arr&&arr.length){st=arr[day%arr.length];rows=st.s||st.sentences||[];txt=rows.map(function(r){return Array.isArray(r)?r[0]:String(r);}).join(" ");if(txt)return{title:st.t||st.title||"",te:st.te||"",text:txt};}}
 }else{
 store=window.EN_STORIES||{};
 keys=[S.level.toUpperCase(),S.level,"A1","1"];
 for(i=0;i<keys.length;i++){arr=store[keys[i]];if(arr&&arr.length){st=arr[day%arr.length];rows=st.s||st.sentences||[];txt=rows.map(function(r){return Array.isArray(r)?r[0]:String(r);}).join(" ");if(txt)return{title:st.t||st.title||"",te:st.te||"",text:txt};}}
 }
 }catch(e){}
-return{title:"",te:"",text:S.target==="zh"?"今天下雨，我和朋友去图书馆。我们喜欢在那里学习。回家以后，我喝一杯咖啡，给朋友发消息：谢谢你今天的帮助！":"Learning a language is not only about momentum. A resilient learner stays pragmatic: when a phrase feels ambiguous, they look for the nuance, negotiate the meaning, and try again."};
+return{title:"",te:"",text:S.target==="zh"?"今天下雨，我和朋友去图书馆。我们喜欢在那里学习。回家以后，我喝一杯咖啡，给朋友发消息：谢谢你今天的帮助！":S.target==="fr"?"Bonjour ! Je m'appelle Léa. J'aime lire et apprendre le français.":"Learning a language is not only about momentum. A resilient learner stays pragmatic: when a phrase feels ambiguous, they look for the nuance, negotiate the meaning, and try again."};
 }
 
 /* ══════ state ══════ */
@@ -1204,9 +1349,9 @@ var KEY="dailylingo.v6";
 var LEGACY_KEYS=["dailylingo.v5","dailylingo.v2"];
 function clone(o){return JSON.parse(JSON.stringify(o));}
 var defaults={
-ui:"en",target:"zh",level:"hsk1",script:"simplified",roman:true,sound:true,onlineTranslate:false,
-sessionIdx:1,view:"learn",step:0,aiEngine:"auto",
-page:{zh:{scope:"level",q:"",filter:"all",sort:"order",size:60,shown:60,mark:false,density:"cozy"},en:{scope:"level",q:"",filter:"all",sort:"order",size:60,shown:60,mark:false,density:"cozy"}},
+name:"",ui:"en",target:"zh",level:"hsk1",script:"simplified",roman:true,sound:true,onlineTranslate:false,
+sessionIdx:1,view:DEMO?"learn":"setup",step:0,aiEngine:"auto",
+page:{zh:{scope:"level",q:"",filter:"all",sort:"order",size:60,shown:60,mark:false,density:"cozy"},en:{scope:"level",q:"",filter:"all",sort:"order",size:60,shown:60,mark:false,density:"cozy"},fr:{scope:"level",q:"",filter:"all",sort:"order",size:60,shown:60,mark:false,density:"cozy"}},
 markLevel:"hsk1",markQ:"",markShown:120,
 sel:[],queue:[],views:[],migrated:false,
 progress:{xp:0,streak:0,lastDay:null,known:{},knownV:2,sessions:0,answered:0,correct:0,history:{}}
@@ -1228,7 +1373,7 @@ Object.keys(p.known).forEach(function(lv){
 var arr=p.known[lv];
 if(!Array.isArray(arr))return;
 if(arr.length&&typeof arr[0]==="string"){next[lv]=arr.filter(function(x){return typeof x==="string"&&x;});return;}
-var tg=lv.indexOf("hsk")===0?"zh":"en";
+var tg=lv.indexOf("hsk")===0?"zh":(lv.indexOf("fr")===0?"fr":"en");
 if(LEVELS_ALL[tg].indexOf(lv)<0)return;
 var list=wordsOf(tg,lv),ids=[];
 arr.forEach(function(i){var w=list[Number(i)];if(w){ids.push(Model.wid(w));changed=true;}});
@@ -1267,9 +1412,14 @@ return seedQueue(f);
 }
 var p=JSON.parse(raw);
 var s=Object.assign(clone(defaults),p);
+s.name=normalizeName(s.name);
+var savedStep=parseInt(s.step,10);
+s.step=isFinite(savedStep)?Math.max(0,Math.min(4,savedStep)):0;
+if(!s.name&&!DEMO){s.view="setup";s.step=0;}
 s.page=Object.assign(clone(defaults.page),p.page||{});
 s.page.zh=Object.assign(clone(defaults.page.zh),(p.page&&p.page.zh)||{});
 s.page.en=Object.assign(clone(defaults.page.en),(p.page&&p.page.en)||{});
+s.page.fr=Object.assign(clone(defaults.page.fr),(p.page&&p.page.fr)||{});
 s.progress=Object.assign(clone(defaults.progress),p.progress||{});
 var didMigrate=migrateKnown(s.progress);
 if(!s.progress.history||typeof s.progress.history!=="object")s.progress.history={};
@@ -1291,7 +1441,10 @@ var KS={},knownRev=0;
 function rebuildSets(){KS={};Object.keys(S.progress.known).forEach(function(k){KS[k]=new Set(S.progress.known[k]||[]);});knownRev++;}
 rebuildSets();
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+function normalizeName(value){return String(value||"").replace(/[\u0000-\u001f\u007f]/g,"").replace(/\s+/g," ").trim().slice(0,40);}
 function t(k){return T[S.ui][k];}
+function uiName(ui){return ui==="zh"?"简体中文":ui==="fr"?"Français":"English";}
+function uiShort(ui){return ui==="zh"?"中文":ui==="fr"?"FR":"EN";}
 function fmt(str,map){return String(str).replace(/\{(\w+)\}/g,function(_,k){return map[k];});}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 var reduced=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -1299,7 +1452,7 @@ function P(){return S.page[S.target];}
 function sessionSize(){return SESSION_STEPS[S.sessionIdx];}
 function isKnown(w){var set=KS[w.level];return !!(set&&set.has(Model.wid(w)));}
 function knownCount(target,level){var set=KS[level];if(!set)return 0;var m=mapOf(target,level),n=0;set.forEach(function(id){if(m.has(id))n++;});return n;}
-function totalKnown(){var n=0;LEVELS_ALL.zh.forEach(function(l){n+=knownCount("zh",l);});LEVELS_ALL.en.forEach(function(l){n+=knownCount("en",l);});return n;}
+function totalKnown(){var n=0;["zh","en","fr"].forEach(function(tg){LEVELS_ALL[tg].forEach(function(l){n+=knownCount(tg,l);});});return n;}
 function setKnown(w,val){
 var id=Model.wid(w);if(!id)return false;
 var arr=S.progress.known[w.level]||(S.progress.known[w.level]=[]);
@@ -1311,8 +1464,70 @@ set.delete(id);S.progress.known[w.level]=arr.filter(function(x){return x!==id;})
 function bumpHistory(n){if(!n)return;var k=Model.dayKey();S.progress.history[k]=(S.progress.history[k]||0)+n;}
 function creditStreak(){var r=Model.nextStreak(S.progress.streak,S.progress.lastDay,Model.dayKey());S.progress.streak=r.streak;S.progress.lastDay=r.lastDay;}
 function wordDisplay(w){if(!w)return"—";if(w.target==="zh")return S.script==="traditional"?(w.t||w.s):w.s;return w.w||w.s;}
-function wordRoman(w){if(!w)return"";return w.target==="en"?(w.ipa||""):(w.p||"");}
-function wordMeaning(w){if(!w)return"";if(S.ui==="zh")return w.zh||w.en||"";return w.en||w.zh||"";}
+function wordRoman(w){if(!w)return"";return w.target==="zh"?(w.p||""):(w.ipa||"");}
+var FR_GLOSS_KEY="dailylingo.frGloss.v1",FR_GLOSS_CACHE=Object.create(null),FR_GLOSS_PENDING=Object.create(null),FR_GLOSS_QUEUE=[],FR_GLOSS_ACTIVE=0,FR_GLOSS_ERROR_SHOWN=false,FR_GLOSS_SAVE_TIMER=0;
+try{
+var savedFrGlosses=JSON.parse(localStorage.getItem(FR_GLOSS_KEY)||"{}");
+if(savedFrGlosses&&typeof savedFrGlosses==="object")Object.keys(savedFrGlosses).forEach(function(k){if(typeof savedFrGlosses[k]==="string")FR_GLOSS_CACHE[k]=savedFrGlosses[k];});
+}catch(err){console.warn("Unable to load cached French glosses.",err);}
+function frenchGlossKey(w){return w.target+"|"+Model.wid(w)+"|"+String(w.en||w.zh||"").trim();}
+function saveFrenchGlosses(){
+if(FR_GLOSS_SAVE_TIMER)clearTimeout(FR_GLOSS_SAVE_TIMER);
+FR_GLOSS_SAVE_TIMER=setTimeout(function(){
+var keys=Object.keys(FR_GLOSS_CACHE);
+while(keys.length>2000)delete FR_GLOSS_CACHE[keys.shift()];
+try{localStorage.setItem(FR_GLOSS_KEY,JSON.stringify(FR_GLOSS_CACHE));}
+catch(err){console.warn("Unable to save cached French glosses.",err);}
+FR_GLOSS_SAVE_TIMER=0;
+},500);
+}
+function refreshFrenchGloss(key,value){
+document.querySelectorAll("[data-fr-meaning]").forEach(function(el){if(el.dataset.frMeaning===key)el.textContent=value;});
+document.querySelectorAll("[data-fr-meaning-label]").forEach(function(el){if(el.dataset.frMeaningLabel===key)el.setAttribute("aria-label",el.dataset.frMeaningPrefix+value);});
+}
+function runFrenchGlossQueue(){
+if(S.ui!=="fr"||!S.onlineTranslate){while(FR_GLOSS_QUEUE.length)delete FR_GLOSS_PENDING[FR_GLOSS_QUEUE.shift().key];return;}
+while(FR_GLOSS_ACTIVE<2&&FR_GLOSS_QUEUE.length){
+(function(item){
+FR_GLOSS_ACTIVE++;
+var url="https://api.mymemory.translated.net/get?q="+encodeURIComponent(item.text.slice(0,500))+"&langpair="+encodeURIComponent(mmCode(item.from)+"|fr");
+fetch(url).then(function(r){if(!r.ok)throw new Error("HTTP "+r.status);return r.json();}).then(function(j){
+var translated=String(j&&j.responseData&&j.responseData.translatedText||"").trim();
+if(!translated||/MYMEMORY WARNING|QUERY LENGTH LIMIT/i.test(translated))throw new Error("Translation unavailable");
+FR_GLOSS_CACHE[item.key]=String(translated).trim();
+saveFrenchGlosses();refreshFrenchGloss(item.key,FR_GLOSS_CACHE[item.key]);
+}).catch(function(err){
+console.warn("Unable to translate a vocabulary gloss into French.",err);
+refreshFrenchGloss(item.key,item.fallback);
+if(!FR_GLOSS_ERROR_SHOWN){FR_GLOSS_ERROR_SHOWN=true;toast(t("frGlossError"),"warn");}
+}).then(function(){delete FR_GLOSS_PENDING[item.key];FR_GLOSS_ACTIVE--;runFrenchGlossQueue();});
+})(FR_GLOSS_QUEUE.shift());
+}
+}
+function queueFrenchGloss(w){
+if(!w||S.ui!=="fr"||!S.onlineTranslate||w.fr)return;
+var text=String(w.en||w.zh||"").trim(),key=frenchGlossKey(w);
+if(!text||FR_GLOSS_CACHE[key]||FR_GLOSS_PENDING[key])return;
+FR_GLOSS_PENDING[key]=true;
+FR_GLOSS_QUEUE.push({key:key,text:text,fallback:text,from:w.en?"en":"zh"});
+runFrenchGlossQueue();
+}
+function wordMeaning(w){
+if(!w)return"";
+if(S.ui==="zh")return w.zh||(w.target==="fr"?t("frNoZhGloss"):(w.en||""));
+if(S.ui==="fr")return w.fr||FR_GLOSS_CACHE[frenchGlossKey(w)]||w.en||w.zh||"";
+return w.en||w.zh||"";
+}
+function meaningHtml(w){
+var meaning=wordMeaning(w);
+if(S.ui!=="fr"||!w||w.fr)return esc(meaning);
+var key=frenchGlossKey(w);
+queueFrenchGloss(w);
+return'<span data-fr-meaning="'+esc(key)+'">'+esc(FR_GLOSS_PENDING[key]?t("frGlossLoading"):meaning)+'</span>';
+}
+function meaningLabelAttrs(w,prefix){
+return S.ui==="fr"&&w&&!w.fr?' data-fr-meaning-label="'+esc(frenchGlossKey(w))+'" data-fr-meaning-prefix="'+esc(prefix||"")+'"':"";
+}
 function validLevel(){var ok=loadedLevels(S.target);if(ok.length&&ok.indexOf(S.level)<0)S.level=ok[0];}
 
 /* ══════ audio ══════ */
@@ -1354,7 +1569,7 @@ gong:function(){tone(110,1.5,"sine",.14);tone(164,1.2,"triangle",.06,.02);}
 function sfx(n){if(S.sound&&SFX[n])SFX[n]();}
 function pickVoice(lang){
 if(!VOICES.length)loadVoices();
-var want=lang==="zh"?"zh":"en";
+var want=lang==="zh"?"zh":lang==="fr"?"fr":"en";
 function norm(x){return String(x.lang||"").toLowerCase().replace("_","-");}
 return VOICES.find(function(x){return norm(x).indexOf(want+"-")===0;})||VOICES.find(function(x){return norm(x).indexOf(want)===0;})||null;
 }
@@ -1367,7 +1582,7 @@ if(speakTimer){clearTimeout(speakTimer);speakTimer=0;}
 ss.cancel();ss.resume();
 var u=new SpeechSynthesisUtterance(String(text||""));
 var v=pickVoice(lang);
-u.lang=lang==="zh"?"zh-CN":"en-US";
+u.lang=lang==="zh"?"zh-CN":lang==="fr"?"fr-FR":"en-US";
 if(v)u.voice=v;
 u.rate=lang==="zh"?.8:.85;u.pitch=1;u.volume=1;
 u.onstart=startKeepAlive;u.onend=stopKeepAlive;u.onerror=stopKeepAlive;
@@ -1491,7 +1706,7 @@ var sig=JSON.stringify([S.target,S.level,S.script,S.ui,p.scope,p.q,p.filter,p.so
 if(filterCache.sig===sig)return filterCache.list;
 var base=p.scope==="all"?loadedLevels(S.target).reduce(function(a,l){return a.concat(wordsOf(S.target,l));},[]):wordsOf(S.target,S.level);
 var q=p.q.trim().toLowerCase();
-if(q)base=base.filter(function(w){return((w.s||"")+" "+(w.t||"")+" "+(w.p||"")+" "+(w.w||"")+" "+(w.en||"")+" "+(w.zh||"")).toLowerCase().indexOf(q)>=0;});
+if(q)base=base.filter(function(w){return((w.s||"")+" "+(w.t||"")+" "+(w.p||"")+" "+(w.w||"")+" "+(w.en||"")+" "+(w.zh||"")+" "+(w.fr||FR_GLOSS_CACHE[frenchGlossKey(w)]||"")).toLowerCase().indexOf(q)>=0;});
 if(p.filter==="known")base=base.filter(isKnown);
 if(p.filter==="new")base=base.filter(function(w){return!isKnown(w);});
 var arr=base.slice();
@@ -1508,7 +1723,8 @@ document.getElementById("navRight").innerHTML=
 '<span class="chip-stat known">'+I.check+'<span>'+totalKnown()+'</span></span>'+
 '<div class="langswitch" role="group" aria-label="'+esc(t("uiLang"))+'">'+
 '<button data-act="set-ui" data-v="en" class="'+(S.ui==="en"?"on":"")+'" aria-pressed="'+(S.ui==="en")+'">EN</button>'+
-'<button data-act="set-ui" data-v="zh" class="'+(S.ui==="zh"?"on":"")+'" aria-pressed="'+(S.ui==="zh")+'">中文</button></div>'+
+'<button data-act="set-ui" data-v="zh" class="'+(S.ui==="zh"?"on":"")+'" aria-pressed="'+(S.ui==="zh")+'">中文</button>'+
+'<button data-act="set-ui" data-v="fr" class="'+(S.ui==="fr"?"on":"")+'" aria-pressed="'+(S.ui==="fr")+'">FR</button></div>'+
 '<button class="icon-btn accent" data-act="tools" title="'+esc(t("tools"))+'" aria-label="'+esc(t("tools"))+'">'+I.grid+'</button>'+
 '<button class="icon-btn '+(S.sound?"live":"muted")+'" data-act="sound" title="'+esc(S.sound?t("soundOn"):t("soundOff"))+'" aria-label="'+esc(S.sound?t("soundOn"):t("soundOff"))+'">'+(S.sound?I.sound:I.mute)+'<span class="dot"></span></button>'+
 '<button class="icon-btn" data-act="settings" title="'+esc(t("settings"))+'" aria-label="'+esc(t("settings"))+'">'+I.gear+'</button>';
@@ -1519,10 +1735,11 @@ return'<button class="vtab '+(S.view===x[0]?"on":"")+'" data-act="view" data-v="
 var lw=wordsOf(S.target,S.level);
 var pct=S.view==="library"?(P().shown/Math.max(1,filtered().length)*100):(knownCount(S.target,S.level)/Math.max(1,lw.length)*100);
 document.getElementById("nav").style.setProperty("--progress",Math.max(4,Math.min(100,pct))+"%");
-document.documentElement.lang=S.ui==="zh"?"zh-CN":"en";
+document.documentElement.lang=S.ui==="zh"?"zh-CN":S.ui==="fr"?"fr":"en";
 document.body.dataset.ui=S.ui;
 }
 function showView(v){
+if(!S.name&&!DEMO&&v!=="setup"){S.step=0;v="setup";}
 S.view=v;
 VIEWS.forEach(function(x){var el=document.getElementById("v-"+x);if(el)el.classList.toggle("on",x===v);});
 save();renderAll();
@@ -1545,7 +1762,7 @@ var kn=knownCount(S.target,S.level);
 var pct=lw.length?Math.round(kn/lw.length*100):0;
 document.getElementById("migrateNote").innerHTML=S.migrated?'<div class="note info" style="margin-top:18px">'+I.info+'<span>'+esc(t("migrated"))+'</span><button class="sum-edit" data-act="dismiss-migrate" style="margin-left:auto;flex-shrink:0">'+esc(t("dismiss"))+'</button></div>':"";
 document.getElementById("learnEyebrow").textContent=t("learnEyebrow");
-document.getElementById("learnHi").textContent=T[S.ui].appHi[gi]+" · Ayano";
+document.getElementById("learnHi").textContent=fmt(T[S.ui].appHi[gi],{name:S.name||t("nameFallback")});
 document.getElementById("learnSub").textContent=t("learnSub");
 document.getElementById("btnPlace").innerHTML=I.swap+" "+esc(t("findLevel"));
 document.getElementById("btnStudy").innerHTML=esc(t("studyLevel"))+" "+I.arrow;
@@ -1576,14 +1793,14 @@ document.getElementById("miniStats").innerHTML=
 document.getElementById("wodTitle").innerHTML=I.book+" "+esc(t("wodTitle"));
 var w=lw.length?lw[(new Date().getDate()-1)%lw.length]:ALL[S.target][0];
 document.getElementById("wodBox").innerHTML=
-'<span class="wod-glyph '+(S.target==="en"?"lat":"")+'">'+esc(wordDisplay(w))+'</span>'+
-'<span class="wod-meta">'+(S.roman&&wordRoman(w)?'<b>'+esc(wordRoman(w))+'</b>':"")+'<p>'+esc(wordMeaning(w))+'</p></span>'+
+'<span class="wod-glyph '+(isLatinTarget(S.target)?"lat":"")+'">'+esc(wordDisplay(w))+'</span>'+
+'<span class="wod-meta">'+(S.roman&&wordRoman(w)?'<b>'+esc(wordRoman(w))+'</b>':"")+'<p>'+meaningHtml(w)+'</p></span>'+
 '<button class="mini-play" data-act="say" data-w="'+esc(wordDisplay(w))+'" data-l="'+S.target+'" aria-label="'+esc(t("play"))+'">'+I.play+'</button>';
 document.getElementById("storyTitle").innerHTML=I.wave+" "+esc(t("storyTitle"));
 document.getElementById("storyLevel").textContent=levelLabel(S.target,S.level);
 document.getElementById("storyHint").textContent=t("storyHint");
 var st=storyOf();
-document.getElementById("storyBox").innerHTML=(st.title?'<div class="blk-title" style="margin-bottom:9px"><h4 style="font-size:15px">'+esc(st.title)+'</h4>'+(st.te?'<span>'+esc(st.te)+'</span>':"")+'</div>':"")+'<div class="story-txt '+(S.target==="en"?"lat":"")+'">'+tokenize(st.text)+'</div>';
+document.getElementById("storyBox").innerHTML=(st.title?'<div class="blk-title" style="margin-bottom:9px"><h4 style="font-size:15px">'+esc(st.title)+'</h4>'+(st.te?'<span>'+esc(st.te)+'</span>':"")+'</div>':"")+'<div class="story-txt '+(isLatinTarget(S.target)?"lat":"")+'">'+tokenize(st.text)+'</div>';
 document.getElementById("footNote").textContent=t("footNote");
 }
 function renderActivity(){
@@ -1591,7 +1808,7 @@ var box=document.getElementById("actChart");
 var days=[],i;for(i=6;i>=0;i--)days.push(Model.dayKey(Model.shiftDays(i)));
 var vals=days.map(function(d){return S.progress.history[d]||0;});
 var max=Math.max(1,Math.max.apply(null,vals));
-var names=S.ui==="zh"?["日","一","二","三","四","五","六"]:["Su","Mo","Tu","We","Th","Fr","Sa"];
+var names=S.ui==="zh"?["日","一","二","三","四","五","六"]:S.ui==="fr"?["dim","lun","mar","mer","jeu","ven","sam"]:["Su","Mo","Tu","We","Th","Fr","Sa"];
 var today=Model.dayKey();
 box.innerHTML=days.map(function(d,i){
 var h=Math.round(vals[i]/max*100);
@@ -1610,8 +1827,8 @@ return;
 box.innerHTML='<div class="queue" id="queueList">'+ws.map(function(w,i){
 return'<div class="qitem" draggable="true" data-qi="'+i+'">'+
 '<span class="qhandle">'+I.drag+'</span>'+
-'<span class="qglyph '+(w.target==="en"?"lat":"")+'">'+esc(wordDisplay(w))+'</span>'+
-'<span class="qmeta"><b>'+esc(S.roman&&wordRoman(w)?wordRoman(w):levelLabel(w.target,w.level))+'</b><small>'+esc(wordMeaning(w))+'</small></span>'+
+'<span class="qglyph '+(isLatinTarget(w.target)?"lat":"")+'">'+esc(wordDisplay(w))+'</span>'+
+'<span class="qmeta"><b>'+esc(S.roman&&wordRoman(w)?wordRoman(w):levelLabel(w.target,w.level))+'</b><small>'+meaningHtml(w)+'</small></span>'+
 '<span class="qnums"><button data-act="q-up" data-v="'+i+'" aria-label="up">↑</button><button data-act="q-down" data-v="'+i+'" aria-label="down">↓</button><button data-act="q-del" data-v="'+i+'" aria-label="remove">'+I.trash+'</button></span>'+
 '</div>';
 }).join("")+'</div>'+
@@ -1637,13 +1854,15 @@ S.queue=arr;save();sfx("tick");renderQueue();
 }
 function tokenize(text){
 var s=String(text),out="",i=0,len,chunk,hit,matched,lv,m;
-if(S.target==="en"){
-return s.split(/(\b[\w'-]+\b)/).map(function(part){
-var h=ENFORM.get(part.toLowerCase());
+if(isLatinTarget(S.target)){
+var form=S.target==="fr"?FRFORM:ENFORM;
+var parts=S.target==="fr"?s.split(/([A-Za-zÀ-ÖØ-öø-ÿĀ-žŒœÆæÇç]+(?:['’-][A-Za-zÀ-ÖØ-öø-ÿĀ-žŒœÆæÇç]+)*)/):s.split(/(\b[\w'-]+\b)/);
+return parts.map(function(part){
+var h=form.get(part.toLocaleLowerCase(S.target==="fr"?"fr":"en"));
 if(!h)return esc(part);
-lv=String(h.cefr).toLowerCase();m=mapOf("en",lv);
+lv=S.target==="fr"?"fr"+String(h.cefr).toLowerCase():String(h.cefr).toLowerCase();m=mapOf(S.target,lv);
 if(!m.has(h.w))return esc(part);
-return'<span class="tok" data-act="word" data-tg="en" data-lv="'+esc(lv)+'" data-w="'+esc(h.w)+'" tabindex="0" role="button">'+esc(part)+'</span>';
+return'<span class="tok" data-act="word" data-tg="'+S.target+'" data-lv="'+esc(lv)+'" data-w="'+esc(h.w)+'" tabindex="0" role="button">'+esc(part)+'</span>';
 }).join("");
 }
 while(i<s.length){
@@ -1685,7 +1904,7 @@ return'<button class="lvl '+(S.level===l?"on":"")+'" style="--hue:'+levelHue(S.t
 }).join("");
 var search=document.getElementById("libSearch");
 if(search.value!==p.q)search.value=p.q;
-search.placeholder=S.ui==="zh"?"搜索汉字、拼音或释义…":"Search hanzi, pinyin or meaning…";
+search.placeholder=S.ui==="zh"?"搜索汉字、拼音或释义…":S.ui==="fr"?"Rechercher un hanzi, du pinyin ou une définition…":"Search hanzi, pinyin or meaning…";
 document.getElementById("lblScope").textContent=t("scope");
 document.getElementById("scopeSeg").innerHTML='<button data-act="scope" data-v="level" class="'+(p.scope==="level"?"on":"")+'">'+esc(t("scopeLevel"))+'</button><button data-act="scope" data-v="all" class="'+(p.scope==="all"?"on":"")+'">'+esc(t("scopeAll"))+'</button>';
 document.getElementById("lblFilter").textContent=t("filter");
@@ -1709,7 +1928,7 @@ var list=filtered();
 var selSet=new Set(S.sel);
 var body=document.getElementById("libBody");
 if(!list.length){
-body.innerHTML='<div class="empty"><div class="seal-sm">?</div><h4>'+esc(t("noResults"))+'</h4><p>'+esc(S.target==="zh"?t("bandNote"):t("enNote"))+'</p><div class="actions" style="justify-content:center"><button class="btn btn-primary btn-sm" data-act="clear-filters">'+esc(t("clearFilters"))+'</button></div></div>';
+body.innerHTML='<div class="empty"><div class="seal-sm">?</div><h4>'+esc(t("noResults"))+'</h4><p>'+esc(t(S.target==="zh"?"bandNote":S.target==="fr"?"frNote":"enNote"))+'</p><div class="actions" style="justify-content:center"><button class="btn btn-primary btn-sm" data-act="clear-filters">'+esc(t("clearFilters"))+'</button></div></div>';
 document.getElementById("libMore").innerHTML="";
 return;
 }
@@ -1718,10 +1937,10 @@ body.innerHTML='<div class="blk-title"><h4>'+esc(levelName(S.target,S.level))+(p
 '<div class="lib-grid '+(p.density==="compact"?"compact":"")+' '+(p.mark?"marking":"")+'">'+shown.map(function(w){
 var kn=isKnown(w),sel=selSet.has(keyOf(w)),at=cardAttrs(w);
 return'<div class="wcard '+(kn?"known":"")+' '+(sel?"sel":"")+'" data-key="'+esc(keyOf(w))+'">'+
-'<button class="wc-main" data-act="card" '+at+' aria-label="'+esc(wordDisplay(w)+" — "+wordMeaning(w))+'">'+
-'<span class="wc-glyph '+(w.target==="en"?"lat":"")+'">'+esc(wordDisplay(w))+'</span>'+
+'<button class="wc-main" data-act="card" '+at+meaningLabelAttrs(w,wordDisplay(w)+" — ")+' aria-label="'+esc(wordDisplay(w)+" — "+wordMeaning(w))+'">'+
+'<span class="wc-glyph '+(isLatinTarget(w.target)?"lat":"")+'">'+esc(wordDisplay(w))+'</span>'+
 (S.roman&&wordRoman(w)?'<span class="wc-roman">'+esc(wordRoman(w))+'</span>':"")+
-'<span class="wc-mean">'+esc(wordMeaning(w))+'</span></button>'+
+'<span class="wc-mean">'+meaningHtml(w)+'</span></button>'+
 '<button class="wbtn wc-known '+(kn?"on":"")+'" data-act="toggle-known" '+at+' aria-pressed="'+kn+'" aria-label="'+esc(kn?t("markUnknown"):t("markKnown"))+'">'+I.checkSm+'</button>'+
 '<div class="wc-foot"><span class="wc-tag">'+esc(levelLabel(w.target,w.level))+'</span><span class="wc-acts">'+
 '<button class="wbtn pick '+(sel?"on":"")+'" data-act="select-one" '+at+' aria-pressed="'+sel+'" aria-label="'+esc(t("selOne"))+'">'+(sel?I.checkSm:I.plus)+'</button>'+
@@ -1756,8 +1975,10 @@ document.getElementById("stHead").innerHTML=
 '<div class="stat s5"><b>'+S.progress.sessions+'</b><small>'+esc(t("stSessions"))+'</small></div>';
 document.getElementById("secZh").textContent=t("secZh");
 document.getElementById("secEn").textContent=t("secEn");
+document.getElementById("secFr").textContent=t("secFr");
 document.getElementById("barsZh").innerHTML=LEVELS_ALL.zh.map(function(l){return barRow("zh",l);}).join("");
 document.getElementById("barsEn").innerHTML=LEVELS_ALL.en.map(function(l){return barRow("en",l);}).join("");
+document.getElementById("barsFr").innerHTML=LEVELS_ALL.fr.map(function(l){return barRow("fr",l);}).join("");
 document.getElementById("markTitle").innerHTML=I.check+" "+esc(t("markTitle"));
 document.getElementById("markHint").textContent=t("markHint");
 document.getElementById("lblMarkLvl").textContent=t("markLvl");
@@ -1768,7 +1989,7 @@ return'<option value="'+l+'" '+(S.markLevel===l?"selected":"")+'>'+esc(levelLabe
 }).join("");
 var ms=document.getElementById("markSearch");
 if(ms.value!==S.markQ)ms.value=S.markQ;
-ms.placeholder=S.ui==="zh"?"搜索本级别…":"Search this level…";
+ms.placeholder=S.ui==="zh"?"搜索本级别…":S.ui==="fr"?"Rechercher dans ce niveau…":"Search this level…";
 document.getElementById("btnMarkAll").textContent=t("markAll");
 document.getElementById("btnClearLvl").textContent=t("clearLvl");
 renderMarkBoard();
@@ -1783,7 +2004,7 @@ return'<div class="st-row" style="--hue:'+levelHue(target,l)+'"><div class="st-t
 function markList(){
 var arr=wordsOf(S.target,S.markLevel);
 var q=S.markQ.trim().toLowerCase();
-if(q)arr=arr.filter(function(w){return((w.s||"")+" "+(w.p||"")+" "+(w.w||"")+" "+(w.en||"")+" "+(w.zh||"")).toLowerCase().indexOf(q)>=0;});
+if(q)arr=arr.filter(function(w){return((w.s||"")+" "+(w.p||"")+" "+(w.w||"")+" "+(w.en||"")+" "+(w.zh||"")+" "+(w.fr||FR_GLOSS_CACHE[frenchGlossKey(w)]||"")).toLowerCase().indexOf(q)>=0;});
 return arr;
 }
 function renderMarkBoard(){
@@ -1798,7 +2019,7 @@ var shown=arr.slice(0,S.markShown);
 body.innerHTML='<div class="blk-title"><h4>'+esc(levelName(S.target,S.markLevel))+'</h4><span>'+esc(fmt(t("showing"),{a:shown.length,b:arr.length}))+" · "+knownCount(S.target,S.markLevel)+" "+esc(t("known"))+'</span></div>'+
 '<div class="mark-grid">'+shown.map(function(w){
 var kn=isKnown(w);
-return'<button class="mchip '+(kn?"known":"")+' '+(S.target==="en"?"lat":"")+'" data-act="mark-toggle" data-lv="'+esc(w.level)+'" data-w="'+esc(Model.wid(w))+'" title="'+esc(wordMeaning(w))+'" aria-pressed="'+kn+'"><span class="tick">'+I.checkSm+'</span>'+esc(wordDisplay(w))+'</button>';
+return'<button class="mchip '+(kn?"known":"")+' '+(isLatinTarget(S.target)?"lat":"")+'" data-act="mark-toggle" data-lv="'+esc(w.level)+'" data-w="'+esc(Model.wid(w))+'" title="'+esc(wordMeaning(w))+'" aria-pressed="'+kn+'"><span class="tick">'+I.checkSm+'</span>'+esc(wordDisplay(w))+'</button>';
 }).join("")+'</div>';
 var rest=arr.length-shown.length;
 document.getElementById("markMore").innerHTML=rest>0?'<button class="btn btn-ghost" data-act="mark-more">'+esc(fmt(t("loadMore"),{n:Math.min(rest,120)}))+' '+I.down+'</button>':"";
@@ -1818,28 +2039,32 @@ document.getElementById("whyEyebrow").textContent=t("whyEyebrow");
 document.getElementById("whyTitle").textContent=t("whyTitle");
 document.getElementById("stepper").innerHTML=T[S.ui].steps.map(function(l,i){
 var cls=i===S.step?"on":(i<S.step?"done":"");
-return'<button class="'+cls+'" data-act="goto" data-v="'+i+'" role="tab" aria-selected="'+(i===S.step)+'"><span class="num">'+(i<S.step?I.check:(i+1))+'</span><span class="lbl">'+esc(l)+'</span></button>'+(i<3?'<span class="bar"></span>':"");
+return'<button class="'+cls+'" data-act="goto" data-v="'+i+'" role="tab" aria-selected="'+(i===S.step)+'"><span class="num">'+(i<S.step?I.check:(i+1))+'</span><span class="lbl">'+esc(l)+'</span></button>'+(i<4?'<span class="bar"></span>':"");
 }).join("");
-var body=[stepOne,stepTwo,stepThree,stepFour][S.step]();
+var body=[stepName,stepOne,stepTwo,stepThree,stepFour][S.step]();
 document.getElementById("stepPanel").innerHTML='<div class="step-anim">'+body+'<div class="actions" style="margin-top:24px">'+
 (S.step>0?'<button class="btn btn-ghost" data-act="back">'+I.back+' '+esc(t("back"))+'</button>':"")+
-(S.step<3?'<button class="btn btn-primary" data-act="next" style="margin-left:auto">'+esc(t("next"))+' '+I.arrow+'</button>':"")+'</div></div>';
+(S.step<4?'<button class="btn btn-primary" data-act="next" style="margin-left:auto">'+esc(t("next"))+' '+I.arrow+'</button>':"")+'</div></div>';
 renderPreview();renderCombos();renderFeats();
+}
+function stepName(){
+return'<div class="step-head"><div class="step-kicker">'+esc(t("nameStepK"))+'</div><h2>'+esc(t("nameStepT"))+'</h2><p class="step-sub">'+esc(t("nameStepS"))+'</p></div>'+
+'<label class="ai-fld"><span>'+esc(t("nameLabel"))+'</span><input id="nameInputWizard" type="text" maxlength="40" autocomplete="name" placeholder="'+esc(t("namePlaceholder"))+'" value="'+esc(S.name)+'" required></label>';
 }
 function stepOne(){
 return'<div class="step-head"><div class="step-kicker">'+esc(t("s1k"))+'</div><h2>'+esc(t("s1t"))+'</h2><p class="step-sub">'+esc(t("s1s"))+'</p></div>'+
-'<div class="opt-grid two">'+["zh","en"].map(function(tg){
+'<div class="opt-grid three">'+["zh","en","fr"].map(function(tg){
 var on=S.target===tg;
 return'<button class="opt '+(on?"on":"")+'" data-act="target" data-v="'+tg+'"><span class="tick2">'+I.check+'</span>'+
-'<span class="opt-glyph '+(tg==="zh"?"gl-zh":"gl-en")+'">'+(tg==="zh"?"中":"A")+'</span>'+
-'<span class="opt-name">'+esc(t(tg==="zh"?"zhName":"enName"))+' <small>'+esc(t(tg==="zh"?"zhNative":"enNative"))+'</small></span>'+
-'<span class="opt-desc">'+esc(t(tg==="zh"?"zhDesc":"enDesc"))+'</span>'+
+'<span class="opt-glyph '+(tg==="zh"?"gl-zh":"gl-en")+'">'+(tg==="zh"?"中":tg==="fr"?"F":"A")+'</span>'+
+'<span class="opt-name">'+esc(t(tg+"Name"))+' <small>'+esc(t(tg+"Native"))+'</small></span>'+
+'<span class="opt-desc">'+esc(t(tg+"Desc"))+'</span>'+
 '<span class="opt-meta"><div><b>'+ALL[tg].length.toLocaleString()+'</b>'+esc(t("words"))+'</div><div><b>'+loadedLevels(tg).length+'</b>'+esc(t("levels"))+'</div></span></button>';
 }).join("")+'</div>';
 }
 function stepTwo(){
 return'<div class="step-head"><div class="step-kicker">'+esc(t("s2k"))+'</div><h2>'+esc(t("s2t"))+'</h2><p class="step-sub">'+esc(t("s2s"))+'</p></div>'+
-'<div class="opt-grid two">'+[["en","Aa","gl-a","English","uiEnHint"],["zh","字","gl-b","简体中文","uiZhHint"]].map(function(x){
+'<div class="opt-grid three">'+[["en","Aa","gl-a","English","uiEnHint"],["zh","字","gl-b","简体中文","uiZhHint"],["fr","Fr","gl-a","Français","uiFrHint"]].map(function(x){
 return'<button class="opt '+(S.ui===x[0]?"on":"")+'" data-act="set-ui" data-v="'+x[0]+'"><span class="tick2">'+I.check+'</span>'+
 '<span class="opt-glyph '+x[2]+'">'+x[1]+'</span><span class="opt-name">'+esc(x[3])+'</span>'+
 '<span class="opt-desc">'+esc(t(x[4]))+'</span></button>';
@@ -1866,35 +2091,38 @@ lv.map(function(l){return'<button class="chip '+(S.level===l?"on":"")+'" data-ac
 function stepFour(){
 return'<div class="step-head"><div class="step-kicker">'+esc(t("s4k"))+'</div><h2>'+esc(t("s4t"))+'</h2><p class="step-sub">'+esc(t("s4s"))+'</p></div>'+
 '<div class="summary">'+
-'<div class="sum-row"><span class="k">'+I.book+' '+esc(t("sumLearn"))+'</span><span style="display:flex;align-items:center;gap:12px"><span class="v">'+esc(t(S.target==="zh"?"zhName":"enName"))+'</span><button class="sum-edit" data-act="goto" data-v="0">'+esc(t("edit"))+'</button></span></div>'+
-'<div class="sum-row"><span class="k">'+I.swap+' '+esc(t("sumUi"))+'</span><span style="display:flex;align-items:center;gap:12px"><span class="v">'+esc(S.ui==="en"?"English":"简体中文")+'</span><button class="sum-edit" data-act="goto" data-v="1">'+esc(t("edit"))+'</button></span></div>'+
-'<div class="sum-row"><span class="k">'+I.bolt+' '+esc(t("sumLevel"))+'</span><span style="display:flex;align-items:center;gap:12px"><span class="v">'+esc(levelName(S.target,S.level))+'</span><button class="sum-edit" data-act="goto" data-v="2">'+esc(t("edit"))+'</button></span></div>'+
-'<div class="sum-row"><span class="k">'+I.fire+' '+esc(t("sumSession"))+'</span><span style="display:flex;align-items:center;gap:12px"><span class="v">'+sessionSize()+'</span><button class="sum-edit" data-act="goto" data-v="2">'+esc(t("edit"))+'</button></span></div>'+
+'<div class="sum-row"><span class="k">'+I.gift+' '+esc(t("sumName"))+'</span><span style="display:flex;align-items:center;gap:12px"><span class="v">'+esc(S.name)+'</span><button class="sum-edit" data-act="goto" data-v="0">'+esc(t("edit"))+'</button></span></div>'+
+'<div class="sum-row"><span class="k">'+I.book+' '+esc(t("sumLearn"))+'</span><span style="display:flex;align-items:center;gap:12px"><span class="v">'+esc(t(targetNameKey(S.target)))+'</span><button class="sum-edit" data-act="goto" data-v="1">'+esc(t("edit"))+'</button></span></div>'+
+'<div class="sum-row"><span class="k">'+I.swap+' '+esc(t("sumUi"))+'</span><span style="display:flex;align-items:center;gap:12px"><span class="v">'+esc(uiName(S.ui))+'</span><button class="sum-edit" data-act="goto" data-v="2">'+esc(t("edit"))+'</button></span></div>'+
+'<div class="sum-row"><span class="k">'+I.bolt+' '+esc(t("sumLevel"))+'</span><span style="display:flex;align-items:center;gap:12px"><span class="v">'+esc(levelName(S.target,S.level))+'</span><button class="sum-edit" data-act="goto" data-v="3">'+esc(t("edit"))+'</button></span></div>'+
+'<div class="sum-row"><span class="k">'+I.fire+' '+esc(t("sumSession"))+'</span><span style="display:flex;align-items:center;gap:12px"><span class="v">'+sessionSize()+'</span><button class="sum-edit" data-act="goto" data-v="3">'+esc(t("edit"))+'</button></span></div>'+
 '</div><button class="btn btn-primary btn-lg btn-block" data-act="enter">'+esc(t("enter"))+' '+I.arrow+'</button>';
 }
 function renderPreview(){
 var lw=wordsOf(S.target,S.level);
 var w=lw[0]||ALL[S.target][0];
 var hour=new Date().getHours(),gi=hour<12?0:hour<18?1:2;
-document.getElementById("pvTags").innerHTML='<span class="chip on" style="pointer-events:none">'+esc(t("learning"))+' '+esc(S.target==="zh"?"中文":"English")+'</span><span class="chip" style="pointer-events:none">'+esc(t("interface"))+' '+esc(S.ui==="en"?"EN":"中文")+'</span>';
+document.getElementById("pvTags").innerHTML='<span class="chip on" style="pointer-events:none">'+esc(t("learning"))+' '+esc(t(S.target+"Native"))+'</span><span class="chip" style="pointer-events:none">'+esc(t("interface"))+' '+esc(uiShort(S.ui))+'</span>';
 document.getElementById("pvInner").innerHTML='<div class="pv-inner">'+
-'<div class="pv-top"><div class="pv-hi">'+esc(T[S.ui].appHi[gi])+'<small>'+esc(t("greet"))+'</small></div><div class="pv-fire">'+I.fire+S.progress.streak+'</div></div>'+
+'<div class="pv-top"><div class="pv-hi">'+esc(fmt(T[S.ui].appHi[gi],{name:S.name||t("nameFallback")}))+'<small>'+esc(t("greet"))+'</small></div><div class="pv-fire">'+I.fire+S.progress.streak+'</div></div>'+
 '<div class="pv-card"><div class="lbl">'+esc(levelName(S.target,S.level))+'</div><div class="ttl">'+esc(fmt(t("wordsN"),{n:sessionSize()}))+'</div><button class="pv-cta" tabindex="-1">'+esc(t("pvContinue"))+'</button></div>'+
-'<div class="pv-word '+(S.target==="en"?"en":"")+'"><span class="w">'+esc(wordDisplay(w))+'</span><span class="meta">'+(S.roman&&wordRoman(w)?'<b>'+esc(wordRoman(w))+'</b>':"")+'<small>'+esc(wordMeaning(w))+'</small></span><span class="mini-play">'+I.play+'</span></div>'+
+'<div class="pv-word '+(isLatinTarget(S.target)?"en":"")+'"><span class="w">'+esc(wordDisplay(w))+'</span><span class="meta">'+(S.roman&&wordRoman(w)?'<b>'+esc(wordRoman(w))+'</b>':"")+'<small>'+meaningHtml(w)+'</small></span><span class="mini-play">'+I.play+'</span></div>'+
 '<div class="pv-nav">'+T[S.ui].pvNav.map(function(n,i){return'<div class="'+(i===0?"on":"")+'">'+(i===0?I.bolt:i===1?I.book:i===2?I.chart:I.gift)+'<span>'+esc(n)+'</span></div>';}).join("")+'</div></div>';
 }
 function renderCombos(){
-var combos=[{target:"zh",ui:"en"},{target:"zh",ui:"zh"},{target:"en",ui:"en"},{target:"en",ui:"zh"}];
+var combos=[];
+["zh","en","fr"].forEach(function(target){["en","zh","fr"].forEach(function(ui){combos.push({target:target,ui:ui});});});
 document.getElementById("comboGrid").innerHTML=combos.map(function(c){
 var on=S.target===c.target&&S.ui===c.ui;
 var lv=loadedLevels(c.target)[0]||LEVELS_ALL[c.target][0];
 var w=wordsOf(c.target,lv)[0]||ALL[c.target][0];
 var disp=c.target==="zh"?(S.script==="traditional"?(w.t||w.s):w.s):w.w;
-var mean=c.ui==="en"?(w.en||""):(w.zh||w.en||"");
+var mean=c.ui==="zh"?(w.zh||w.en||""):(w.en||w.zh||"");
+var meanHtml=c.ui==="fr"&&S.ui==="fr"?meaningHtml(w):esc(mean);
 return'<button class="combo '+(on?"on":"")+'" data-act="combo" data-t="'+c.target+'" data-u="'+c.ui+'">'+
 '<span class="combo-badge">'+esc(t("active"))+'</span>'+
-'<span class="combo-pair"><span class="pair-pill learn">'+I.book+' '+esc(T[c.ui][c.target==="zh"?"zhName":"enName"])+'</span><span style="color:var(--g5)">'+I.arrow+'</span><span class="pair-pill ui">'+I.swap+' '+esc(c.ui==="en"?"English":"简体中文")+'</span></span>'+
-'<span class="combo-sample"><span class="q">'+esc(T[c.ui].qMeaning)+'</span><span class="a '+(c.target==="en"?"lat":"")+'">'+esc(disp)+'</span><span class="q" style="margin:7px 0 0;color:var(--paper);font-size:14px">'+esc(mean)+'</span></span>'+
+'<span class="combo-pair"><span class="pair-pill learn">'+I.book+' '+esc(T[c.ui][targetNameKey(c.target)])+'</span><span style="color:var(--g5)">'+I.arrow+'</span><span class="pair-pill ui">'+I.swap+' '+esc(uiName(c.ui))+'</span></span>'+
+'<span class="combo-sample"><span class="q">'+esc(T[c.ui].qMeaning)+'</span><span class="a '+(isLatinTarget(c.target)?"lat":"")+'">'+esc(disp)+'</span><span class="q" style="margin:7px 0 0;color:var(--paper);font-size:14px">'+meanHtml+'</span></span>'+
 '<div style="font-size:13px;font-weight:600;color:var(--muted2);margin-top:12px">'+esc(t("comboNote"))+'</div></button>';
 }).join("");
 }
@@ -1948,12 +2176,15 @@ document.getElementById("drawer").innerHTML='<div class="drawer-head"><strong>'+
 '<button class="chip" data-act="ai">'+I.chat+' '+esc(t("toolAI"))+'</button>'+
 '<button class="chip" data-act="translate">'+I.lang+' '+esc(t("toolTR"))+'</button>'+
 '<button class="chip" data-act="qr">'+I.qr+' '+esc(t("toolQR"))+'</button></div></div>'+
+'<div class="field"><div class="field-lbl"><span>'+esc(t("nameLabel"))+'</span></div><div class="actions"><input id="profileNameSetting" type="text" maxlength="40" autocomplete="name" aria-label="'+esc(t("nameLabel"))+'" placeholder="'+esc(t("namePlaceholder"))+'" value="'+esc(S.name)+'" style="flex:1 1 180px"><button class="btn btn-ghost btn-sm" data-act="save-name">'+esc(t("saveName"))+'</button></div><p class="ai-note">'+esc(t("nameHint"))+'</p></div>'+
 '<div class="field"><div class="field-lbl"><span>'+esc(t("targetLang"))+'</span></div><div class="chips">'+
 '<button class="chip '+(S.target==="zh"?"on":"")+'" data-act="target" data-v="zh">中文</button>'+
-'<button class="chip '+(S.target==="en"?"on":"")+'" data-act="target" data-v="en">English</button></div></div>'+
+'<button class="chip '+(S.target==="en"?"on":"")+'" data-act="target" data-v="en">English</button>'+
+'<button class="chip '+(S.target==="fr"?"on":"")+'" data-act="target" data-v="fr">Français</button></div></div>'+
 '<div class="field"><div class="field-lbl"><span>'+esc(t("uiLang"))+'</span></div><div class="chips">'+
 '<button class="chip '+(S.ui==="en"?"on":"")+'" data-act="set-ui" data-v="en">English</button>'+
-'<button class="chip '+(S.ui==="zh"?"on":"")+'" data-act="set-ui" data-v="zh">简体中文</button></div></div>'+
+'<button class="chip '+(S.ui==="zh"?"on":"")+'" data-act="set-ui" data-v="zh">简体中文</button>'+
+'<button class="chip '+(S.ui==="fr"?"on":"")+'" data-act="set-ui" data-v="fr">Français</button></div></div>'+
 '<div class="field"><div class="field-lbl"><span>'+esc(t("levelLabel"))+'</span></div><div class="chips">'+
 lv.map(function(l){return'<button class="chip '+(S.level===l?"on":"")+'" data-act="level" data-v="'+l+'">'+esc(levelLabel(S.target,l))+'</button>';}).join("")+'</div></div>'+
 '<div class="field"><div class="field-lbl"><span>'+esc(t("sessionLbl"))+'</span><b data-sess-label>'+sessionSize()+'</b></div>'+
@@ -1992,10 +2223,10 @@ var kn=isKnown(w);
 var pos=DETAIL.list.indexOf(keyOf(w));
 document.getElementById("detail").innerHTML='<div class="drawer-head"><strong>'+esc(t("detailTitle"))+'</strong><button class="icon-btn" data-act="close" aria-label="'+esc(t("close"))+'">'+I.x+'</button></div>'+
 '<div class="drawer-body">'+
-'<div class="dt-glyph '+(w.target==="en"?"lat":"")+'">'+esc(wordDisplay(w))+'</div>'+
+'<div class="dt-glyph '+(isLatinTarget(w.target)?"lat":"")+'">'+esc(wordDisplay(w))+'</div>'+
 (S.roman&&wordRoman(w)?'<div class="dt-roman">'+esc(wordRoman(w))+'</div>':"")+
 '<div class="dt-tags"><span class="wc-tag">'+esc(levelLabel(w.target,w.level))+'</span>'+(w.pos?'<span class="wc-tag" style="background:rgba(63,169,255,.16);color:var(--azure-l)">'+esc(w.pos)+'</span>':"")+'<span class="wc-tag" style="background:'+(kn?"rgba(47,224,138,.2)":"rgba(145,134,160,.16)")+';color:'+(kn?"var(--jade-l)":"var(--muted)")+'">'+esc(kn?t("known"):t("notKnown"))+'</span></div>'+
-'<div class="dt-mean">'+esc(wordMeaning(w))+(w.example?'<div class="dt-ex">'+esc(w.example)+'</div>':"")+'</div>'+
+'<div class="dt-mean">'+meaningHtml(w)+(w.example?'<div class="dt-ex">'+esc(w.example)+'</div>':"")+'</div>'+
 '<div class="actions" style="margin-top:18px"><button class="btn '+(kn?"btn-ghost":"btn-jade")+'" data-act="detail-known">'+I.check+' '+esc(kn?t("markUnknown"):t("markKnown"))+'</button>'+
 '<button class="btn btn-azure" data-act="detail-queue">'+I.plus+' '+esc(t("addQueue"))+'</button>'+
 '<button class="btn btn-ghost" data-act="say" data-w="'+esc(wordDisplay(w))+'" data-l="'+w.target+'" aria-label="'+esc(t("play"))+'">'+I.play+'</button></div>'+
@@ -2031,11 +2262,13 @@ return unknown.concat(known).slice(0,count);
 }
 function buildQuestions(pool,count,seed){
 var bank=Model.shuffle(ALL[S.target],seed);
+var meaningBank=S.target==="fr"?bank.filter(function(w){return S.ui==="zh"?!!w.zh:!!w.en;}):bank;
 var qs=[],i,mode,kind,q;
 for(i=0;i<pool.length&&qs.length<count;i++){
 mode=qs.length%3;
 kind=mode===2?"listen":(mode===1&&S.target==="zh"?"pinyin":"meaning");
-q=Model.makeQuestion(bank,pool[i],(seed+i*137)%Math.max(1,bank.length),(function(k){return function(w){return labelFor(k,w);};})(kind));
+if(S.target==="fr"&&kind==="meaning"&&!(S.ui==="zh"?pool[i].zh:pool[i].en))kind="listen";
+q=Model.makeQuestion(kind==="meaning"&&S.target==="fr"?meaningBank:bank,pool[i],(seed+i*137)%Math.max(1,bank.length),(function(k){return function(w){return labelFor(k,w);};})(kind));
 if(q){q.kind=kind;qs.push(q);}
 }
 return qs;
@@ -2073,12 +2306,12 @@ function optLabel(o){return q.kind==="listen"?wordDisplay(o):q.kind==="pinyin"?(
 m.innerHTML=modalHead(t("lessonTitle")+" · "+L.label,fmt(t("qOf"),{a:L.i+1,b:L.qs.length}))+
 '<div class="modal-body"><div class="qbar"><i style="width:'+pct+'%"></i></div>'+
 '<div class="q-prompt"><div class="lbl">'+esc(prompt)+'</div>'+
-'<div class="q-word '+(S.target==="en"?"lat":"")+'">'+
+'<div class="q-word '+(isLatinTarget(S.target)?"lat":"")+'">'+
 (q.kind==="listen"?'<button class="mini-play" style="width:48px;height:48px" data-act="say" data-w="'+esc(disp)+'" data-l="'+S.target+'" aria-label="'+esc(t("play"))+'">'+I.play+'</button>':"")+
 '<span>'+(q.kind==="listen"?"•••":esc(disp))+'</span></div>'+
 (q.kind==="meaning"&&S.roman&&wordRoman(q.word)?'<div class="q-roman">'+esc(wordRoman(q.word))+'</div>':"")+'</div>'+
 '<div class="answers">'+q.options.map(function(o,i){
-return'<button class="ans" data-act="answer" data-v="'+i+'"><span class="key">'+String.fromCharCode(65+i)+'</span><span>'+esc(optLabel(o))+'</span></button>';
+return'<button class="ans" data-act="answer" data-v="'+i+'"><span class="key">'+String.fromCharCode(65+i)+'</span><span>'+(q.kind==="meaning"?meaningHtml(o):esc(optLabel(o)))+'</span></button>';
 }).join("")+'</div>'+
 '<div class="feedback" id="fb"></div>'+
 '<div class="actions" id="la" style="display:none;margin-top:18px"><button class="btn btn-primary" data-act="lesson-next" data-autofocus style="margin-left:auto">'+(L.i+1>=L.qs.length?esc(t("finish")):esc(t("continue")))+' '+I.arrow+'</button></div></div>';
@@ -2099,7 +2332,7 @@ else if(k===i)b.classList.add("wrong");
 });
 var fb=document.getElementById("fb");
 fb.className="feedback show "+(ok?"ok":"no");
-fb.innerHTML='<span>'+(ok?I.check:I.info)+'</span><span><b>'+esc(ok?t("correct"):t("incorrect"))+'</b> — '+esc(wordDisplay(q.word))+(S.roman&&wordRoman(q.word)?" · "+esc(wordRoman(q.word)):"")+'<br>'+esc(t("answerWas"))+" "+esc(q.kind==="pinyin"?(q.answer.p||wordDisplay(q.answer)):wordMeaning(q.answer))+'</span>';
+fb.innerHTML='<span>'+(ok?I.check:I.info)+'</span><span><b>'+esc(ok?t("correct"):t("incorrect"))+'</b> — '+esc(wordDisplay(q.word))+(S.roman&&wordRoman(q.word)?" · "+esc(wordRoman(q.word)):"")+'<br>'+esc(t("answerWas"))+" "+(q.kind==="pinyin"?esc(q.answer.p||wordDisplay(q.answer)):meaningHtml(q.answer))+'</span>';
 var la=document.getElementById("la");
 la.style.display="flex";
 var nb=la.querySelector("button");if(nb)try{nb.focus({preventScroll:true});}catch(_){}
@@ -2144,8 +2377,10 @@ if(!levels.length){toast(t("noResults"),"warn");return;}
 var per=Math.max(2,Math.ceil(12/levels.length));
 var qs=[];
 levels.forEach(function(l,li){
-var bank=Model.shuffle(ALL[S.target],li*911+7);
-var pool=Model.shuffle(wordsOf(S.target,l),li*37+5).slice(0,per);
+var bank=ALL[S.target],levelWords=wordsOf(S.target,l);
+if(S.target==="fr"){bank=bank.filter(function(w){return S.ui==="zh"?!!w.zh:!!w.en;});levelWords=levelWords.filter(function(w){return S.ui==="zh"?!!w.zh:!!w.en;});}
+bank=Model.shuffle(bank,li*911+7);
+var pool=Model.shuffle(levelWords,li*37+5).slice(0,per);
 pool.forEach(function(w,k){
 var q=Model.makeQuestion(bank,w,(li*23+k*97)%Math.max(1,bank.length),function(x){return String(wordMeaning(x)).toLowerCase().trim();});
 if(q){q.level=l;q.kind="meaning";qs.push(q);}
@@ -2180,9 +2415,9 @@ m.innerHTML='<div class="modal-head"><div><strong id="modalTitle">'+esc(t("place
 '<div style="display:flex;gap:8px"><button class="btn btn-ghost btn-sm" data-act="place-skip">'+esc(t("placeSkip"))+'</button><button class="icon-btn" data-act="close" aria-label="'+esc(t("close"))+'">'+I.x+'</button></div></div>'+
 '<div class="modal-body"><p class="step-sub" style="margin-bottom:18px">'+esc(t("placeSub"))+'</p>'+
 '<div class="qbar"><i style="width:'+(PL.i/PL.qs.length*100)+'%"></i></div>'+
-'<div class="q-prompt"><div class="lbl">'+esc(t("qMeaning"))+'</div><div class="q-word '+(S.target==="en"?"lat":"")+'">'+esc(wordDisplay(q.word))+'</div>'+
+'<div class="q-prompt"><div class="lbl">'+esc(t("qMeaning"))+'</div><div class="q-word '+(isLatinTarget(S.target)?"lat":"")+'">'+esc(wordDisplay(q.word))+'</div>'+
 (S.roman&&wordRoman(q.word)?'<div class="q-roman">'+esc(wordRoman(q.word))+'</div>':"")+'</div>'+
-'<div class="answers">'+q.options.map(function(o,i){return'<button class="ans" data-act="place-answer" data-v="'+i+'"><span class="key">'+String.fromCharCode(65+i)+'</span><span>'+esc(wordMeaning(o))+'</span></button>';}).join("")+'</div>'+
+'<div class="answers">'+q.options.map(function(o,i){return'<button class="ans" data-act="place-answer" data-v="'+i+'"><span class="key">'+String.fromCharCode(65+i)+'</span><span>'+meaningHtml(o)+'</span></button>';}).join("")+'</div>'+
 '<div class="feedback" id="fb"></div>'+
 '<div class="actions" id="pa" style="display:none;margin-top:18px"><button class="btn btn-primary" data-act="place-next" style="margin-left:auto">'+esc(t("continue"))+' '+I.arrow+'</button></div></div>';
 }
@@ -2201,7 +2436,7 @@ else if(k===i)b.classList.add("wrong");
 });
 var fb=document.getElementById("fb");
 fb.className="feedback show "+(ok?"ok":"no");
-fb.innerHTML='<span>'+(ok?I.check:I.info)+'</span><span><b>'+esc(ok?t("correct"):t("incorrect"))+'</b> — '+esc(wordMeaning(q.word))+'</span>';
+fb.innerHTML='<span>'+(ok?I.check:I.info)+'</span><span><b>'+esc(ok?t("correct"):t("incorrect"))+'</b> — '+meaningHtml(q.word)+'</span>';
 var pa=document.getElementById("pa");
 pa.style.display="flex";
 var nb=pa.querySelector("button");if(nb)try{nb.focus({preventScroll:true});}catch(_){}
@@ -2243,7 +2478,7 @@ blank=false;out+=(out?NL:"")+line;
 }
 return out.trim();
 }
-function aiFallback(){return S.target==="zh"?(S.ui==="zh"?"你好！你好吗？":"你好！你好吗？(Hello! How are you?)"):"Hi! How are you?";}
+function aiFallback(){return S.target==="zh"?(S.ui==="zh"?"你好！你好吗？":S.ui==="fr"?"你好！你好吗？（Bonjour ! Comment allez-vous ?）":"你好！你好吗？(Hello! How are you?)"):S.target==="fr"?"Bonjour ! Comment allez-vous ?":S.ui==="fr"?"Bonjour ! Comment allez-vous ?":"Hi! How are you?";}
 function aiEngine(){
 var m=S.aiEngine||"auto";
 if(m==="local"||m==="cloud"||m==="demo")return m;
@@ -2265,8 +2500,9 @@ return String(e&&e.message||"")||t("aiErr");
 }
 function aiSystemPrompt(){
 var tgt=LANG_NAMES[S.target]||"Chinese",uil=LANG_NAMES[S.ui]||"English";
-return"You are Daily Lingo, a warm language tutor built by Ayano, an independent developer. "+
-"If asked who built the app, say Ayano. If asked which model you are, answer honestly. "+
+return"You are Daily Lingo, a warm language tutor. "+
+"The learner prefers to be called "+JSON.stringify(S.name||t("nameFallback"))+". Use this name naturally but sparingly when addressing them. "+
+"If asked which model you are, answer honestly. "+
 "The learner studies "+tgt+" at "+levelName(S.target,S.level)+" and wants explanations in "+uil+". "+
 "Match that level: high-frequency vocabulary, simple grammar, no idioms. "+
 "Reply in at most two short sentences, then ask one simple question in "+tgt+". "+
@@ -2465,8 +2701,8 @@ try{
 var reply,demo=false;
 if(e==="demo"){
 demo=true;
-reply=(S.ui==="zh"?"演示模式：我收到了「":"Demo mode: I received “")+text+
-(S.ui==="zh"?"」。这是示例回复，并非真实模型。":"”. This is a sample reply, not a live model.");
+reply=(S.ui==="zh"?"演示模式：我收到了「":S.ui==="fr"?"Mode démo : j'ai reçu « ":"Demo mode: I received “")+text+
+(S.ui==="zh"?"」。这是示例回复，并非真实模型。":S.ui==="fr"?" ». Ceci est une réponse d'exemple, pas un modèle actif.":"”. This is a sample reply, not a live model.");
 await new Promise(function(r){setTimeout(r,420);});
 }else if(e==="cloud"){
 var raw=await Cloud.send(aiMessages(),{},function(acc){
@@ -2498,7 +2734,7 @@ return"en";
 }
 function mmCode(c){return c==="zh"?"zh-CN":c;}
 function langLabel(c){return c==="zh"?"中文":c==="ar"?"العربية":c==="fr"?"Français":c==="es"?"Español":c==="en"?"English":c;}
-function openTranslate(){TR_TO=S.target==="zh"?"zh":"en";renderTranslate();showModal();sfx("pick");}
+function openTranslate(){TR_TO=S.target==="zh"?"zh":S.target==="fr"?"fr":"en";renderTranslate();showModal();sfx("pick");}
 function renderTranslate(){
 var m=document.getElementById("modal");
 m.dataset.kind="tr";
@@ -2577,8 +2813,8 @@ sessions:S.progress.sessions,answered:S.progress.answered,correct:S.progress.cor
 }
 function applyImport(p){
 var legacy=p.__v!=="DL6";
-if(p.ui==="zh"||p.ui==="en")S.ui=p.ui;
-if(p.target==="en"||p.target==="zh")S.target=p.target;
+if(p.ui==="zh"||p.ui==="en"||p.ui==="fr")S.ui=p.ui;
+if(p.target==="en"||p.target==="zh"||p.target==="fr")S.target=p.target;
 S.script=p.script||S.script;
 S.roman=(p.roman!=null)?!!p.roman:S.roman;
 if(typeof p.sessionIdx==="number"&&p.sessionIdx>=0&&p.sessionIdx<SESSION_STEPS.length)S.sessionIdx=p.sessionIdx;
@@ -2703,6 +2939,14 @@ document.querySelectorAll("#sessionSeg button").forEach(function(b,i){
 b.classList.toggle("on",i===S.sessionIdx);b.setAttribute("aria-pressed",String(i===S.sessionIdx));
 });
 }
+function promptFrenchGlossOptIn(){
+if(S.ui!=="fr"||S.onlineTranslate)return false;
+toast(t("frGlossPrompt"),"warn",t("frGlossEnable"),function(){
+S.onlineTranslate=true;save();renderAll();
+if(document.getElementById("drawer").classList.contains("show"))renderDrawer();
+});
+return true;
+}
 
 /* ══════ events ══════ */
 document.addEventListener("click",function(e){
@@ -2718,7 +2962,9 @@ case"go-stats":showView("stats");break;
 case"go-setup":closeAll();showView("setup");break;
 case"close":closeAll();break;
 case"dismiss-migrate":S.migrated=false;save();renderLearn();break;
-case"set-ui":if(S.ui!==v){S.ui=v;save();renderAll();if(document.getElementById("drawer").classList.contains("show"))renderDrawer();if(DETAIL)renderDetail();if(document.getElementById("modal").classList.contains("show")){if(L)renderLesson();else if(PL)renderPlacement();else if(document.getElementById("modal").dataset.kind==="ai")renderAI();else if(document.getElementById("modal").dataset.kind==="tr")renderTranslate();}announce(v==="zh"?"界面语言：中文":"Interface language: English");}break;
+case"set-ui":
+if(S.ui!==v){S.ui=v;save();renderAll();if(document.getElementById("drawer").classList.contains("show"))renderDrawer();if(DETAIL)renderDetail();if(document.getElementById("modal").classList.contains("show")){if(L)renderLesson();else if(PL)renderPlacement();else if(document.getElementById("modal").dataset.kind==="ai")renderAI();else if(document.getElementById("modal").dataset.kind==="tr")renderTranslate();}announce(t("uiLang")+": "+uiName(v));}
+promptFrenchGlossOptIn();break;
 case"target":if(S.target!==v){S.target=v;validLevel();S.markLevel=S.level;S.sel=[];P().shown=P().size;save();renderAll();if(document.getElementById("drawer").classList.contains("show"))renderDrawer();}break;
 case"level":if(loadedLevels(S.target).indexOf(v)>=0){S.level=v;S.markLevel=v;P().shown=P().size;S.sel=[];save();sfx("tick");renderAll();if(document.getElementById("drawer").classList.contains("show"))renderDrawer();}break;
 case"script":S.script=v;save();renderAll();if(document.getElementById("drawer").classList.contains("show"))renderDrawer();if(DETAIL)renderDetail();break;
@@ -2728,11 +2974,22 @@ case"online":S.onlineTranslate=!S.onlineTranslate;save();renderAll();if(document
 case"session":S.sessionIdx=Math.max(0,Math.min(SESSION_STEPS.length-1,parseInt(v,10)));save();sfx("tick");syncSessionUI();renderPreview();break;
 case"settings":openDrawer();break;
 case"tools":openTools();break;
-case"goto":S.step=Math.max(0,Math.min(3,parseInt(v,10)));save();sfx("tick");renderSetup();break;
-case"next":S.step=Math.min(3,S.step+1);save();sfx("pick");renderSetup();break;
+case"goto":{
+var gotoStep=Math.max(0,Math.min(4,parseInt(v,10)));
+if(gotoStep>0&&!S.name){toast(t("nameRequired"),"warn");break;}
+S.step=gotoStep;save();sfx("tick");renderSetup();break;}
+case"next":{
+if(S.step===0){
+var nameField=document.getElementById("nameInputWizard"),newName=normalizeName(nameField&&nameField.value);
+if(!newName){toast(t("nameRequired"),"warn");if(nameField)nameField.focus();break;}
+S.name=newName;
+}
+S.step=Math.min(4,S.step+1);save();sfx("pick");renderSetup();break;}
 case"back":S.step=Math.max(0,S.step-1);save();sfx("tick");renderSetup();break;
-case"combo":S.target=el.dataset.t;S.ui=el.dataset.u;validLevel();S.markLevel=S.level;P().shown=P().size;save();sfx("pick");renderAll();toast(t("applied"));break;
-case"enter":sfx("gong");showView("learn");burst();toast(t("saved"));break;
+case"combo":S.target=el.dataset.t;S.ui=el.dataset.u;validLevel();S.markLevel=S.level;P().shown=P().size;save();sfx("pick");renderAll();if(!promptFrenchGlossOptIn())toast(t("applied"));break;
+case"enter":
+if(!S.name){S.step=0;save();renderSetup();toast(t("nameRequired"),"warn");break;}
+sfx("gong");showView("learn");burst();toast(t("saved"));break;
 case"say":e.stopPropagation();speak(el.dataset.w,el.dataset.l||S.target);sfx("tick");break;
 case"word":e.stopPropagation();openDetail(tg,lv,wid);break;
 case"card":{
@@ -2769,7 +3026,7 @@ case"bulk-queue":addQueue(S.sel.slice());break;
 case"study-sel":startSession(S.sel.map(resolveKey).filter(Boolean),t("studySel"));break;
 case"save-view":{
 var p=P();
-var name=(S.ui==="zh"?"视图 ":"View ")+(S.views.filter(function(x){return x.target===S.target;}).length+1);
+var name=(S.ui==="zh"?"视图 ":S.ui==="fr"?"Vue ":"View ")+(S.views.filter(function(x){return x.target===S.target;}).length+1);
 S.views.push({id:"v"+Date.now(),target:S.target,name:name,scope:p.scope,level:S.level,filter:p.filter,sort:p.sort,q:p.q,size:p.size,density:p.density});
 save();sfx("pick");renderLibrary();toast(t("saved"));break;}
 case"apply-view":{var vw=S.views.find(function(x){return x.id===v;});if(vw){var pp=P();pp.scope=vw.scope;pp.filter=vw.filter;pp.sort=vw.sort;pp.q=vw.q;pp.size=vw.size;pp.density=vw.density;pp.shown=vw.size;if(loadedLevels(S.target).indexOf(vw.level)>=0)S.level=vw.level;S.sel=[];save();sfx("pick");renderAll();toast(t("applied"));}break;}
@@ -2812,6 +3069,10 @@ save();renderAll();toast(t("restored"));
 break;}
 case"export-json":download("daily-lingo-progress.json",JSON.stringify({code:encodeProgress(),known:totalKnown(),exported:new Date().toISOString()},null,2));break;
 case"load-demo":{S.progress=demoProgress();rebuildSets();save();renderAll();renderDrawer();sfx("done");toast(t("saved"));break;}
+case"save-name":{
+var settingName=normalizeName((document.getElementById("profileNameSetting")||{}).value);
+if(!settingName){toast(t("nameRequired"),"warn");var settingField=document.getElementById("profileNameSetting");if(settingField)settingField.focus();break;}
+S.name=settingName;save();renderAll();if(document.getElementById("drawer").classList.contains("show"))renderDrawer();toast(t("nameSaved"));break;}
 case"reset":{
 var snap=clone(S.progress);
 S.progress={xp:0,streak:0,lastDay:null,known:{},knownV:2,sessions:0,answered:0,correct:0,history:{}};

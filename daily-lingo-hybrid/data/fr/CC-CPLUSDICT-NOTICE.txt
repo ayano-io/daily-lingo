@@ -1,0 +1,19 @@
+CC-CPLUSDICT notice
+
+The Chinese headwords used for matching French vocabulary come from
+CC-CPLUSDICT_fr.u8, version 1.0.0, by Miller Guevara / R8VEN LLC.
+The source dictionary is derived from CC-CEDICT:
+
+- CEDICT. Copyright 1997, 1998 Paul Andrew Denisowski.
+- CC-CEDICT contributors. https://cc-cedict.org/wiki/
+- CC-CPLUSDICT. https://github.com/R8VEN-LLC/CC-CPLUSDICT
+- French dictionary download: https://cplusdict.r8ven.com/dictionaries/CC-CPLUSDICT_fr.u8
+
+CC-CPLUSDICT's French definitions are machine translations of CC-CEDICT
+English definitions. This project selected matching French senses for its
+FLELex lemmas and aggregated the corresponding simplified Chinese headwords;
+the original dictionary file was not modified.
+
+The dictionary data is licensed under Creative Commons
+Attribution-ShareAlike 4.0 International (CC BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/

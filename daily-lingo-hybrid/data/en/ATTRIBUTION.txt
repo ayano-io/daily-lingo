@@ -1,0 +1,16 @@
+French glosses in a1.js through c2.js use these sources:
+
+- Matching English headwords and translations from FreeDict English-French,
+  version 0.1.6, and FreeDict French-English, version 0.4.1, licensed under
+  GNU GPL version 2 or later. The license text is in
+  ../fr/FREEDICT-COPYING.txt.
+- Where no direct FreeDict match was available, French definitions from
+  CC-CPLUSDICT_fr.u8, version 1.0.0, were matched through each entry's
+  existing Chinese gloss. CC-CPLUSDICT is licensed under CC BY-SA 4.0; its
+  attribution and license details are in ../fr/CC-CPLUSDICT-NOTICE.txt.
+- Remaining headwords were translated with the MyMemory Translation API.
+  These machine translations may be inaccurate.
+- The source entry "porten" has no usable dictionary meaning and is marked
+  "mot anglais à vérifier" rather than assigned an invented translation.
+
+These data components retain their respective source licenses.

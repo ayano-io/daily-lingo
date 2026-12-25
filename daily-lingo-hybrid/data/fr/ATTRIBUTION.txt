@@ -1,0 +1,50 @@
+French CEFR vocabulary
+
+The French lemmas, part-of-speech tags, and CEFR level assignments in a1.js
+through c2.js are derived from FLELex / Beacco with TreeTagger parts of
+speech. FLELex labels are based on frequencies in CEFR-graded French learning
+materials; they are source-specific classifications, not a single official
+CEFR vocabulary standard. The downloaded source contains 14,236 lexical
+records; these files combine same-level headwords and parts of speech.
+
+FLELex authors: Thomas François, Núria Gala, Patrick Watrin, and Cédric
+Fairon. Please cite:
+François, T., Gala, N., Watrin, P. & Fairon, C. (2014). FLELex: a graded
+lexical resource for French foreign learners. LREC 2014.
+https://www.lrec-conf.org/proceedings/lrec2014/pdf/1108_Paper.pdf
+
+FLELex is licensed under Creative Commons Attribution-NonCommercial-
+ShareAlike 4.0 International (CC BY-NC-SA 4.0):
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Source and download:
+https://cental.uclouvain.be/cefrlex/flelex/download/
+
+Where present, English glosses and phonetic transcriptions are derived from
+FreeDict's French-English dictionary, version 0.4.1. The source dictionary
+contains 8,505 headwords, so not every FLELex lemma has a matching gloss.
+FreeDict's dictionary data is licensed under GNU GPL version 2 or later.
+The accompanying FREEDICT-COPYING.txt contains the license text.
+Source:
+https://github.com/freedict/fd-dictionaries/tree/master/fra-eng
+Download:
+https://download.freedict.org/dictionaries/fra-eng/0.4.1/
+
+Chinese glosses prefer translations on corresponding French Wiktionary
+entries, followed by matching French senses in CC-CPLUSDICT_fr.u8, version
+1.0.0 (derived from CC-CEDICT and machine-translated from its English
+definitions). Existing English-Chinese bridge glosses are retained only when
+neither direct source has a match. Some lemmas still have no Chinese gloss;
+the app labels those rather than inventing a translation. Wiktionary,
+CC-CPLUSDICT, and the English-Chinese dictionary data are licensed under
+CC BY-SA 4.0. Wiktionary entries can be viewed at:
+https://fr.wiktionary.org/wiki/
+CC-CPLUSDICT source, attribution and license:
+https://github.com/R8VEN-LLC/CC-CPLUSDICT
+English-Chinese dictionary and attribution:
+https://download.freedict.org/dictionaries/eng-zho/2026.12.07/
+
+Source-specific licensing applies to the respective data: FLELex-derived
+lexical and CEFR data is CC BY-NC-SA 4.0; FreeDict French-English-derived
+glosses and pronunciations are GPL-2.0-or-later; Chinese Wiktionary-derived
+translations and CC-CPLUSDICT / English-Chinese-derived glosses are CC
+BY-SA 4.0.
